@@ -1,0 +1,68 @@
+# Projektin muistiinpanot (Claude lukee tämän automaattisesti)
+
+Käyttäjä on uusi Claude Coden ja ohjelmoinnin käyttäjä: selitä asiat
+yksinkertaisesti suomeksi, etene vaihe kerrallaan ja tallenna työ GitHubiin.
+
+## Tavoite
+
+Käyttäjä tekee **viikoittaista uutiskirjettä ja somesisältöä** (some pari kertaa
+viikossa) Helsingin, Tampereen ja Turun keikkatarjonnasta. Työnkulku:
+
+1. Skripti tuottaa kuratoidun, kaupunkikohtaisen listan (2–3 kertaa viikossa).
+2. Käyttäjä valitsee listalta 2–10 kiinnostavinta keikkaa.
+3. Valituista tarvitaan **loppuunmyyntitieto** ja **kevyt taustabio artistista**.
+
+Uudet keikkajulkistukset ovat olennainen osa sisältöä.
+
+## Nykytila
+
+- `keikkahaku.py` hakee keikkalista.fi:stä kaikki tulevat keikat (JSON-LD
+  `MusicEvent` + sivun sisäinen Next.js-data, josta genre, hinta, kellonaika ja
+  loppuunmyynti). Sivutus `/kaupunki/sivu/N`, loppu tunnistetaan 404:stä.
+- `rajaukset.toml`: kovat poistot (laivat, kirkot, klassinen, karaoke, joulu,
+  opiskelijakonsertit, Rymy-Eetu, John Scott's) ja Helsingin kärkivenuet
+  (Korjaamo, Kulttuuritalo, G Livelab, Ääniwalli, Tavastia, On the Rocks,
+  Kuudes Linja). Tampereella ja Turulla ei venuerajausta.
+- Tulokset: `lista.html` (uudet julkistukset + seuraavat 14 pv, Helsinki
+  kärki/muut), `keikat.csv`, `data/nahdyt.json` (ensimmäinen havaintopäivä).
+- `.github/workflows/keikkahaku.yml` ajaa haun joka aamu ja commitoi tulokset.
+
+## Tehdyt päätökset
+
+- Rajataan väljästi: kattavuus on tärkeämpää kuin tiukka karsinta, koska genret
+  ovat epämääräisiä ja uusia venueita syntyy. Järjestetään mieluummin kuin poistetaan.
+- Peräkkäiset esitykset yhdistetään yhdelle riville, mutta jokaisen näytöksen
+  loppuunmyynti näkyy erikseen.
+- Menneet keikat poistuvat listasta ja muistista.
+- Somen automaattista lukemista ei rakenneta (käyttöehdot, hauraus).
+
+## Avoimet kysymykset
+
+- **Toimitustapa**: sähköposti, verkkosivu vai molemmat? Milloin (esim. ma ja to)?
+- **Valintojen tekotapa**: miten käyttäjä merkitsee 2–10 valittua (tunnisteet,
+  valintaruudut, taulukko)?
+- Listan hienosäätö myöhemmin (käyttäjä: "lista on ok tässä vaiheessa").
+
+## Seuraavat askeleet
+
+1. Toimitustavan päättäminen ja toteutus.
+2. Valintojen merkitseminen listalta.
+3. Valituille: loppuunmyyntitarkistus suoraan lipunmyyjältä (Tiketti,
+   Ticketmaster) kirjoitushetkellä; keikkalista.fi:n tieto on vajaa.
+4. Valituille: taustabio (järjestäjän kuvaus datassa + esim. Wikipedia).
+   Faktat tarkistettava, julkaistava teksti omin sanoin.
+
+## Julkistusten nopeus (taustaa)
+
+Julkistukset tulevat usein ensin someen (esim. julkistus ke, liput myyntiin pe).
+Käyttäjällä on erillinen sähköpostitili, johon tulevat venueiden, promoottorien
+ja lipunmyyjien tiedotteet, mutta se ei ole riittävän nopea eikä kattava.
+Keikkalista.fi:n uutuusseuranta täydentää. Mahdollisia lisäkanavia myöhemmin:
+sähköpostitilin lukeminen, Ticketmaster Discovery API, venueiden RSS-syötteet.
+Kannattaa mitata, mistä kanavasta keikka löytyy ensin.
+
+## Tekniset huomiot
+
+- Python 3.11+, vain standardikirjasto.
+- Testaa välimuistiin haetuilla sivuilla, ettei sivustoa kuormiteta turhaan.
+- keikkalista.fi:n käyttöehdot kannattaa tarkistaa, jos uutiskirje on julkinen.
