@@ -1,15 +1,20 @@
-"""Hakee keikkalista.fi:stä tulevat keikat valituista kaupungeista,
-rajaa ne rajaukset.toml-tiedoston mukaan ja tallentaa CSV-tiedostoon.
+"""Kokoaa keikkalista.fi:stä kuratoidun keikkalistan uutiskirjettä varten.
 
 Ajo:  python keikkahaku.py
-Tulos: keikat.csv
+
+Tulokset:
+  lista.html          luettava lista: uudet julkistukset + seuraavat 14 päivää
+  keikat.csv          sama taulukkona
+  data/nahdyt.json    muisti: milloin kukin keikka nähtiin ensimmäisen kerran
 """
 
 import csv
+import html as htmllib
 import json
 import re
 import time
 import tomllib
+import urllib.error
 import urllib.request
 from datetime import date, datetime, timedelta
 from pathlib import Path
@@ -17,25 +22,41 @@ from pathlib import Path
 # --- Asetukset -------------------------------------------------------------
 
 KAUPUNGIT = ["helsinki", "tampere", "turku"]
-PAIVIA_ETEENPAIN = 14          # kuinka monen päivän keikat haetaan
-TULOSTIEDOSTO = "keikat.csv"
-RAJAUSTIEDOSTO = Path(__file__).with_name("rajaukset.toml")
-TAUKO_SEKUNTIA = 1.0           # tauko sivuhakujen välissä (ei kuormiteta sivustoa)
-MAKS_SIVUJA = 60               # turvaraja, ettei haku jää ikuiseen silmukkaan
+PAIVIA_ETEENPAIN = 14          # kuinka monen päivän keikat näytetään listassa
+UUSI_PAIVAA = 7                # näin monen päivän sisällä ilmestyneet ovat "uusia"
 
+KANSIO = Path(__file__).parent
+RAJAUSTIEDOSTO = KANSIO / "rajaukset.toml"
+MUISTI = KANSIO / "data" / "nahdyt.json"
+HTML_TIEDOSTO = KANSIO / "lista.html"
+CSV_TIEDOSTO = KANSIO / "keikat.csv"
+
+TAUKO_SEKUNTIA = 1.0           # tauko sivuhakujen välissä (ei kuormiteta sivustoa)
+MAKS_SIVUJA = 100              # turvaraja, ettei haku jää ikuiseen silmukkaan
 PERUS_URL = "https://www.keikkalista.fi"
 USER_AGENT = "Mozilla/5.0 (keikkahaku)"
+
+GENRENIMET = {
+    "iskelma": "iskelmä", "jazz-blues": "jazz/blues", "metal": "metalli",
+    "hiphop": "hiphop", "elektroninen": "elektroninen", "klassinen": "klassinen",
+}
+VIIKONPAIVAT = ["ma", "ti", "ke", "to", "pe", "la", "su"]
 
 # ---------------------------------------------------------------------------
 # 1. Haku ja jäsennys
 # ---------------------------------------------------------------------------
 
 
-def hae_sivu(url: str) -> str:
-    """Hakee yhden sivun HTML:n."""
+def hae_sivu(url: str) -> str | None:
+    """Hakee yhden sivun HTML:n. Palauttaa None, jos sivua ei ole (404)."""
     pyynto = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
-    with urllib.request.urlopen(pyynto, timeout=30) as vastaus:
-        return vastaus.read().decode("utf-8")
+    try:
+        with urllib.request.urlopen(pyynto, timeout=30) as vastaus:
+            return vastaus.read().decode("utf-8")
+    except urllib.error.HTTPError as virhe:
+        if virhe.code == 404:
+            return None
+        raise
 
 
 def _kay_lapi(olio, tulos: list):
@@ -124,42 +145,70 @@ def muunna(keikka: dict, lisa: dict) -> dict:
     }
 
 
-def hae_kaupunki(kaupunki: str, alku: date, loppu: date) -> list[dict]:
-    """Käy kaupungin sivuja läpi, kunnes keikat menevät aikarajan yli."""
+def hae_kaupunki(kaupunki: str) -> list[dict]:
+    """Hakee kaupungin kaikki tulevat keikat sivu kerrallaan."""
     tulos = []
     for sivu in range(1, MAKS_SIVUJA + 1):
         url = f"{PERUS_URL}/{kaupunki}" + (f"/sivu/{sivu}" if sivu > 1 else "")
         html = hae_sivu(url)
-        keikat = jsonld_keikat(html)
+        keikat = jsonld_keikat(html) if html else []
         if not keikat:
             break
         lisat = lisatiedot(html)
-
-        ohi_aikarajan = False
         for keikka in keikat:
             if not keikka.get("startDate"):
                 continue
-            paiva = lue_paiva(keikka["startDate"])
-            if paiva > loppu:
-                ohi_aikarajan = True
-                continue
-            if paiva >= alku:
-                avain = (
-                    keikka.get("name", ""),
-                    paiva.isoformat(),
-                    (keikka.get("location") or {}).get("name", ""),
-                )
-                tulos.append(muunna(keikka, lisat.get(avain, {})))
-
-        print(f"  {kaupunki} sivu {sivu}: {len(keikat)} keikkaa")
-        if ohi_aikarajan:
-            break
+            avain = (
+                keikka.get("name", ""),
+                lue_paiva(keikka["startDate"]).isoformat(),
+                (keikka.get("location") or {}).get("name", ""),
+            )
+            tulos.append(muunna(keikka, lisat.get(avain, {})))
         time.sleep(TAUKO_SEKUNTIA)
+    print(f"  {kaupunki}: {sivu - 1} sivua, {len(tulos)} keikkaa")
     return tulos
 
 
 # ---------------------------------------------------------------------------
-# 2. Rajaukset
+# 2. Muisti: milloin keikka nähtiin ensimmäisen kerran
+# ---------------------------------------------------------------------------
+
+
+def paivita_muisti(keikat: list[dict], tanaan: date) -> None:
+    """Lisää jokaiseen keikkaan kentän 'nahty' (ensimmäinen havaintopäivä).
+
+    Ensimmäisellä ajokerralla kaikki keikat merkitään 'alkuperäisiksi', jotta
+    niitä ei näytetä uusina julkistuksina.
+    """
+    ensimmainen_ajo = not MUISTI.exists()
+    muisti = {} if ensimmainen_ajo else json.loads(MUISTI.read_text(encoding="utf-8"))
+
+    for k in keikat:
+        if k["linkki"] not in muisti:
+            muisti[k["linkki"]] = {
+                "nahty": "" if ensimmainen_ajo else tanaan.isoformat(),
+                "paiva": k["paiva"].isoformat(),
+            }
+        k["nahty"] = muisti[k["linkki"]]["nahty"]
+
+    # Menneet keikat pois muistista
+    muisti = {
+        linkki: tieto for linkki, tieto in muisti.items()
+        if tieto["paiva"] >= tanaan.isoformat()
+    }
+    MUISTI.parent.mkdir(exist_ok=True)
+    # Yksi keikka per rivi, jotta muutokset näkyvät GitHubissa selkeästi
+    rivit = [
+        f"{json.dumps(linkki, ensure_ascii=False)}: {json.dumps(tieto, ensure_ascii=False)}"
+        for linkki, tieto in sorted(muisti.items())
+    ]
+    MUISTI.write_text("{\n" + ",\n".join(rivit) + "\n}\n", encoding="utf-8")
+    if ensimmainen_ajo:
+        print("  Ensimmäinen ajo: kaikki nykyiset keikat merkitty jo nähdyiksi.")
+
+
+# ---------------------------------------------------------------------------
+# 3. Rajaukset
 # ---------------------------------------------------------------------------
 
 
@@ -200,8 +249,17 @@ def poiston_syy(k: dict, r: dict) -> str | None:
     return None
 
 
+def on_karjessa(rivi: dict, r: dict) -> bool:
+    """Onko keikka kaupungin kärkivenueissa. Jos kaupungille ei ole
+    kärkilistaa, kaikki keikat ovat kärjessä."""
+    karki = r.get("karki", {}).get(rivi["kaupunki"].lower())
+    if not karki:
+        return True
+    return _sisaltaa(rivi["venue"], karki) is not None
+
+
 # ---------------------------------------------------------------------------
-# 3. Peräkkäisten esitysten yhdistäminen
+# 4. Peräkkäisten esitysten yhdistäminen
 # ---------------------------------------------------------------------------
 
 
@@ -212,10 +270,14 @@ def perusnimi(tapahtuma: str) -> str:
     return re.sub(r"\s+", " ", nimi).strip().lower()
 
 
+def paivateksti(p: date) -> str:
+    return f"{VIIKONPAIVAT[p.weekday()]} {p.day}.{p.month}."
+
+
 def esitysteksti(k: dict) -> str:
-    teksti = f"{k['paiva'].day}.{k['paiva'].month}."
+    teksti = paivateksti(k["paiva"])
     if k["klo"]:
-        teksti += f" klo {k['klo']}"
+        teksti += f" {k['klo']}"
     if k["loppuunmyyty"]:
         teksti += " LOPPUUNMYYTY"
     return teksti
@@ -248,36 +310,164 @@ def yhdista_perakkaiset(keikat: list[dict]) -> list[dict]:
             tilanne = "kaikki" if len(ryhma) > 1 else "kyllä"
         else:
             tilanne = f"{loppuunmyytyja}/{len(ryhma)}"
-        venuet = list(dict.fromkeys(k["venue"] for k in ryhma))
+        nahdyt = [k["nahty"] for k in ryhma if k.get("nahty")]
         rivit.append({
-            "paivamaara": eka["paiva"].isoformat(),
+            "paiva": eka["paiva"],
             "klo": eka["klo"],
             "artisti": eka["artisti"],
             "tapahtuma": re.sub(r"\s*\(klo \d{1,2}[:.]\d{2}\)", "", eka["tapahtuma"]),
-            "venue": " / ".join(venuet),
+            "venue": " / ".join(dict.fromkeys(k["venue"] for k in ryhma)),
             "kaupunki": eka["kaupunki"],
             "genre": eka["genre"],
             "esityksia": len(ryhma),
             "esitykset": ", ".join(esitysteksti(k) for k in ryhma),
             "loppuunmyyty": tilanne,
             "hinta": eka["hinta"],
+            "nahty": max(nahdyt) if nahdyt else "",
             "linkki": eka["linkki"],
         })
-    return sorted(rivit, key=lambda r: (r["paivamaara"], r["klo"], r["kaupunki"]))
+    return sorted(rivit, key=lambda r: (r["paiva"], r["klo"], r["kaupunki"]))
+
+
+# ---------------------------------------------------------------------------
+# 5. Tulosteet
+# ---------------------------------------------------------------------------
+
+CSS = """
+body{font:15px/1.45 -apple-system,Segoe UI,Roboto,sans-serif;max-width:860px;margin:0 auto;padding:16px;color:#1d1d1f;background:#fafafa}
+h1{font-size:24px;margin:0 0 4px}
+.info{color:#666;font-size:13px;margin-bottom:20px}
+nav a{margin-right:12px;font-size:14px}
+h2{font-size:20px;margin:32px 0 6px;padding-bottom:4px;border-bottom:2px solid #1d1d1f}
+h3{font-size:15px;margin:22px 0 4px;color:#444;text-transform:uppercase;letter-spacing:.04em}
+h4{font-size:13px;margin:14px 0 2px;color:#888;font-weight:600}
+.k{display:flex;gap:10px;padding:6px 0;border-bottom:1px solid #e5e5e5}
+.aika{flex:0 0 46px;color:#888;font-size:13px;padding-top:2px}
+.sis{flex:1;min-width:0}
+.nimi a{color:#1d1d1f;font-weight:600;text-decoration:none}
+.nimi a:hover{text-decoration:underline}
+.lisa{font-size:13px;color:#666}
+.t{display:inline-block;font-size:11px;font-weight:700;padding:1px 6px;border-radius:3px;margin-left:6px;vertical-align:1px}
+.uusi{background:#d7f5dd;color:#0b6b22}
+.loppu{background:#fde0e0;color:#a30000}
+.g{background:#eee;color:#555;font-weight:500}
+.tiivis .k{padding:3px 0}
+.tiivis .nimi a{font-weight:500}
+.tyhja{color:#888;font-style:italic}
+"""
+
+
+def _rivi_html(r: dict, tanaan: date, nayta_paiva: bool = False) -> str:
+    e = htmllib.escape
+    merkit = ""
+    if r["nahty"] and (tanaan - date.fromisoformat(r["nahty"])).days < UUSI_PAIVAA:
+        merkit += '<span class="t uusi">UUSI</span>'
+    if r["loppuunmyyty"]:
+        merkit += f'<span class="t loppu">LOPPUUNMYYTY{"" if r["loppuunmyyty"] in ("kyllä", "kaikki") else " " + r["loppuunmyyty"]}</span>'
+    if r["genre"]:
+        merkit += f'<span class="t g">{e(GENRENIMET.get(r["genre"], r["genre"]))}</span>'
+
+    lisa = [e(r["venue"])]
+    if r["tapahtuma"] != r["artisti"]:
+        lisa.insert(0, e(r["tapahtuma"]))
+    if r["esityksia"] > 1:
+        lisa.append(f'{r["esityksia"]} esitystä: {e(r["esitykset"])}')
+    if r["hinta"] and "loppuunmyyty" not in r["hinta"].lower():
+        lisa.append(e(r["hinta"]))
+
+    aika = paivateksti(r["paiva"]) if nayta_paiva else (r["klo"] or "")
+    return (
+        f'<div class="k"><div class="aika">{e(aika)}</div><div class="sis">'
+        f'<div class="nimi"><a href="{e(r["linkki"])}" target="_blank">{e(r["artisti"])}</a>{merkit}</div>'
+        f'<div class="lisa">{" · ".join(lisa)}</div></div></div>'
+    )
+
+
+def _paivittain(rivit: list[dict], tanaan: date) -> str:
+    osat, edellinen = [], None
+    for r in rivit:
+        if r["paiva"] != edellinen:
+            osat.append(f"<h4>{paivateksti(r['paiva'])}</h4>")
+            edellinen = r["paiva"]
+        osat.append(_rivi_html(r, tanaan))
+    return "".join(osat) or '<p class="tyhja">Ei keikkoja.</p>'
+
+
+def kirjoita_html(uudet: list[dict], lista: list[dict], rajaukset: dict, tanaan: date, loppu: date) -> None:
+    kaupungit = list(dict.fromkeys(r["kaupunki"] for r in lista + uudet))
+    kaupungit.sort(key=lambda c: [k.lower() for k in KAUPUNGIT].index(c.lower()) if c.lower() in KAUPUNGIT else 99)
+
+    osat = [
+        f"<h1>Keikkalista</h1><div class='info'>Päivitetty {paivateksti(tanaan)}{tanaan.year} · "
+        f"keikat {paivateksti(tanaan)} – {paivateksti(loppu)} · "
+        f"{len(uudet)} uutta julkistusta · {len(lista)} keikkaa listalla</div>",
+        "<nav><a href='#uudet'>Uudet julkistukset</a>"
+        + "".join(f"<a href='#{c.lower()}'>{c}</a>" for c in kaupungit) + "</nav>",
+        f"<h2 id='uudet'>Uudet julkistukset</h2>"
+        f"<div class='info'>Listalle viimeisen {UUSI_PAIVAA} päivän aikana ilmestyneet keikat, myös kauempana tulevaisuudessa.</div>",
+    ]
+    for c in kaupungit:
+        omat = [r for r in uudet if r["kaupunki"] == c]
+        if omat:
+            osat.append(f"<h3>{c}</h3>" + "".join(_rivi_html(r, tanaan, nayta_paiva=True) for r in omat))
+    if not uudet:
+        osat.append('<p class="tyhja">Ei uusia julkistuksia.</p>')
+
+    for c in kaupungit:
+        omat = [r for r in lista if r["kaupunki"] == c]
+        karki = [r for r in omat if on_karjessa(r, rajaukset)]
+        muut = [r for r in omat if not on_karjessa(r, rajaukset)]
+        osat.append(f"<h2 id='{c.lower()}'>{c} <small style='font-weight:400;color:#888'>({len(omat)})</small></h2>")
+        if muut:
+            osat.append(f"<h3>Kärkivenuet ({len(karki)})</h3>" + _paivittain(karki, tanaan))
+            osat.append(f"<h3>Muut ({len(muut)})</h3><div class='tiivis'>" + _paivittain(muut, tanaan) + "</div>")
+        else:
+            osat.append(_paivittain(karki, tanaan))
+
+    sivu = (
+        "<!DOCTYPE html><html lang='fi'><head><meta charset='utf-8'>"
+        "<meta name='viewport' content='width=device-width,initial-scale=1'>"
+        f"<title>Keikkalista {tanaan.day}.{tanaan.month}.</title><style>{CSS}</style></head><body>"
+        + "".join(osat) + "</body></html>"
+    )
+    HTML_TIEDOSTO.write_text(sivu, encoding="utf-8")
+
+
+def kirjoita_csv(uudet: list[dict], lista: list[dict], rajaukset: dict) -> None:
+    kentat = ["osio", "paivamaara", "klo", "artisti", "tapahtuma", "venue", "kaupunki",
+              "genre", "esityksia", "esitykset", "loppuunmyyty", "hinta", "nahty_ensin", "linkki"]
+    with open(CSV_TIEDOSTO, "w", newline="", encoding="utf-8-sig") as f:
+        w = csv.DictWriter(f, fieldnames=kentat)
+        w.writeheader()
+        for osio, rivit in (("uusi julkistus", uudet), ("lista", lista)):
+            for r in rivit:
+                if osio == "lista":
+                    osio_nimi = "kärki" if on_karjessa(r, rajaukset) else "muut"
+                else:
+                    osio_nimi = osio
+                w.writerow({
+                    "osio": osio_nimi, "paivamaara": r["paiva"].isoformat(), "klo": r["klo"],
+                    "artisti": r["artisti"], "tapahtuma": r["tapahtuma"], "venue": r["venue"],
+                    "kaupunki": r["kaupunki"], "genre": r["genre"], "esityksia": r["esityksia"],
+                    "esitykset": r["esitykset"], "loppuunmyyty": r["loppuunmyyty"],
+                    "hinta": r["hinta"], "nahty_ensin": r["nahty"], "linkki": r["linkki"],
+                })
 
 
 # ---------------------------------------------------------------------------
 
 
 def main():
-    alku = date.today()
-    loppu = alku + timedelta(days=PAIVIA_ETEENPAIN)
-    print(f"Haetaan keikat {alku} – {loppu}")
+    tanaan = date.today()
+    loppu = tanaan + timedelta(days=PAIVIA_ETEENPAIN)
+    print(f"Haetaan kaikki tulevat keikat ({tanaan})")
 
     kaikki = []
     for kaupunki in KAUPUNGIT:
-        kaikki.extend(hae_kaupunki(kaupunki, alku, loppu))
-    kaikki = list({k["linkki"]: k for k in kaikki}.values())   # tuplat pois
+        kaikki.extend(hae_kaupunki(kaupunki))
+    kaikki = [k for k in {k["linkki"]: k for k in kaikki}.values() if k["paiva"] >= tanaan]
+
+    paivita_muisti(kaikki, tanaan)
 
     rajaukset = lue_rajaukset()
     pidetyt, syyt = [], {}
@@ -289,17 +479,22 @@ def main():
             pidetyt.append(k)
 
     rivit = yhdista_perakkaiset(pidetyt)
+    lista = [r for r in rivit if r["paiva"] <= loppu]
+    uudet = [
+        r for r in rivit
+        if r["nahty"] and (tanaan - date.fromisoformat(r["nahty"])).days < UUSI_PAIVAA
+    ]
+    uudet.sort(key=lambda r: (r["kaupunki"], r["paiva"], r["klo"]))
 
-    with open(TULOSTIEDOSTO, "w", newline="", encoding="utf-8-sig") as f:
-        kenttanimet = list(rivit[0].keys()) if rivit else ["artisti"]
-        kirjoittaja = csv.DictWriter(f, fieldnames=kenttanimet)
-        kirjoittaja.writeheader()
-        kirjoittaja.writerows(rivit)
+    kirjoita_html(uudet, lista, rajaukset, tanaan, loppu)
+    kirjoita_csv(uudet, lista, rajaukset)
 
-    print(f"\nHaettu {len(kaikki)} keikkaa, rajattu pois {len(kaikki) - len(pidetyt)}:")
+    print(f"\nKaikkiaan {len(kaikki)} tulevaa keikkaa, rajattu pois {len(kaikki) - len(pidetyt)}:")
     for syy, maara in sorted(syyt.items(), key=lambda x: -x[1]):
         print(f"  {syy}: {maara}")
-    print(f"Jäljelle {len(pidetyt)} esitystä -> {len(rivit)} riviä tiedostoon {TULOSTIEDOSTO}")
+    print(f"Uusia julkistuksia: {len(uudet)}")
+    print(f"Listalla seuraavat {PAIVIA_ETEENPAIN} päivää: {len(lista)} riviä")
+    print(f"Tallennettu: {HTML_TIEDOSTO.name}, {CSV_TIEDOSTO.name}")
 
 
 if __name__ == "__main__":

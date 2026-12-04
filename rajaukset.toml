@@ -50,6 +50,7 @@ joulu = [
     "joulu",
     "christmas",
     "xmas",
+    "x-mas",
     "\\bjul\\b",
     "tiernapo",
     "lucia",
@@ -71,4 +72,19 @@ opiskelijakonsertit = [
     "kenraaliharjoitus",
     "Sibelius-Akatemia",
     "Sibelius-lukio",
+]
+
+# Kärkivenuet: näiden keikat näytetään listan kärjessä, muut tiiviinä
+# listana alempana. Mitään ei poisteta. Jos kaupungille ei ole listaa
+# (kuten Tampere ja Turku), kaikki sen keikat näytetään yhtenä listana.
+[karki]
+helsinki = [
+    "Korjaamo",
+    "Kulttuuritalo",
+    "Kult klubi",
+    "G Livelab",
+    "Ääniwalli",
+    "Tavastia",
+    "On the Rocks",
+    "Kuudes Linja",
 ]
