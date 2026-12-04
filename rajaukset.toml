@@ -1,0 +1,90 @@
+# Rajaukset: mitkä keikat jätetään pois listalta.
+#
+# Sanat etsitään ilman kirjainkoon merkitystä ja osittaisina osumina:
+# esim. "kirkko" osuu myös "Temppeliaukion kirkko" ja "TUOMIOKIRKKO".
+# Lisää tai poista sanoja listoista vapaasti.
+
+# Venuet, jotka jätetään pois (vertailu venuen nimeen)
+poistettavat_venuet = [
+    "Rymy-Eetu",
+    "John Scott",
+]
+
+# Laivakeikat (vertailu venuen nimeen)
+laivat = ["M/S ", "Viking", "Silja", "Tallink", "Eckerö"]
+
+# Kirkkokonsertit (vertailu venuen nimeen)
+kirkot = ["kirkko", "kyrka", "kyrkan", "kappeli", "church"]
+
+# Genret, jotka jätetään pois. Keikkalista.fi:n genrejä ovat mm.
+# rock, pop, metal, punk, hiphop, jazz-blues, folk, iskelma,
+# elektroninen, klassinen, muu.
+poistettavat_genret = ["klassinen"]
+
+# Kaikilla keikoilla ei ole genreä. Jos genre puuttuu, klassinen
+# tunnistetaan näistä sanoista tapahtuman nimessä.
+klassinen_sanat = [
+    "kamarimusiikki",
+    "matinea",
+    "sinfonia",
+    "orkesteri",
+    "Sibelius",
+    "SibAHorns",
+    "RSO",
+    "HKO",
+    "TFO",
+    "Tampere Filharmonia",
+    "Turun filharmon",
+    "urku",
+    "kantaatti",
+    "ooppera",
+]
+
+# Karaoke (vertailu tapahtuman ja artistin nimeen)
+karaoke = ["karaoke"]
+
+# Jouluesitykset (vertailu tapahtuman ja artistin nimeen).
+# Nämä ovat säännöllisiä lausekkeita: \b tarkoittaa sanan rajaa, jotta
+# esim. "jul" ei osu sanaan "julkkarit".
+joulu = [
+    "joulu",
+    "christmas",
+    "xmas",
+    "x-mas",
+    "\\bjul\\b",
+    "tiernapo",
+    "lucia",
+    "messias",
+    "messiah",
+]
+
+# Opiskelija- ja oppilaskonsertit (vertailu tapahtuman ja artistin nimeen)
+opiskelijakonsertit = [
+    "luokan konsertti",
+    "luokkien konsertti",
+    "maisterikonsertti",
+    "kandikonsertti",
+    "tohtorikonsertti",
+    "oppilaiden",
+    "oppilaskonsertti",
+    "esittäytyvät",
+    "liedstudio",
+    "kenraaliharjoitus",
+    "Sibelius-Akatemia",
+    "Sibelius-lukio",
+]
+
+# Kärkivenuet: näiden keikat näytetään listan kärjessä, muut tiiviinä
+# listana alempana. Mitään ei poisteta. Jos kaupungille ei ole listaa
+# (kuten Tampere ja Turku), kaikki sen keikat näytetään yhtenä listana.
+[karki]
+helsinki = [
+    "Korjaamo",
+    "Kulttuuritalo",
+    "Kult klubi",
+    "G Livelab",
+    "Ääniwalli",
+    "Tavastia",
+    "On the Rocks",
+    "Kuudes Linja",
+]
