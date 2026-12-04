@@ -25,7 +25,13 @@ Uudet keikkajulkistukset ovat olennainen osa sisältöä.
   Kuudes Linja). Tampereella ja Turulla ei venuerajausta.
 - Tulokset: `lista.html` (uudet julkistukset + seuraavat 14 pv, Helsinki
   kärki/muut), `keikat.csv`, `data/nahdyt.json` (ensimmäinen havaintopäivä).
-- `.github/workflows/keikkahaku.yml` ajaa haun joka aamu ja commitoi tulokset.
+- `.github/workflows/keikkahaku.yml` ajaa haun joka aamu (4.17 UTC), commitoi
+  tulokset `main`-haaraan ja julkaisee `lista.html`:n GitHub Pages -sivuna
+  (https://korpie-maker.github.io/keikkahaku/). Pages vaatii julkisen repon
+  ilmaisella tilillä; sivulla on noindex-merkintä.
+- **Botti commitoi `main`-haaraan päivittäin**: aloita uusi työ aina tuoreesta
+  `main`-haarasta, ja varo konflikteja tiedostoissa `data/nahdyt.json`,
+  `lista.html` ja `keikat.csv` (ne ovat generoituja, ota niistä mainin versio).
 
 ## Tehdyt päätökset
 
@@ -38,14 +44,16 @@ Uudet keikkajulkistukset ovat olennainen osa sisältöä.
 
 ## Avoimet kysymykset
 
-- **Toimitustapa**: sähköposti, verkkosivu vai molemmat? Milloin (esim. ma ja to)?
+- **Toimitustapa**: verkkosivu (GitHub Pages) on käytössä. Tarvitaanko lisäksi
+  sähköposti (esim. ma ja to)? Jos kuratoinnin pitää olla yksityistä, vaihtoehto
+  on Cloudflare Pages yksityisestä reposta.
 - **Valintojen tekotapa**: miten käyttäjä merkitsee 2–10 valittua (tunnisteet,
   valintaruudut, taulukko)?
 - Listan hienosäätö myöhemmin (käyttäjä: "lista on ok tässä vaiheessa").
 
 ## Seuraavat askeleet
 
-1. Toimitustavan päättäminen ja toteutus.
+1. Tarkista, että päivittäinen ajo ja Pages-sivu toimivat (GitHub → Actions).
 2. Valintojen merkitseminen listalta.
 3. Valituille: loppuunmyyntitarkistus suoraan lipunmyyjältä (Tiketti,
    Ticketmaster) kirjoitushetkellä; keikkalista.fi:n tieto on vajaa.

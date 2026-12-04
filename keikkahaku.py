@@ -427,6 +427,7 @@ def kirjoita_html(uudet: list[dict], lista: list[dict], rajaukset: dict, tanaan:
     sivu = (
         "<!DOCTYPE html><html lang='fi'><head><meta charset='utf-8'>"
         "<meta name='viewport' content='width=device-width,initial-scale=1'>"
+        "<meta name='robots' content='noindex,nofollow'>"   # ei hakukoneisiin
         f"<title>Keikkalista {tanaan.day}.{tanaan.month}.</title><style>{CSS}</style></head><body>"
         + "".join(osat) + "</body></html>"
     )
