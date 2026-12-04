@@ -62,9 +62,8 @@ Uudet keikkajulkistukset ovat olennainen osa sisältöä.
    `.claude/skills/taustapaketti/SKILL.md`. Käyttäjä: "tämä taso on toimiva,
    lopullinen analyysi ja tutkimus jää minulle". Muutokset ja erityispiirteet
    (esim. vaihtuneet solistit) ovat erityisen arvokkaita.
-   **Avoin:** verkkoyhteys taustatyöhön. Ympäristö "keikkahaku" sallii vain
-   listatut sivustot. Vaihtoehdot: rajoittamaton verkko tälle ympäristölle,
-   tai taustatyö tavallisessa Claude-keskustelussa.
+   Verkko: pilviympäristössä "keikkahaku" on rajoittamaton verkkoyhteys
+   (käyttäjän päätös), joten taustatyö tehdään tässä projektissa.
 
 ## Julkistusten nopeus (taustaa)
 
