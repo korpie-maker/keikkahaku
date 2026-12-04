@@ -57,8 +57,14 @@ Uudet keikkajulkistukset ovat olennainen osa sisältöä.
 2. Valintojen merkitseminen listalta.
 3. Valituille: loppuunmyyntitarkistus suoraan lipunmyyjältä (Tiketti,
    Ticketmaster) kirjoitushetkellä; keikkalista.fi:n tieto on vajaa.
-4. Valituille: taustabio (järjestäjän kuvaus datassa + esim. Wikipedia).
-   Faktat tarkistettava, julkaistava teksti omin sanoin.
+4. Valituille: taustapaketti. **Muoto on testattu ja hyväksytty**
+   (`taustat/nubiyan-twist.md`); työtapa on taidossa
+   `.claude/skills/taustapaketti/SKILL.md`. Käyttäjä: "tämä taso on toimiva,
+   lopullinen analyysi ja tutkimus jää minulle". Muutokset ja erityispiirteet
+   (esim. vaihtuneet solistit) ovat erityisen arvokkaita.
+   **Avoin:** verkkoyhteys taustatyöhön. Ympäristö "keikkahaku" sallii vain
+   listatut sivustot. Vaihtoehdot: rajoittamaton verkko tälle ympäristölle,
+   tai taustatyö tavallisessa Claude-keskustelussa.
 
 ## Julkistusten nopeus (taustaa)
 
