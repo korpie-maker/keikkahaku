@@ -1,5 +1,7 @@
 # Havukruunu: taustapaketti
 
+*Päivitetty 7.12.2026: kuvaosio lisätty*
+
 *Koottu 7.12.2026*
 
 **Merkinnät:** ✅ tarkistettu lähteestä · ⚠️ vain hakutuloksen tiivistelmä tai epävarma (tarkista ennen julkaisua)
@@ -88,6 +90,21 @@ Kaaoszinen arvio: puhdasta laulua ja kuoro-osioita on enemmän kuin ennen, ja le
 
 **Toistuvat teemat:** yleisö laulaa mukana · eeppinen ja melodinen, mutta raju · rennot ja huumorilla höystetyt välispiikit · koko tuotanto mukana setissä · vanhemmissa arvioissa pieniä soittovirheitä ja taustanauhojen käyttöä.
 
+## Kuvat
+
+Vain linkit, kuvia ei ole ladattu. Tarkistettu 7.12.2026.
+
+| Kuva | Lähde | Kuvaaja | Käyttöehto | Arvio |
+|---|---|---|---|---|
+| [Korjaamon tapahtumakuva](https://korjaamo.fi/wp-content/uploads/2026/10/havukruununettisivut-100.jpg) (2223×1356) | [Korjaamon tapahtumasivu](https://korjaamo.fi/tapahtumat/havukruunu-sepulchral-curse/) | ei mainittu sivulla eikä kuvan tiedoissa (Korjaamon WP-mediakirjasto: ei kuvatekstiä) | ei mainittu. Venue käyttää kuvaa tämän keikan markkinointiin. Sivun alt-teksti on "Havukruunu, Sepulchral Curse", joten kuvassa voi olla molemmat bändit tai juliste. | ⚠️ todennäköisin keikkakuva, mutta kysy kuvaaja ja lupa Korjaamolta |
+| [Bändikuva Heidi Koseniukselta](https://rushonrock.com/wp-content/uploads/2025/02/havu24_1_heidi-kosenius.jpg) ja [toinen kuva](https://rushonrock.com/wp-content/uploads/2025/02/havu_fire_heidi-kosenius-852x1024.jpg) (*Tavastland*-kauden promokuvia) | [Rush On Rock -haastattelu 25.2.2025](https://rushonrock.com/2025/02/25/exclusive-interview-havukruunu/) | Heidi Kosenius ✅ ("Havukruunu photos by Heidi Kosenius") | ehtoja ei löytynyt. Kuvat ovat ilmeisesti levy-yhtiön promokuvia, mutta virallista lehdistösivua ei löytynyt. Älä käytä mediasta kopioituna. | ⚠️ pyydä tiedosto ja ehdot Svart Recordsilta tai Nem Agencyltä. Kuvaajamerkintä: Heidi Kosenius |
+| [Svartin artistisivun kuva](https://svartrecords.com/pictures/havukruunu-0680b70db9f514.jpeg) | [Svart Records: Havukruunu](https://svartrecords.com/en/artist/havukruunu/13003) | ei mainittu | verkkokaupan sivu ("© Svart Records"), ei lehdistöehtoja | ⚠️ kysy Svartilta. Saattaa olla sama Koseniuksen kuva, ei varmistettu |
+| [Nem Agencyn artistikuva](https://nem.fi/wp-content/uploads/2025/12/Nayttokuva-2025-12-10-111152.jpg) | [Nem Agency: Havukruunu](https://nem.fi/artists/havukruunu/) | ei mainittu | ei mainittu. Tiedostonimen mukaan kuvakaappaus. Viralliset materiaalit ovat salasanan takana olevassa materiaalipankissa ("For Promoters"). | ⚠️ pyydä materiaalipankin tunnus agentuurilta (Aki Juvonen, aki@nem.fi) |
+| [Wikimedia Commons: 26 livekuvaa](https://commons.wikimedia.org/wiki/Category:Havukruunu_-_Dark_Troll_Open_Air_2018), esim. [kuva 24](https://commons.wikimedia.org/wiki/File:Havukruunu_Dark_Troll_2018_24.jpg) | Wikimedia Commons (Dark Troll Open Air, Bornstedt, Saksa, 11.5.2018) | Stefan Bollmann (S. Bollmann) | {{Attribution}}-lisenssi: vapaa käyttö, kunhan tekijä mainitaan ✅ (tiedostosivu) | ✅ vapaa lisenssi. Merkintä: "Kuva: Stefan Bollmann / Wikimedia Commons". **Huom:** kuva on vuodelta 2018, ja kokoonpano on sen jälkeen muuttunut (basisti) |
+| Chaoszinen livekuva Hellsinki Metal Festivalilta 2024 ([kuva](https://chaoszine.net/wp-content/uploads/2024/08/havukruunu-hellsinki-metal-festival-2024-kai-lukander.jpg)) | [Chaoszine](https://chaoszine.net/havukruunu-will-release-tavastland-full-length-on-february-28th-via-svart-records) | Kai Lukander (tiedostonimen mukaan) ⚠️ | median oma kuva | ❌ ei käyttöön (median kuva) |
+
+**Suositus:** julkaisuun Korjaamon tapahtumakuva tai Koseniuksen promokuva sen jälkeen, kun kuvaaja ja ehdot on varmistettu. Varmasti vapaasti käytettävissä ovat vain Commonsin kuvat vuodelta 2018. Lehdistökuvan ehdot rajaavat käytön yleensä toimitukselliseen sisältöön, joten mainontaan ei ilman erillistä lupaa.
+
 ## Mitä ei saatu
 
 - **setlist.fm**: palautti tyhjän vastauksen (202), joten tuoreita settilistoja ei saatu
@@ -96,6 +113,7 @@ Kaaoszinen arvio: puhdasta laulua ja kuoro-osioita on enemmän kuin ennen, ja le
 - **Englanninkielistä Wikipedia-artikkelia ei ole**
 - **Inferno.fi:n ja Kaaoszinen suomenkielisiä keikka-arvioita** ei löytynyt haulla. Tavastian 22.1.2026 keikasta löytyi vain kuvagalleria.
 - Livekokoonpanoa joulukuussa 2026 (rumpali Kostajainen vai Makkonen?) ei varmistettu
+- **Kuvat:** Svart Recordsilla ei löytynyt lehdistö- tai EPK-sivua (svartrecords.com on verkkokauppa). Nem Agencyn materiaalipankki on salasanan takana, eikä sitä yritetty avata. Heaviest of Artin sivu (Koseniuksen kuva *Tavastland*-julkistuksessa) ei avautunut. Korjaamon tapahtumakuvan kuvaajaa ei mainita.
 
 ## Lähteet
 
@@ -115,4 +133,9 @@ Kaaoszinen arvio: puhdasta laulua ja kuoro-osioita on enemmän kuin ennen, ja le
 - ✅ [Tuonela: Kuudes Linja 10.4.2023](https://tuonelamagazine.com/10-4-2023-havukruunu-wayfarer-kuudes-linja-helsinki/)
 - ⚠️ [Tuonela: galleria, Tavastia 22.1.2026](https://tuonelamagazine.com/gallery-22-1-2026-hellripper-havukruunu-tavastia-helsinki/)
 - ⚠️ [Deathfests: Maryland Deathfest -esittely](https://deathfests.com/band-spotlight/havukruunu/)
+- ✅ [Wikimedia Commons: Havukruunu, Dark Troll Open Air 2018](https://commons.wikimedia.org/wiki/Category:Havukruunu_-_Dark_Troll_Open_Air_2018)
+- ✅ [Rush On Rock: haastattelu 25.2.2025 (kuvat Heidi Kosenius)](https://rushonrock.com/2025/02/25/exclusive-interview-havukruunu/)
+- ✅ [Svart Records: Havukruunu](https://svartrecords.com/en/artist/havukruunu/13003)
+- ✅ [Nem Agency: Havukruunu](https://nem.fi/artists/havukruunu/) · [For Promoters (salasana)](https://nem.fi/for-promoters/)
+- [Chaoszine: Tavastland-julkistus](https://chaoszine.net/havukruunu-will-release-tavastland-full-length-on-february-28th-via-svart-records)
 - [setlist.fm](https://www.setlist.fm/setlists/havukruunu-1bd93974.html) · [Bandcamp](https://havukruunu.bandcamp.com/) · [Instagram](https://www.instagram.com/havukruunuband/) · [Spotify](https://open.spotify.com/artist/2ccokPZoXdXaj4yiZqMxIJ)
