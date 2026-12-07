@@ -58,8 +58,11 @@ Uudet keikkajulkistukset ovat olennainen osa sisältöä.
    `/valitut` ajaa rinnakkain `taustatutkija`-agentit (yksi per keikka) ja
    `loppuunmyynti`-agentin, yhteenveto tiedostoon `valinnat/<pvm>.md`.
    `/loppuunmyynti` tarkistaa lipputilanteen uudelleen ennen julkaisua.
-   Huom: lippu.fi ei vastaa automaattisiin hakuihin, eikä Tiketin
-   myyntitilaa saa sivulta; luotettavin lähde on venuen oma tapahtumasivu.
+   Huom: lippu.fi ei vastaa automaattisiin hakuihin. Lippuosiot latautuvat
+   vasta selaimessa: `node tyokalut/nayta_sivu.js <venuen tapahtumasivu>`
+   (Playwright) näyttää hinnat ja Tiketin värimerkit (vihreä = myynnissä).
+   Keikat, jotka eivät ole listalla (tuoreet julkistukset), annetaan
+   `/valitut`-komennolle linkin kanssa (testattu: Ursus Factory 555).
 2. Valintojen merkitseminen listalta.
 3. ✅ Lipputilanne tarkistetaan kahdesti (käyttäjän päätös 7.12.): kerran
    `/valitut`-ajossa (alkutilanne) ja uudelleen erikseen `/loppuunmyynti`-
