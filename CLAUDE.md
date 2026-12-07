@@ -53,10 +53,20 @@ Uudet keikkajulkistukset ovat olennainen osa sisältöä.
 
 ## Seuraavat askeleet
 
-1. Tarkista, että päivittäinen ajo ja Pages-sivu toimivat (GitHub → Actions).
+1. ✅ Päivittäinen ajo ja Pages-sivu toimivat (tarkistettu 7.12.2026).
+   ✅ Apuagentit rakennettu ja testattu 7.12. (Dungen, Havukruunu, Nubiyan Twist):
+   `/valitut` ajaa rinnakkain `taustatutkija`-agentit (yksi per keikka) ja
+   `loppuunmyynti`-agentin, yhteenveto tiedostoon `valinnat/<pvm>.md`.
+   `/loppuunmyynti` tarkistaa lipputilanteen uudelleen ennen julkaisua.
+   Huom: lippu.fi ei vastaa automaattisiin hakuihin. Lippuosiot latautuvat
+   vasta selaimessa: `node tyokalut/nayta_sivu.js <venuen tapahtumasivu>`
+   (Playwright) näyttää hinnat ja Tiketin värimerkit (vihreä = myynnissä).
+   Keikat, jotka eivät ole listalla (tuoreet julkistukset), annetaan
+   `/valitut`-komennolle linkin kanssa (testattu: Ursus Factory 555).
 2. Valintojen merkitseminen listalta.
-3. Valituille: loppuunmyyntitarkistus suoraan lipunmyyjältä (Tiketti,
-   Ticketmaster) kirjoitushetkellä; keikkalista.fi:n tieto on vajaa.
+3. ✅ Lipputilanne tarkistetaan kahdesti (käyttäjän päätös 7.12.): kerran
+   `/valitut`-ajossa (alkutilanne) ja uudelleen erikseen `/loppuunmyynti`-
+   komennolla juuri ennen julkaisua (kaikki tai nimetyt keikat).
 4. Valituille: taustapaketti. **Muoto on testattu ja hyväksytty**
    (`taustat/nubiyan-twist.md`); työtapa on taidossa
    `.claude/skills/taustapaketti/SKILL.md`. Käyttäjä: "tämä taso on toimiva,
