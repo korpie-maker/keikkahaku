@@ -23,6 +23,13 @@ analyysi ja tutkimus jäävät käyttäjälle. Esimerkki hyväksytystä tasosta:
    "<artisti> keikka-arvio". Painota tuoreita arvioita (nykyinen kiertue ja
    kokoonpano). Lue arviot itse, älä luota hakutulosten tiivistelmiin.
 5. **Settilistat**: setlist.fm, jos saatavilla.
+6. **Kuvat** (vain linkit, ei latauksia): etsi julkaisukelpoisia kuvia
+   käyttöoikeuksineen tässä järjestyksessä:
+   - venuen tai promoottorin tapahtumasivun / lehdistösivun kuva (yleensä
+     tarkoitettu keikan markkinointiin; kuvaaja usein mainittu)
+   - levy-yhtiön tai artistin press-sivu / EPK ("press", "media", "lehdistö")
+   - Wikimedia Commons (lisenssi ja tekijä tiedostosivulta)
+   Kirjaa jokaisesta: linkki kuvaan, lähdesivu, kuvaaja, käyttöehto ja arvio.
 
 ## Paketin rakenne (tiedosto `taustat/<artisti>.md`)
 
@@ -35,8 +42,12 @@ analyysi ja tutkimus jäävät käyttäjälle. Esimerkki hyväksytystä tasosta:
 5. **Levytykset**
 6. **Live-esiintyjänä**: arviot (julkaisu, paikka, päivämäärä, lyhyet sitaatit)
    ja toistuvat teemat, myös kriittiset huomiot
-7. **Mitä ei saatu**: estetyt tai puuttuvat lähteet
-8. **Lähteet** linkkeinä
+7. **Kuvat**: taulukko (kuva, lähde, kuvaaja, käyttöehto, arvio).
+   Arvio: ✅ julkaistu lehdistö-/promokäyttöön tai vapaa lisenssi (kerro
+   vaadittu kuvaajamerkintä) · ⚠️ ehdot epäselvät, kysy lupa · ❌ ei käyttöön
+   (esim. fanikuvat, kuvapalvelut, some-julkaisut, keikkalista.fi)
+8. **Mitä ei saatu**: estetyt tai puuttuvat lähteet
+9. **Lähteet** linkkeinä
 
 ## Säännöt
 
@@ -45,6 +56,9 @@ analyysi ja tutkimus jäävät käyttäjälle. Esimerkki hyväksytystä tasosta:
 - Sitaatit lyhyitä (alle ~25 sanaa) ja lähteellä merkittyjä. Ei kopioitua tekstiä.
 - Merkitse ristiriidat lähteiden välillä.
 - Kirjoita suomeksi, tiiviisti.
+- Kuvista vain linkit: älä lataa kuvia repoon. Älä merkitse kuvaa ✅:ksi,
+  ellei käyttöehto löydy lähteestä. Huomaa: lehdistökuvan ehdot rajaavat
+  usein käytön toimitukselliseen sisältöön, ei mainontaan; kirjaa rajaus.
 - Monet sivustot (AllMusic, setlist.fm, Bandcamp, osa medioista) estävät
   automaattiset haut, ja osa medioista on maksumuurin takana: kerro tämä
   "Mitä ei saatu" -kohdassa.
