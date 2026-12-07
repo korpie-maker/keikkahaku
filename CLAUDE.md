@@ -96,6 +96,22 @@ Uudet keikkajulkistukset ovat olennainen osa sisältöä.
    Verkko: pilviympäristössä "keikkahaku" on rajoittamaton verkkoyhteys
    (käyttäjän päätös), joten taustatyö tehdään tässä projektissa.
 
+**Seuraavalla kerralla (sovittu 7.12.2026):**
+
+5. **Listan yksityistäminen** (ensin, pieni työ): repo yksityiseksi ja
+   `lista.html` Cloudflare Pagesiin Cloudflare Accessin (ilmainen) taakse,
+   vain käyttäjän sähköposti. Käyttäjä luo Cloudflare-tilin, neuvo vaihe
+   vaiheelta. GitHub Actions toimii yksityisessäkin reposta.
+6. **Festivaalikokonaisuus** (Euroopan festivaalit saitille): festivaalitutkija-
+   agentti samalla mallilla (esiintyjäjulkistukset, liput, festivaalisivun
+   päivitys). Havukruunun agentuuri listasi jo kesän 2027 festareita.
+7. **Kuvat**: taustapaketissa vain käytettävät kuvat, livekuvat ensin,
+   2–3 pysty + 1–2 vaaka (testattu: Havukruunu). Myöhemmin tiedosto
+   agentuurien/levy-yhtiöiden kuvapankeista (esim. Fullsteam Media avoin,
+   Nem Agency salasanan takana – tunnus pyydettävä).
+8. Myöhemmin: brändin nimi ja verkko-osoite, alustan valinta (Ghost
+   ehdolla), sisältösuunnitelma, listasivun valintaruudut.
+
 ## Julkistusten nopeus (taustaa)
 
 Julkistukset tulevat usein ensin someen (esim. julkistus ke, liput myyntiin pe).
