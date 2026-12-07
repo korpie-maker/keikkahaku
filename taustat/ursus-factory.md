@@ -1,6 +1,7 @@
 # Ursus Factory: taustapaketti
 
 *Koottu 7.12.2026*
+*Päivitetty 7.12.2026: kuvaosio lisätty*
 
 **Merkinnät:** ✅ tarkistettu lähteestä · ⚠️ vain hakutuloksen tiivistelmä tai epävarma (tarkista ennen julkaisua)
 
@@ -92,6 +93,19 @@ Tuorein arvio kuvaa kuitenkin aiempaa tunnelmallisempaa ja yhtenäisempää keik
 
 **555-kokoonpanosta ei ole vielä arvioita.** Lähin vertailukohta on Rovaniemen kamariorkesterikonsertti 30.4.2026, ja siitäkään ei löytynyt arviota.
 
+## Kuvat
+
+Vain linkit, kuvia ei ole ladattu.
+
+| Kuva | Lähde | Kuvaaja | Käyttöehto | Arvio |
+|---|---|---|---|---|
+| [Duon promokuva, DSCF3214 (4896×3264, 10,8 Mt)](https://fullsteam.fi/fileadmin/press_downloads/fullsteam.fi/Artist_photos/DSCF3214_Ursus_Factory_kuva_Aki_Roukala.jpg) | [Fullsteamin artistisivu](https://fullsteam.fi/artists/detail/ursus-factory/) ja [Fullsteam Media -kuvapankki, kansio URSUS FACTORY](https://media.fullsteam.fi/Media/KOTIMAISET+-+DOMESTIC/URSUS+FACTORY/) (kansiossa on vain tämä yksi kuva) | Aki Roukala (tiedostonimestä, Fullsteamin ohjeen mukaan kuvaaja ilmoitetaan nimessä) | [Fullsteamin press-sivu](https://fullsteam.fi/en/press/): kuvia saa käyttää vapaasti "in connection with news related to the respective artists", kuvaajan nimi mainittava | ✅ toimitukselliseen käyttöön (uutiskirje ja some keikasta). Merkintä: **"Kuva: Aki Roukala"**. Rajaus: vain artistiin liittyvä uutis- ja tiedotuskäyttö, ei mainontaa. ⚠️ Kuva voi olla vanha: kuvan aikaleima on 29.10.2014, mutta se on ladattu kuvapankkiin 2.2.2026. Kameran kello voi olla väärässä, joten vertaa ulkonäköä tuoreisiin kuviin. |
+| [Tapahtumakuva EV123156 (768×470)](https://www.tiketti.fi/kuvat/EV123156_7_768x470.jpg) | [Tavastian tapahtumasivu](https://tavastiaklubi.fi/events/2027-04-09/ursus-factory-555/123156/) (pääkuva ja og:image), tiedosto Tiketin palvelimelta | ei mainittu | Tavastian sivulla ei ole kuvaajaa eikä käyttöehtoja, eikä Tavastialla ole löydettävää lehdistösivua (/media, /press, /lehdisto: 404) | ⚠️ Ehdot epäselvät. Kysy Tavastialta tai Fullsteamilta. Tarkista myös, onko kuva sama kuin Fullsteamin Roukalan kuva (ei verrattu, koska kuvia ei ladattu). |
+| Wikimedia Commons | [Commons-haku "Ursus Factory"](https://commons.wikimedia.org/w/index.php?search=%22Ursus+Factory%22+band&title=Special:MediaSearch&type=image) | | | ❌ Ei löytynyt kuvia yhtyeestä (⚠️ haku jäi osin kesken, ks. Mitä ei saatu). fi-Wikipedian artikkelissa ei ole kuvaa. |
+
+- ⚠️ Hakutuloksen tiivistelmän mukaan Aki Roukala on myös Lördagin, yhtyeen nykyisen levy-yhtiön, toinen vetäjä. Lisäksi Espoon tapahtumasivulla on Roukalan kuva yhtyeestä. Tätä ei ole tarkistettu.
+- 555-kokoonpanosta (viisi soittajaa) ei löytynyt yhtään kuvaa. Kaikki löydetyt kuvat ovat duokuvia.
+
 ## Mitä ei saatu
 
 - **Tauon syy, kesto ja yhtyeen oma kommentti**: ei löytynyt mistään. Ainoa lähde on Tavastian tiedote.
@@ -102,10 +116,14 @@ Tuorein arvio kuvaa kuitenkin aiempaa tunnelmallisempaa ja yhtenäisempää keik
 - **setlist.fm**: estää automaattiset haut (HTTP 202 -haaste). **Kaleva**: maksumuuri.
 - **Levyarviot *Ituasta*** ja **Kulttuuritalon 14.11.2026 keikan arvio**: ei löytynyt haulla.
 - **Yhtyeen virallinen sivu** on vanhentunut, eikä somea luettu (projektin linjaus).
+- **Kuvat:** Wikimedia Commonsin API rajoitti hakuja ("too many requests"), eikä rajoitusta kierretty. Yksi selainhaku ei löytänyt kuvia, mutta jäsenten (Pelkonen, Ripatti) Commons-hakuja ei saatu tehtyä. Lördagin tai Playgroundin press-sivua ei löytynyt. Tavastian/Tiketin tapahtumakuvan kuvaaja ja käyttöehdot ovat tuntemattomia.
 
 ## Lähteet
 
-- ✅ [Tavastia: Ursus Factory 555, 9.4.2027](https://tavastiaklubi.fi/events/2027-04-09/ursus-factory/123156/)
+- ✅ [Tavastia: Ursus Factory 555, 9.4.2027](https://tavastiaklubi.fi/events/2027-04-09/ursus-factory-555/123156/)
+- ✅ [Fullsteam: Press (kuvien käyttöehdot)](https://fullsteam.fi/en/press/) · [Fullsteam Media: URSUS FACTORY](https://media.fullsteam.fi/Media/KOTIMAISET+-+DOMESTIC/URSUS+FACTORY/)
+- ✅ [Wikimedia Commons: haku "Ursus Factory"](https://commons.wikimedia.org/w/index.php?search=%22Ursus+Factory%22+band&title=Special:MediaSearch&type=image) (ei tuloksia; API rajoitti hakuja)
+- ⚠️ [Espoo: tapahtumasivu (kuva: Aki Roukala)](https://www.espoo.fi/en/events/espooevents:agm6wwb6qq) (vain hakutulos)
 - [Tiketti: tapahtuma 123156](https://www.tiketti.fi/ursus-factory-555-tavastia-helsinki-lippuja/123156) (ei avautunut automaattisesti)
 - ✅ [Keikkalista.fi: Ursus Factory](https://www.keikkalista.fi/artisti/ursus-factory)
 - ✅ [Soundi 13.2.2026: "Ei tämä voisi olla sama bändi, jos tässä olisi muitakin kuin me"](https://www.soundi.fi/jutut/ei-tama-voisi-olla-sama-bandi-jos-tassa-olisi-muitakin-kuin-me-haastattelussa-ursus-factory/)
