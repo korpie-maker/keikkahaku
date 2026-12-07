@@ -12,16 +12,24 @@ venue, keikkalista.fi-linkki). Tee jokaiselle näin:
    loppuunmyyntimerkintä ("Loppuunmyyty" nimessä tai hinnassa, tai
    `SoldOut` JSON-LD:n `offers`-kohdassa). Poimi sivulta lipunmyyjän linkki
    (tiketti.fi, lippu.fi, ticketmaster.fi, venuen oma kauppa jne.).
-2. **Lipunmyyjän sivu**: yritä lukea sivun näkyvä teksti tai JSON-LD.
-   - Tiketti vaatii evästeet: `curl -sL -c jar -b jar -A "Mozilla/5.0" <url>`.
-     Varsinainen myyntitila ladataan sivulle erikseen, joten tavallinen
-     sivuhaku ei yleensä kerro sitä. Älä kutsu sivuston sisäisiä
-     rajapintoja äläkä kierrä jonoja tai estoja.
+2. **Venuen oma tapahtumasivu selaimella (tärkein lähde)**: lipunmyyjien
+   lippuosiot latautuvat vasta selaimessa, joten tavallinen `curl` ei näe
+   niitä. Avaa sivu apuskriptillä:
+   `node tyokalut/nayta_sivu.js <venuen tapahtumasivu>`
+   Se tulostaa näkyvän tekstin (lipputyypit, hinnat, "Loppuunmyyty"-tekstit)
+   ja lippujen värimerkit. Tiketin upotetussa lippuosiossa (esim. Tavastia)
+   jokaisen lipputyypin vieressä on piste: `indicator-green` = myynnissä
+   (käyttäjän varmistama 7.12.2026). Muita värejä (esim. keltainen/punainen)
+   ei ole vielä nähty: kirjaa väri sellaisenaan ja tulkitse varoen
+   (keltainen todennäköisesti vähissä, punainen loppu). Jos sivulla on
+   "LISÄÄ KORIIN" ja hinnat, myynti on käynnissä.
+   Venueiden sivut: Korjaamo (korjaamo.fi), On the Rocks (rocks.fi),
+   Tavastia (tavastiaklubi.fi) jne. Etsi keikka venuen ohjelmasivulta.
+3. **Lipunmyyjän sivu**: kokeile samaa apuskriptiä lipunmyyjän sivulle.
+   - Älä kutsu sivustojen sisäisiä rajapintoja äläkä kierrä jonoja tai
+     estoja. Tiketin oma sivu ohjaa usein jonotuspalveluun (queue-it).
    - lippu.fi (Eventim) ja Ticketmaster estävät usein automaattiset haut.
      Kirjaa silloin "ei saatu".
-3. **Venuen oma sivu / tapahtumasivu**: monet venuet (Korjaamo, On the Rocks,
-   Tavastia...) merkitsevät loppuunmyynnin omalle sivulleen. Etsi keikka
-   venuen ohjelmasivulta.
 4. Halutessasi lyhyt verkkohaku "<artisti> <venue> loppuunmyyty".
 
 ## Tila (valitse yksi)

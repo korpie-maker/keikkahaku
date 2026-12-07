@@ -8,7 +8,7 @@
 
 - **Pe 9.4.2027, Tavastia, Helsinki. Ovet klo 19.00, K-18** ✅ (Tavastian tapahtumasivu). Soittoaikaa ei ole ilmoitettu.
 - Keikan nimi on **"Ursus Factory 555"**. Lavalla on viisihenkinen erikoiskokoonpano: duo sekä sellisti, viulisti ja käyrätorvisti ✅ (Tavastia).
-- **Hinta:** Tavastian sivulla lukee "42 € Ovelta" ✅. Ennakkolipun hinta ei näy sivulla. Eteispalvelu maksaa 4 € ✅.
+- **Hinta:** Tavastian sivulla lukee "42 € Ovelta" ✅. Ennakkoliput (päivitetty 7.12.): peruslippu 37,50 €, ympäristölippu 40,50 €, myynnissä ✅ (Tavastian sivun lippuosio selaimella, käyttäjä varmisti). Eteispalvelu maksaa 4 € ✅.
 - **Ei keikkalista.fi:n listalla, lähde: Tavastian tiedote.** Keikkalista.fi:n artistisivulla lukee 7.12. "Ei tulevia keikkoja juuri nyt" ✅.
 - **Loppuunmyynti:** ei tietoa keikkalista.fi:stä. Lipunmyyjä on [Tiketti, tapahtuma 123156](https://www.tiketti.fi/ursus-factory-555-tavastia-helsinki-lippuja/123156). Tiketin sivu ohjautui automaattisessa haussa jonotuspalveluun (queue-it), joten myyntitilannetta ei tarkistettu.
 - **Lämppäreitä ei ole ilmoitettu** (Tavastia).
