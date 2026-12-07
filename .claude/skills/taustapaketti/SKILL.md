@@ -23,13 +23,21 @@ analyysi ja tutkimus jäävät käyttäjälle. Esimerkki hyväksytystä tasosta:
    "<artisti> keikka-arvio". Painota tuoreita arvioita (nykyinen kiertue ja
    kokoonpano). Lue arviot itse, älä luota hakutulosten tiivistelmiin.
 5. **Settilistat**: setlist.fm, jos saatavilla.
-6. **Kuvat** (vain linkit, ei latauksia): etsi julkaisukelpoisia kuvia
-   käyttöoikeuksineen tässä järjestyksessä:
-   - venuen tai promoottorin tapahtumasivun / lehdistösivun kuva (yleensä
-     tarkoitettu keikan markkinointiin; kuvaaja usein mainittu)
-   - levy-yhtiön tai artistin press-sivu / EPK ("press", "media", "lehdistö")
-   - Wikimedia Commons (lisenssi ja tekijä tiedostosivulta)
-   Kirjaa jokaisesta: linkki kuvaan, lähdesivu, kuvaaja, käyttöehto ja arvio.
+6. **Kuvat** (vain linkit, ei latauksia): etsi **käytettäviä** kuvia, joiden
+   käyttöehto löytyy lähteestä.
+   - **Tavoite: 2–3 pystykuvaa** (some, mobiili edellä) ja **1–2 vaakakuvaa**
+     (saitti). Pystykuvat ensin.
+   - **Livekuvat ensin**, staattiset promokuvat vain, jos käytettäviä
+     livekuvia ei löydy. Tuoreet ennen vanhoja (nykyinen kokoonpano).
+   - Lähteet tässä järjestyksessä:
+     - Wikimedia Commons (livekuvia usein; lisenssi, tekijä ja koko
+       tiedostosivulta; hae myös artistin kategoria "Category:<artisti>")
+     - keikkamyyntiagentuurin tai levy-yhtiön kuvapankki / press-sivu
+       (esim. Fullsteam Media), venuen tai promoottorin lehdistösivu
+   - Selvitä kuvan koko ja suunta (leveys × korkeus): pysty = korkeus >
+     leveys. Jos käytettäviä pystykuvia ei ole, mainitse vaakakuva, josta voi
+     rajata pystykuvan, ja kerro, salliiko lisenssi muokkauksen (CC BY ja CC
+     BY-SA sallivat; lehdistökuvien ehdot vaihtelevat).
 
 ## Paketin rakenne (tiedosto `taustat/<artisti>.md`)
 
@@ -42,10 +50,13 @@ analyysi ja tutkimus jäävät käyttäjälle. Esimerkki hyväksytystä tasosta:
 5. **Levytykset**
 6. **Live-esiintyjänä**: arviot (julkaisu, paikka, päivämäärä, lyhyet sitaatit)
    ja toistuvat teemat, myös kriittiset huomiot
-7. **Kuvat**: taulukko (kuva, lähde, kuvaaja, käyttöehto, arvio).
-   Arvio: ✅ julkaistu lehdistö-/promokäyttöön tai vapaa lisenssi (kerro
-   vaadittu kuvaajamerkintä) · ⚠️ ehdot epäselvät, kysy lupa · ❌ ei käyttöön
-   (esim. fanikuvat, kuvapalvelut, some-julkaisut, keikkalista.fi)
+7. **Kuvat**: vain käytettävät kuvat, kaksi taulukkoa: **Pysty** ja **Vaaka**.
+   Sarakkeet: kuva (linkki), live/promo, vuosi, koko, kuvaaja ja vaadittu
+   merkintä (esim. "Kuva: Aki Roukala" tai "CC BY 4.0 / tekijä"), käyttöehto
+   ja rajaukset (esim. vain toimituksellinen käyttö, ei mainontaan).
+   Jos tavoitemäärä ei täyty, sano se. Lupaa vaativat tai epäselvät kuvat eivät
+   kuulu taulukkoon: mainitse ne yhdellä rivillä vinkkinä ("lupa kysyttävä:
+   <lähde/kuvaaja>"), älä linkitä.
 8. **Mitä ei saatu**: estetyt tai puuttuvat lähteet
 9. **Lähteet** linkkeinä
 
@@ -56,8 +67,9 @@ analyysi ja tutkimus jäävät käyttäjälle. Esimerkki hyväksytystä tasosta:
 - Sitaatit lyhyitä (alle ~25 sanaa) ja lähteellä merkittyjä. Ei kopioitua tekstiä.
 - Merkitse ristiriidat lähteiden välillä.
 - Kirjoita suomeksi, tiiviisti.
-- Kuvista vain linkit: älä lataa kuvia repoon. Älä merkitse kuvaa ✅:ksi,
-  ellei käyttöehto löydy lähteestä. Huomaa: lehdistökuvan ehdot rajaavat
+- Kuvista vain linkit: älä lataa kuvia repoon. Listaa kuva vain, jos
+  käyttöehto löytyy lähteestä. Ei fanikuvia, kuvapalveluita, somejulkaisuja,
+  medioiden omia kuvia eikä keikkalista.fi:n kuvia. Huomaa: lehdistökuvan ehdot rajaavat
   usein käytön toimitukselliseen sisältöön, ei mainontaan; kirjaa rajaus.
 - Monet sivustot (AllMusic, setlist.fm, Bandcamp, osa medioista) estävät
   automaattiset haut, ja osa medioista on maksumuurin takana: kerro tämä
