@@ -1,6 +1,6 @@
 # Havukruunu: taustapaketti
 
-*Päivitetty 7.12.2026: kuvaosio lisätty*
+*Päivitetty 7.12.2026: kuvaosio lisätty ja tarkennettu*
 
 *Koottu 7.12.2026*
 
@@ -92,18 +92,33 @@ Kaaoszinen arvio: puhdasta laulua ja kuoro-osioita on enemmän kuin ennen, ja le
 
 ## Kuvat
 
-Vain linkit, kuvia ei ole ladattu. Tarkistettu 7.12.2026.
+Vain linkit, kuvia ei ole ladattu. Tarkistettu 7.12.2026. Kaikki alla olevat ovat Wikimedia Commonsista ([kategoria, 26 kuvaa](https://commons.wikimedia.org/wiki/Category:Havukruunu_-_Dark_Troll_Open_Air_2018)): Dark Troll Open Air, Bornstedt, Saksa, 11.5.2018.
 
-| Kuva | Lähde | Kuvaaja | Käyttöehto | Arvio |
-|---|---|---|---|---|
-| [Korjaamon tapahtumakuva](https://korjaamo.fi/wp-content/uploads/2026/10/havukruununettisivut-100.jpg) (2223×1356) | [Korjaamon tapahtumasivu](https://korjaamo.fi/tapahtumat/havukruunu-sepulchral-curse/) | ei mainittu sivulla eikä kuvan tiedoissa (Korjaamon WP-mediakirjasto: ei kuvatekstiä) | ei mainittu. Venue käyttää kuvaa tämän keikan markkinointiin. Sivun alt-teksti on "Havukruunu, Sepulchral Curse", joten kuvassa voi olla molemmat bändit tai juliste. | ⚠️ todennäköisin keikkakuva, mutta kysy kuvaaja ja lupa Korjaamolta |
-| [Bändikuva Heidi Koseniukselta](https://rushonrock.com/wp-content/uploads/2025/02/havu24_1_heidi-kosenius.jpg) ja [toinen kuva](https://rushonrock.com/wp-content/uploads/2025/02/havu_fire_heidi-kosenius-852x1024.jpg) (*Tavastland*-kauden promokuvia) | [Rush On Rock -haastattelu 25.2.2025](https://rushonrock.com/2025/02/25/exclusive-interview-havukruunu/) | Heidi Kosenius ✅ ("Havukruunu photos by Heidi Kosenius") | ehtoja ei löytynyt. Kuvat ovat ilmeisesti levy-yhtiön promokuvia, mutta virallista lehdistösivua ei löytynyt. Älä käytä mediasta kopioituna. | ⚠️ pyydä tiedosto ja ehdot Svart Recordsilta tai Nem Agencyltä. Kuvaajamerkintä: Heidi Kosenius |
-| [Svartin artistisivun kuva](https://svartrecords.com/pictures/havukruunu-0680b70db9f514.jpeg) | [Svart Records: Havukruunu](https://svartrecords.com/en/artist/havukruunu/13003) | ei mainittu | verkkokaupan sivu ("© Svart Records"), ei lehdistöehtoja | ⚠️ kysy Svartilta. Saattaa olla sama Koseniuksen kuva, ei varmistettu |
-| [Nem Agencyn artistikuva](https://nem.fi/wp-content/uploads/2025/12/Nayttokuva-2025-12-10-111152.jpg) | [Nem Agency: Havukruunu](https://nem.fi/artists/havukruunu/) | ei mainittu | ei mainittu. Tiedostonimen mukaan kuvakaappaus. Viralliset materiaalit ovat salasanan takana olevassa materiaalipankissa ("For Promoters"). | ⚠️ pyydä materiaalipankin tunnus agentuurilta (Aki Juvonen, aki@nem.fi) |
-| [Wikimedia Commons: 26 livekuvaa](https://commons.wikimedia.org/wiki/Category:Havukruunu_-_Dark_Troll_Open_Air_2018), esim. [kuva 24](https://commons.wikimedia.org/wiki/File:Havukruunu_Dark_Troll_2018_24.jpg) | Wikimedia Commons (Dark Troll Open Air, Bornstedt, Saksa, 11.5.2018) | Stefan Bollmann (S. Bollmann) | {{Attribution}}-lisenssi: vapaa käyttö, kunhan tekijä mainitaan ✅ (tiedostosivu) | ✅ vapaa lisenssi. Merkintä: "Kuva: Stefan Bollmann / Wikimedia Commons". **Huom:** kuva on vuodelta 2018, ja kokoonpano on sen jälkeen muuttunut (basisti) |
-| Chaoszinen livekuva Hellsinki Metal Festivalilta 2024 ([kuva](https://chaoszine.net/wp-content/uploads/2024/08/havukruunu-hellsinki-metal-festival-2024-kai-lukander.jpg)) | [Chaoszine](https://chaoszine.net/havukruunu-will-release-tavastland-full-length-on-february-28th-via-svart-records) | Kai Lukander (tiedostonimen mukaan) ⚠️ | median oma kuva | ❌ ei käyttöön (median kuva) |
+- **Käyttöehto** ✅ (tiedostosivu): {{Attribution}}-lisenssi. Kaikki käyttö on sallittu, myös kaupallinen käyttö ja muokkaus (rajaus), kunhan tekijä mainitaan. **Merkintä: "Kuva: Stefan Bollmann / Wikimedia Commons".**
+- **Rajaukset:** Commonsin persoonallisuusoikeusvaroitus (Personality rights warning). Toimitukselliseen käyttöön sopii, mutta mainonnassa kuvattujen henkilöiden suostumus voi olla tarpeen.
+- **Huom:** kuvat ovat vuodelta 2018, eli kokoonpano on vanha (basisti vaihtunut sen jälkeen). Commons ei nimeä kuvattuja soittajia, eikä heitä tunnistettu tässä.
+- Kuvat valittiin esikatselukuvien perusteella, koska tiedostosivujen kuvausteksti on kaikissa sama. Viittä kuvaa (09, 10, 14, 18, 26) ei nähty Commonsin pyyntörajoituksen vuoksi. Ne ovat myös täysikokoisia (pysty, paitsi 10 vaaka).
 
-**Suositus:** julkaisuun Korjaamon tapahtumakuva tai Koseniuksen promokuva sen jälkeen, kun kuvaaja ja ehdot on varmistettu. Varmasti vapaasti käytettävissä ovat vain Commonsin kuvat vuodelta 2018. Lehdistökuvan ehdot rajaavat käytön yleensä toimitukselliseen sisältöön, joten mainontaan ei ilman erillistä lupaa.
+### Pysty (tavoite 2–3 ✅)
+
+| Kuva | Tyyppi | Vuosi | Koko (L × K) | Kuvaaja ja merkintä | Käyttöehto ja rajaukset |
+|---|---|---|---|---|---|
+| [Havukruunu Dark Troll 2018 07](https://commons.wikimedia.org/wiki/File:Havukruunu_Dark_Troll_2018_07.jpg): laulava kitaristi lähikuvassa, tumma tausta | live | 2018 | 3840 × 5760 | Stefan Bollmann, "Kuva: Stefan Bollmann / Wikimedia Commons" | Attribution: vapaa käyttö, kun tekijä mainitaan. Persoonallisuusoikeusvaroitus |
+| [Havukruunu Dark Troll 2018 23](https://commons.wikimedia.org/wiki/File:Havukruunu_Dark_Troll_2018_23.jpg): kitaristi alakulmasta, savua, basisti taustalla | live | 2018 | 3648 × 5472 | sama | sama |
+| [Havukruunu Dark Troll 2018 24](https://commons.wikimedia.org/wiki/File:Havukruunu_Dark_Troll_2018_24.jpg): laulava kitaristi koko kuvassa, sininen valo | live | 2018 | 3616 × 5424 | sama | sama |
+
+Varalla: [06](https://commons.wikimedia.org/wiki/File:Havukruunu_Dark_Troll_2018_06.jpg) (laulava kitaristi, 3840 × 5760), [08](https://commons.wikimedia.org/wiki/File:Havukruunu_Dark_Troll_2018_08.jpg) (basisti, sininen valo, 3840 × 5760), [19](https://commons.wikimedia.org/wiki/File:Havukruunu_Dark_Troll_2018_19.jpg) (rumpali, 3627 × 5441).
+
+### Vaaka (tavoite 1–2 ✅)
+
+| Kuva | Tyyppi | Vuosi | Koko (L × K) | Kuvaaja ja merkintä | Käyttöehto ja rajaukset |
+|---|---|---|---|---|---|
+| [Havukruunu Dark Troll 2018 20](https://commons.wikimedia.org/wiki/File:Havukruunu_Dark_Troll_2018_20.jpg): ainoa yhteiskuva, kolme soittajaa lavalla | live | 2018 | 4689 × 3126 | Stefan Bollmann, "Kuva: Stefan Bollmann / Wikimedia Commons" | Attribution: vapaa käyttö, kun tekijä mainitaan. Persoonallisuusoikeusvaroitus |
+| [Havukruunu Dark Troll 2018 15](https://commons.wikimedia.org/wiki/File:Havukruunu_Dark_Troll_2018_15.jpg): kitaristi käsi ylhäällä ja basisti, savua | live | 2018 | 5760 × 3840 | sama | sama |
+
+Varalla: [05](https://commons.wikimedia.org/wiki/File:Havukruunu_Dark_Troll_2018_05.jpg) (laulava kitaristi lähikuvassa, 5760 × 3840).
+
+Lupa kysyttävä (tuoreempia kuvia, ei linkitetty): Korjaamo (tapahtumakuva, kuvaajaa ei mainita) · Heidi Kosenius / Svart Records (*Tavastland*-kauden promokuvat) · Nem Agency (materiaalipankki salasanan takana, Aki Juvonen).
 
 ## Mitä ei saatu
 
@@ -134,8 +149,4 @@ Vain linkit, kuvia ei ole ladattu. Tarkistettu 7.12.2026.
 - ⚠️ [Tuonela: galleria, Tavastia 22.1.2026](https://tuonelamagazine.com/gallery-22-1-2026-hellripper-havukruunu-tavastia-helsinki/)
 - ⚠️ [Deathfests: Maryland Deathfest -esittely](https://deathfests.com/band-spotlight/havukruunu/)
 - ✅ [Wikimedia Commons: Havukruunu, Dark Troll Open Air 2018](https://commons.wikimedia.org/wiki/Category:Havukruunu_-_Dark_Troll_Open_Air_2018)
-- ✅ [Rush On Rock: haastattelu 25.2.2025 (kuvat Heidi Kosenius)](https://rushonrock.com/2025/02/25/exclusive-interview-havukruunu/)
-- ✅ [Svart Records: Havukruunu](https://svartrecords.com/en/artist/havukruunu/13003)
-- ✅ [Nem Agency: Havukruunu](https://nem.fi/artists/havukruunu/) · [For Promoters (salasana)](https://nem.fi/for-promoters/)
-- [Chaoszine: Tavastland-julkistus](https://chaoszine.net/havukruunu-will-release-tavastland-full-length-on-february-28th-via-svart-records)
 - [setlist.fm](https://www.setlist.fm/setlists/havukruunu-1bd93974.html) · [Bandcamp](https://havukruunu.bandcamp.com/) · [Instagram](https://www.instagram.com/havukruunuband/) · [Spotify](https://open.spotify.com/artist/2ccokPZoXdXaj4yiZqMxIJ)
