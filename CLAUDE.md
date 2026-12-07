@@ -61,8 +61,9 @@ Uudet keikkajulkistukset ovat olennainen osa sisältöä.
    Huom: lippu.fi ei vastaa automaattisiin hakuihin, eikä Tiketin
    myyntitilaa saa sivulta; luotettavin lähde on venuen oma tapahtumasivu.
 2. Valintojen merkitseminen listalta.
-3. Valituille: loppuunmyyntitarkistus suoraan lipunmyyjältä (Tiketti,
-   Ticketmaster) kirjoitushetkellä; keikkalista.fi:n tieto on vajaa.
+3. ✅ Lipputilanne tarkistetaan kahdesti (käyttäjän päätös 7.12.): kerran
+   `/valitut`-ajossa (alkutilanne) ja uudelleen erikseen `/loppuunmyynti`-
+   komennolla juuri ennen julkaisua (kaikki tai nimetyt keikat).
 4. Valituille: taustapaketti. **Muoto on testattu ja hyväksytty**
    (`taustat/nubiyan-twist.md`); työtapa on taidossa
    `.claude/skills/taustapaketti/SKILL.md`. Käyttäjä: "tämä taso on toimiva,
