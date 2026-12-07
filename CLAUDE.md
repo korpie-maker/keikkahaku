@@ -42,6 +42,27 @@ Uudet keikkajulkistukset ovat olennainen osa sisältöä.
 - Menneet keikat poistuvat listasta ja muistista.
 - Somen automaattista lukemista ei rakenneta (käyttöehdot, hauraus).
 
+## Suunta: esitystapa ja brändi (keskusteltu 7.12.2026)
+
+- Yleisö: suomenkieliset livemusiikista kiinnostuneet. Harrastus, mutta
+  **monetisaatio ja brändi mukana alusta asti**.
+- Malli: **saitti on kotipesä** (poiminnat, kuratoitu lista, Euroopan
+  festivaalit, arkisto), **uutiskirje** kerran viikossa (oma tilaajalista on
+  arvokkain omaisuus), **some** nostoihin ja uusien lukijoiden hankintaan.
+  Kirjoitetaan kerran saitille, muut kanavat ohjaavat sinne.
+- Nykyinen GitHub Pages -lista on käyttäjän työkalu; julkinen saitti erikseen.
+- Ennen julkaisua: keikkalista.fi:n käyttöehdot (kriittinen, jos kaupallinen),
+  kuvien oikeudet, kaupallisen yhteistyön merkintä, tietosuoja tilaajalistalle.
+- Festivaaleille sama agenttimalli (festivaalitutkija) myöhemmin.
+- **Data ja julkaisu (7.12.2026)**: keikkalista.fi pysyy pohjadatana sisäiseen
+  työhön. LinkedEvents ei kata klubiskeneä, ja omat venuelukijat (73 venueta /
+  14 pv) olisivat liian raskaita. Julkaistaan vain nostoja ja omaa sisältöä:
+  faktat tarkistettuna alkuperäislähteestä, linkki venueen/lipunmyyjään, ei
+  keikkalista.fi:n tekstejä eikä kuvia. Kuratoitu lista saitille vasta
+  myöhemmin, ja silloin luvalla (keikkalista.fi:n ehdot, kohta 4).
+  Huom: nykyinen `lista.html` + `keikat.csv` ovat julkisessa reposta ja
+  Pages-sivulla, eli teknisesti julkinen kopio koosteesta (ratkaistava).
+
 ## Avoimet kysymykset
 
 - **Toimitustapa**: verkkosivu (GitHub Pages) on käytössä. Tarvitaanko lisäksi
@@ -74,6 +95,22 @@ Uudet keikkajulkistukset ovat olennainen osa sisältöä.
    (esim. vaihtuneet solistit) ovat erityisen arvokkaita.
    Verkko: pilviympäristössä "keikkahaku" on rajoittamaton verkkoyhteys
    (käyttäjän päätös), joten taustatyö tehdään tässä projektissa.
+
+**Seuraavalla kerralla (sovittu 7.12.2026):**
+
+5. **Listan yksityistäminen** (ensin, pieni työ): repo yksityiseksi ja
+   `lista.html` Cloudflare Pagesiin Cloudflare Accessin (ilmainen) taakse,
+   vain käyttäjän sähköposti. Käyttäjä luo Cloudflare-tilin, neuvo vaihe
+   vaiheelta. GitHub Actions toimii yksityisessäkin reposta.
+6. **Festivaalikokonaisuus** (Euroopan festivaalit saitille): festivaalitutkija-
+   agentti samalla mallilla (esiintyjäjulkistukset, liput, festivaalisivun
+   päivitys). Havukruunun agentuuri listasi jo kesän 2027 festareita.
+7. **Kuvat**: taustapaketissa vain käytettävät kuvat, livekuvat ensin,
+   2–3 pysty + 1–2 vaaka (testattu: Havukruunu). Myöhemmin tiedosto
+   agentuurien/levy-yhtiöiden kuvapankeista (esim. Fullsteam Media avoin,
+   Nem Agency salasanan takana – tunnus pyydettävä).
+8. Myöhemmin: brändin nimi ja verkko-osoite, alustan valinta (Ghost
+   ehdolla), sisältösuunnitelma, listasivun valintaruudut.
 
 ## Julkistusten nopeus (taustaa)
 
