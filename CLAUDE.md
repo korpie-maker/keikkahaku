@@ -42,6 +42,19 @@ Uudet keikkajulkistukset ovat olennainen osa sisältöä.
 - Menneet keikat poistuvat listasta ja muistista.
 - Somen automaattista lukemista ei rakenneta (käyttöehdot, hauraus).
 
+## Suunta: esitystapa ja brändi (keskusteltu 7.12.2026)
+
+- Yleisö: suomenkieliset livemusiikista kiinnostuneet. Harrastus, mutta
+  **monetisaatio ja brändi mukana alusta asti**.
+- Malli: **saitti on kotipesä** (poiminnat, kuratoitu lista, Euroopan
+  festivaalit, arkisto), **uutiskirje** kerran viikossa (oma tilaajalista on
+  arvokkain omaisuus), **some** nostoihin ja uusien lukijoiden hankintaan.
+  Kirjoitetaan kerran saitille, muut kanavat ohjaavat sinne.
+- Nykyinen GitHub Pages -lista on käyttäjän työkalu; julkinen saitti erikseen.
+- Ennen julkaisua: keikkalista.fi:n käyttöehdot (kriittinen, jos kaupallinen),
+  kuvien oikeudet, kaupallisen yhteistyön merkintä, tietosuoja tilaajalistalle.
+- Festivaaleille sama agenttimalli (festivaalitutkija) myöhemmin.
+
 ## Avoimet kysymykset
 
 - **Toimitustapa**: verkkosivu (GitHub Pages) on käytössä. Tarvitaanko lisäksi
