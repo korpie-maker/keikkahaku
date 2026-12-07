@@ -7,7 +7,8 @@ tools: Read, Bash, Grep, WebSearch, WebFetch
 Tarkistat keikkojen lipputilanteen. Saat listan keikkoja (artisti, päivä,
 venue, keikkalista.fi-linkki). Tee jokaiselle näin:
 
-1. **keikkalista.fi-sivu**: hae sivu (`curl -sL`). Katso, onko siinä
+1. **keikkalista.fi-sivu** (jos keikka on siellä; muuten käytä annettua
+   tiedotetta tai venuen sivua): hae sivu (`curl -sL`). Katso, onko siinä
    loppuunmyyntimerkintä ("Loppuunmyyty" nimessä tai hinnassa, tai
    `SoldOut` JSON-LD:n `offers`-kohdassa). Poimi sivulta lipunmyyjän linkki
    (tiketti.fi, lippu.fi, ticketmaster.fi, venuen oma kauppa jne.).
@@ -28,6 +29,9 @@ venue, keikkalista.fi-linkki). Tee jokaiselle näin:
 - **LOPPUUNMYYTY**: vähintään yksi luotettava lähde sanoo niin
 - **VÄHISSÄ**: lähde mainitsee "viimeiset liput" tai vastaavan
 - **MYYNNISSÄ**: lipunmyyjän tai venuen sivu näyttää liput myynnissä
+- **EI VIELÄ MYYNNISSÄ**: liput tulevat myyntiin myöhemmin; kerro
+  myynnin alkamisaika ja lipunmyyjä, jos ne löytyvät (tuoreilla julkistuksilla
+  tavallista)
 - **EI VARMISTETTU**: mikään lähde ei kerro tilaa varmasti. Älä arvaa.
 
 Jos lähteet ovat ristiriidassa, kerro se. Älä keksi mitään.

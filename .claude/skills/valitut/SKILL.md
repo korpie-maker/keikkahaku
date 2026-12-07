@@ -15,7 +15,15 @@ Havukruunu 12.12.") tai listasivun "Kopioi valitut" -napin tuloksena.
    työhaara on mainin päällä (botti commitoi mainiin päivittäin).
 2. **Tunnista keikat** tiedostosta `keikat.csv` (artisti + päivämäärä).
    Poimi: artisti, tapahtuma, päivä, klo, venue, kaupunki, linkki.
-   Jos keikkaa ei löydy tai osumia on useita, kysy käyttäjältä ennen jatkamista.
+   `keikat.csv` sisältää vain listan keikat (seuraavat 14 pv + uudet
+   julkistukset). **Jos keikkaa ei ole siellä** (kauempana tulevaisuudessa,
+   rajattu pois tai tuore julkistus, jota keikkalista.fi ei vielä tunne):
+   - käytä käyttäjän antamia tietoja ja linkkiä (esim. venuen tai promoottorin
+     tiedote), muuten etsi keikka keikkalista.fi:stä, venuen sivulta tai
+     verkkohaulla
+   - jos artisti, päivä ja venue eivät selviä varmasti, kysy käyttäjältä
+   - merkitse yhteenvetoon lähde ("ei listalla, lähde: ...")
+   Jos osumia on useita, kysy käyttäjältä ennen jatkamista.
 3. **Käynnistä apuagentit rinnakkain samassa viestissä** (Agent-työkalu):
    - yksi `taustatutkija` per keikka (pääartisti; ei lämppäreitä)
    - yksi `loppuunmyynti`-agentti, joka saa kaikki keikat kerralla
