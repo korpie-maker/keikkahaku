@@ -53,7 +53,13 @@ Uudet keikkajulkistukset ovat olennainen osa sisältöä.
 
 ## Seuraavat askeleet
 
-1. Tarkista, että päivittäinen ajo ja Pages-sivu toimivat (GitHub → Actions).
+1. ✅ Päivittäinen ajo ja Pages-sivu toimivat (tarkistettu 7.12.2026).
+   ✅ Apuagentit rakennettu ja testattu 7.12. (Dungen, Havukruunu, Nubiyan Twist):
+   `/valitut` ajaa rinnakkain `taustatutkija`-agentit (yksi per keikka) ja
+   `loppuunmyynti`-agentin, yhteenveto tiedostoon `valinnat/<pvm>.md`.
+   `/loppuunmyynti` tarkistaa lipputilanteen uudelleen ennen julkaisua.
+   Huom: lippu.fi ei vastaa automaattisiin hakuihin, eikä Tiketin
+   myyntitilaa saa sivulta; luotettavin lähde on venuen oma tapahtumasivu.
 2. Valintojen merkitseminen listalta.
 3. Valituille: loppuunmyyntitarkistus suoraan lipunmyyjältä (Tiketti,
    Ticketmaster) kirjoitushetkellä; keikkalista.fi:n tieto on vajaa.
