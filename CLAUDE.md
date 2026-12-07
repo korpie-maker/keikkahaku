@@ -54,6 +54,14 @@ Uudet keikkajulkistukset ovat olennainen osa sisältöä.
 - Ennen julkaisua: keikkalista.fi:n käyttöehdot (kriittinen, jos kaupallinen),
   kuvien oikeudet, kaupallisen yhteistyön merkintä, tietosuoja tilaajalistalle.
 - Festivaaleille sama agenttimalli (festivaalitutkija) myöhemmin.
+- **Data ja julkaisu (7.12.2026)**: keikkalista.fi pysyy pohjadatana sisäiseen
+  työhön. LinkedEvents ei kata klubiskeneä, ja omat venuelukijat (73 venueta /
+  14 pv) olisivat liian raskaita. Julkaistaan vain nostoja ja omaa sisältöä:
+  faktat tarkistettuna alkuperäislähteestä, linkki venueen/lipunmyyjään, ei
+  keikkalista.fi:n tekstejä eikä kuvia. Kuratoitu lista saitille vasta
+  myöhemmin, ja silloin luvalla (keikkalista.fi:n ehdot, kohta 4).
+  Huom: nykyinen `lista.html` + `keikat.csv` ovat julkisessa reposta ja
+  Pages-sivulla, eli teknisesti julkinen kopio koosteesta (ratkaistava).
 
 ## Avoimet kysymykset
 
