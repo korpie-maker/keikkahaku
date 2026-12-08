@@ -130,19 +130,53 @@ def muunna(keikka: dict, lisa: dict) -> dict:
     artisti = ", ".join(e.get("name", "") for e in esiintyjat if e.get("name"))
     alku = keikka.get("startDate", "")
     nimi = keikka.get("name", "").replace("­", "")   # näkymättömät tavutusmerkit pois
+    paiva = lue_paiva(alku)
+    klo = lisa.get("start_time") or (alku[11:16] if "T" in alku else "")
+    # Lähteessä on joskus päivämäärä luettu kellonajaksi (11.12. -> "11:12")
+    if klo == f"{paiva.day:02d}:{paiva.month:02d}":
+        klo = ""
 
     return {
         "artisti": (artisti or nimi).replace("­", ""),
         "tapahtuma": nimi,
         "venue": paikka.get("name", ""),
         "kaupunki": osoite.get("addressLocality", "") or lisa.get("venue_city", ""),
-        "paiva": lue_paiva(alku),
-        "klo": lisa.get("start_time") or (alku[11:16] if "T" in alku else ""),
+        "paiva": paiva,
+        "klo": klo,
         "genre": lisa.get("genre") or "",
         "hinta": lisa.get("price") or "",
         "loppuunmyyty": on_loppuunmyyty(keikka, lisa),
         "linkki": keikka.get("url", ""),
     }
+
+
+def keikkakortit(html: str) -> list[dict]:
+    """Sivun keikkakortit ("Kaikki keikat" -osio).
+
+    Kortit ovat ainoa paikka, jossa on sivun KAIKKI keikat linkkeineen:
+    JSON-LD-datassa on vain 30 ensimmäistä, vaikka sivulla voi olla yli 70.
+    Sivun alun "suosittuja"-nostot jätetään pois (ne ovat muilta päiviltä).
+    """
+    alku = html.find('id="kaikki-gigs"')
+    if alku < 0:
+        return []
+    kortit = []
+    for linkki, sisalto in re.findall(
+        r'<a class="gcell" href="(/keikat/[^"]+)"(.*?)</a>', html[alku:], re.S
+    ):
+        paiva = re.search(r"(\d{4}-\d{2}-\d{2})$", linkki)
+        nimi = re.search(r'<h3 class="gcn">(.*?)</h3>', sisalto, re.S)
+        if not (paiva and nimi):
+            continue
+        venue = re.search(r'<div class="gcvenue">(.*?)</div>', sisalto, re.S)
+        venue = htmllib.unescape(re.sub(r"<!-- -->", "", venue.group(1))) if venue else ""
+        kortit.append({
+            "url": PERUS_URL + linkki,
+            "name": htmllib.unescape(nimi.group(1)),
+            "paiva": paiva.group(1),
+            "venue": venue.rsplit(", ", 1)[0],
+        })
+    return kortit
 
 
 def hae_kaupunki(kaupunki: str) -> list[dict]:
@@ -151,19 +185,27 @@ def hae_kaupunki(kaupunki: str) -> list[dict]:
     for sivu in range(1, MAKS_SIVUJA + 1):
         url = f"{PERUS_URL}/{kaupunki}" + (f"/sivu/{sivu}" if sivu > 1 else "")
         html = hae_sivu(url)
-        keikat = jsonld_keikat(html) if html else []
-        if not keikat:
+        kortit = keikkakortit(html) if html else []
+        if not kortit:
             break
         lisat = lisatiedot(html)
-        for keikka in keikat:
-            if not keikka.get("startDate"):
-                continue
-            avain = (
-                keikka.get("name", ""),
-                lue_paiva(keikka["startDate"]).isoformat(),
-                (keikka.get("location") or {}).get("name", ""),
-            )
-            tulos.append(muunna(keikka, lisat.get(avain, {})))
+        jsonld = {k.get("url", ""): k for k in jsonld_keikat(html)}
+        for kortti in kortit:
+            lisa = lisat.get((kortti["name"], kortti["paiva"], kortti["venue"]))
+            if lisa is None:   # varalla: haku pelkällä nimellä ja päivällä
+                lisa = next((v for (n, p, _), v in lisat.items()
+                             if n == kortti["name"] and p == kortti["paiva"]), {})
+            # JSON-LD (esiintyjät, myyntitilanne) on vain osalle keikoista;
+            # muille rakennetaan sama muoto kortin ja lisätietojen pohjalta.
+            keikka = jsonld.get(kortti["url"]) or {
+                "name": kortti["name"],
+                "url": kortti["url"],
+                "startDate": kortti["paiva"],
+                "location": {"name": lisa.get("venue_name") or kortti["venue"]},
+            }
+            if lisa.get("artist") and not keikka.get("performer"):
+                keikka["performer"] = {"name": lisa["artist"]}
+            tulos.append(muunna(keikka, lisa))
         time.sleep(TAUKO_SEKUNTIA)
     print(f"  {kaupunki}: {sivu - 1} sivua, {len(tulos)} keikkaa")
     return tulos

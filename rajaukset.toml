@@ -11,7 +11,7 @@ poistettavat_venuet = [
 ]
 
 # Laivakeikat (vertailu venuen nimeen)
-laivat = ["M/S ", "Viking", "Silja", "Tallink", "Eckerö"]
+laivat = ["M/S ", "Viking", "Silja", "Tallink", "Eckerö", "Baltic Princess"]
 
 # Kirkkokonsertit (vertailu venuen nimeen)
 kirkot = ["kirkko", "kyrka", "kyrkan", "kappeli", "church"]
