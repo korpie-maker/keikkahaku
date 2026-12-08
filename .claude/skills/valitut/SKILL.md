@@ -26,7 +26,13 @@ Havukruunu 12.12.") tai listasivun "Kopioi valitut" -napin tuloksena.
    Jos osumia on useita, kysy käyttäjältä ennen jatkamista.
 3. **Käynnistä apuagentit rinnakkain samassa viestissä** (Agent-työkalu):
    - yksi `taustatutkija` per keikka (pääartisti; ei lämppäreitä)
-   - yksi `loppuunmyynti`-agentti, joka saa kaikki keikat kerralla
+   - yksi `loppuunmyynti`-agentti, joka saa kaikki keikat kerralla.
+     **Jätä agentilta pois keikat, joiden lipunmyynti ei ole vielä alkanut**
+     (selviää jo vaiheessa 2 venuen tai lipunmyyjän sivulta, esim. "Myyntiin
+     pe 11.12. klo 11"). Kirjaa niille yhteenvetoon tilaksi
+     **EI VIELÄ MYYNNISSÄ** + myynnin alkamisaika (ja mahdolliset
+     ennakkomyynnit) + lähde. Jos kaikki keikat ovat tällaisia, agenttia ei
+     käynnistetä lainkaan. (Käyttäjän päätös 8.12.2026, DJ Shadow.)
    Anna jokaiselle agentille keikan tiedot CSV:stä ja tämän päivän päivämäärä.
    Jos agenttityyppejä ei ole saatavilla (esim. istunto alkoi ennen niiden
    lisäämistä), käytä `general-purpose`-agenttia ja käske sitä lukemaan
@@ -37,6 +43,10 @@ Havukruunu 12.12.") tai listasivun "Kopioi valitut" -napin tuloksena.
    - jokaiselle keikalle: linkki taustapakettiin + agentin nostot ja puutteet
 5. **Tarkista** jokainen uusi/päivitetty `taustat/*.md` silmäillen: rakenne
    SKILL-ohjeen mukainen, ✅/⚠️-merkinnät mukana, ei keksittyä tietoa.
-6. **Tallenna GitHubiin**: commit + push työhaaraan.
-7. **Vastaa käyttäjälle lyhyesti**: loppuunmyyntitaulukko + yksi rivi per
+6. **Kirjaa ajankäyttö**: lisää jokaisesta taustatutkija-ajosta rivi
+   tiedostoon `mittaukset/taustapaketit.md` (kesto, työkalukutsut ja tokenit
+   agentin valmistumisilmoituksesta, hitain vaihe paketin `Työn kesto`
+   -osiosta).
+7. **Tallenna GitHubiin**: commit + push työhaaraan.
+8. **Vastaa käyttäjälle lyhyesti**: loppuunmyyntitaulukko + yksi rivi per
    keikka (tärkein nosto tai muutos) + linkit tiedostoihin. Ei koko paketteja.

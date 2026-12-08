@@ -100,6 +100,21 @@ Uudet keikkajulkistukset ovat olennainen osa sisältöä.
    Verkko: pilviympäristössä "keikkahaku" on rajoittamaton verkkoyhteys
    (käyttäjän päätös), joten taustatyö tehdään tässä projektissa.
 
+**Tehty 8.12.2026:**
+
+- Korjattu iso hakuvirhe: noin puolet keikoista puuttui (JSON-LD:n 30 keikan
+  raja, ks. Nykytila). 8.12. virheellisesti uusiksi merkityt keikat
+  merkitty vanhoiksi; uutuuslista on luotettava 9.12. alkaen.
+- Uudet julkistukset -osio rajattu seuraaviin 14 päivään (kärkivenuet
+  ensin); myöhemmät uutuudet kaupunkilistoissa UUSI-merkinnällä.
+- `/valitut` testattu listan ulkopuoliselle tuoreelle julkistukselle
+  (DJ Shadow, Allas Live 19.7.2027): toimii venuen linkillä. Uusi sääntö:
+  jos lipunmyynti ei ole alkanut, lipputilanneagenttia ei ajeta.
+- **Ajankäytön mittaus**: taustatutkija kirjaa vaiheiden keston paketin
+  loppuun (`## Työn kesto`), kokonaisluvut tiedostoon
+  `mittaukset/taustapaketit.md`. Tavoite: hahmottaa, mihin aikaa kuluu, ja
+  tehostaa prosessia. Analysoidaan, kun mittauksia on muutamasta paketista.
+
 **Seuraavalla kerralla (sovittu 7.12.2026):**
 
 5. **Listan yksityistäminen** (ensin, pieni työ): repo yksityiseksi ja
