@@ -27,9 +27,24 @@ taustapaketin.
    estää automaattiset haut, älä yritä kiertää estoa: kirjaa se kohtaan
    "Mitä ei saatu".
 
+## Ajankäytön mittaus (käyttäjän pyyntö 8.12.2026)
+
+Tavoite on selvittää, mihin aikaa kuluu, ja tehostaa prosessia.
+
+- Kirjaa kellonaika jokaisen vaiheen alussa komennolla `date +%H:%M:%S`
+  (Bash). Vaiheet: 1 keikan tiedot, 2 artistin tunnistus (MusicBrainz),
+  3 perustiedot (Wikipedia, virallinen sivu), 4 live-arviot, 5 settilistat,
+  6 kuvat, 7 kirjoittaminen ja tarkistus. Kirjaa lopuksi myös päättymisaika.
+- Laske jokaiselle vaiheelle: kesto (min), hakujen/sivujen määrä ja
+  epäonnistuneet haut (esto, maksumuuri, 404, ei tulosta).
+- Lisää paketin loppuun (Lähteiden jälkeen) osio `## Työn kesto` taulukkona:
+  vaihe · kesto · hakuja · epäonnistuneita · huomio (mikä hidasti).
+- Jos jokin yksittäinen sivu tai haku vei selvästi aikaa turhaan, mainitse se.
+
 ## Palauta (lyhyesti, enintään 10 riviä)
 
 - tiedoston polku ja oliko uusi vai päivitetty
 - 2–3 nostoehdotusta yhdellä rivillä kukin
 - tärkein muutos tai erityispiirre (jos löytyi)
 - merkittävimmät puutteet (mitä ei saatu)
+- kokonaiskesto ja hitain vaihe (yksi rivi)
