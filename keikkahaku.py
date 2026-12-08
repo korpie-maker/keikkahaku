@@ -396,6 +396,7 @@ h4{font-size:13px;margin:14px 0 2px;color:#888;font-weight:600}
 .tiivis .k{padding:3px 0}
 .tiivis .nimi a{font-weight:500}
 .tyhja{color:#888;font-style:italic}
+.myoh{margin:18px 0 2px;padding:3px 8px;background:#d7f5dd;color:#0b6b22;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;border-radius:3px}
 """
 
 
@@ -425,9 +426,13 @@ def _rivi_html(r: dict, tanaan: date, nayta_paiva: bool = False) -> str:
     )
 
 
-def _paivittain(rivit: list[dict], tanaan: date) -> str:
+def _paivittain(rivit: list[dict], tanaan: date, loppu: date | None = None) -> str:
+    """Rivit päivä kerrallaan. Jos loppu on annettu, sitä myöhemmät rivit
+    (uudet julkistukset kauempana) erotetaan omaksi jaksokseen."""
     osat, edellinen = [], None
     for r in rivit:
+        if loppu and r["paiva"] > loppu and (edellinen is None or edellinen <= loppu):
+            osat.append('<div class="myoh">Myöhemmin: uudet julkistukset</div>')
         if r["paiva"] != edellinen:
             osat.append(f"<h4>{paivateksti(r['paiva'])}</h4>")
             edellinen = r["paiva"]
@@ -442,16 +447,29 @@ def kirjoita_html(uudet: list[dict], lista: list[dict], rajaukset: dict, tanaan:
     osat = [
         f"<h1>Keikkalista</h1><div class='info'>Päivitetty {paivateksti(tanaan)}{tanaan.year} · "
         f"keikat {paivateksti(tanaan)} – {paivateksti(loppu)} · "
-        f"{len(uudet)} uutta julkistusta · {len(lista)} keikkaa listalla</div>",
+        f"{len(uudet)} uutta julkistusta lähipäiville · "
+        f"{sum(r['paiva'] > loppu for r in lista)} uutta myöhemmin · "
+        f"{sum(r['paiva'] <= loppu for r in lista)} keikkaa listalla</div>",
         "<nav><a href='#uudet'>Uudet julkistukset</a>"
         + "".join(f"<a href='#{c.lower()}'>{c}</a>" for c in kaupungit) + "</nav>",
         f"<h2 id='uudet'>Uudet julkistukset</h2>"
-        f"<div class='info'>Listalle viimeisen {UUSI_PAIVAA} päivän aikana ilmestyneet keikat, myös kauempana tulevaisuudessa.</div>",
+        f"<div class='info'>Viimeisen {UUSI_PAIVAA} päivän aikana ilmestyneet keikat seuraavalle "
+        f"{PAIVIA_ETEENPAIN} päivälle, kärkivenuet ensin. Myöhemmät uudet julkistukset ovat "
+        f"kaupunkien listoissa UUSI-merkinnällä.</div>",
     ]
     for c in kaupungit:
         omat = [r for r in uudet if r["kaupunki"] == c]
-        if omat:
-            osat.append(f"<h3>{c}</h3>" + "".join(_rivi_html(r, tanaan, nayta_paiva=True) for r in omat))
+        if not omat:
+            continue
+        karki = sorted((r for r in omat if on_karjessa(r, rajaukset)), key=lambda r: (r["paiva"], r["klo"]))
+        muut = sorted((r for r in omat if not on_karjessa(r, rajaukset)), key=lambda r: (r["paiva"], r["klo"]))
+        osat.append(f"<h3>{c}</h3>")
+        if muut:
+            osat.append(f"<h4>Kärkivenuet ({len(karki)})</h4>")
+        osat.extend(_rivi_html(r, tanaan, nayta_paiva=True) for r in karki)
+        if muut:
+            osat.append(f"<h4>Muut ({len(muut)})</h4><div class='tiivis'>"
+                        + "".join(_rivi_html(r, tanaan, nayta_paiva=True) for r in muut) + "</div>")
     if not uudet:
         osat.append('<p class="tyhja">Ei uusia julkistuksia.</p>')
 
@@ -461,10 +479,10 @@ def kirjoita_html(uudet: list[dict], lista: list[dict], rajaukset: dict, tanaan:
         muut = [r for r in omat if not on_karjessa(r, rajaukset)]
         osat.append(f"<h2 id='{c.lower()}'>{c} <small style='font-weight:400;color:#888'>({len(omat)})</small></h2>")
         if muut:
-            osat.append(f"<h3>Kärkivenuet ({len(karki)})</h3>" + _paivittain(karki, tanaan))
-            osat.append(f"<h3>Muut ({len(muut)})</h3><div class='tiivis'>" + _paivittain(muut, tanaan) + "</div>")
+            osat.append(f"<h3>Kärkivenuet ({len(karki)})</h3>" + _paivittain(karki, tanaan, loppu))
+            osat.append(f"<h3>Muut ({len(muut)})</h3><div class='tiivis'>" + _paivittain(muut, tanaan, loppu) + "</div>")
         else:
-            osat.append(_paivittain(karki, tanaan))
+            osat.append(_paivittain(karki, tanaan, loppu))
 
     sivu = (
         "<!DOCTYPE html><html lang='fi'><head><meta charset='utf-8'>"
@@ -522,12 +540,15 @@ def main():
             pidetyt.append(k)
 
     rivit = yhdista_perakkaiset(pidetyt)
-    lista = [r for r in rivit if r["paiva"] <= loppu]
-    uudet = [
-        r for r in rivit
-        if r["nahty"] and (tanaan - date.fromisoformat(r["nahty"])).days < UUSI_PAIVAA
-    ]
-    uudet.sort(key=lambda r: (r["kaupunki"], r["paiva"], r["klo"]))
+
+    def on_uusi(r: dict) -> bool:
+        return bool(r["nahty"]) and (tanaan - date.fromisoformat(r["nahty"])).days < UUSI_PAIVAA
+
+    # Uudet julkistukset -osioon vain lähipäivien uutuudet; myöhemmät uutuudet
+    # näytetään kaupunkien listoissa 14 päivän keikkojen perässä.
+    uudet = [r for r in rivit if on_uusi(r) and r["paiva"] <= loppu]
+    lista = [r for r in rivit if r["paiva"] <= loppu or on_uusi(r)]
+    myohemmat = sum(r["paiva"] > loppu for r in lista)
 
     kirjoita_html(uudet, lista, rajaukset, tanaan, loppu)
     kirjoita_csv(uudet, lista, rajaukset)
@@ -535,8 +556,9 @@ def main():
     print(f"\nKaikkiaan {len(kaikki)} tulevaa keikkaa, rajattu pois {len(kaikki) - len(pidetyt)}:")
     for syy, maara in sorted(syyt.items(), key=lambda x: -x[1]):
         print(f"  {syy}: {maara}")
-    print(f"Uusia julkistuksia: {len(uudet)}")
-    print(f"Listalla seuraavat {PAIVIA_ETEENPAIN} päivää: {len(lista)} riviä")
+    print(f"Uusia julkistuksia seuraavalle {PAIVIA_ETEENPAIN} päivälle: {len(uudet)}")
+    print(f"Listalla seuraavat {PAIVIA_ETEENPAIN} päivää: {len(lista) - myohemmat} riviä "
+          f"+ {myohemmat} myöhempää uutta julkistusta")
     print(f"Tallennettu: {HTML_TIEDOSTO.name}, {CSV_TIEDOSTO.name}")
 
 
