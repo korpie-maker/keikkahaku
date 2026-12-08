@@ -16,15 +16,19 @@ Uudet keikkajulkistukset ovat olennainen osa sisältöä.
 
 ## Nykytila
 
-- `keikkahaku.py` hakee keikkalista.fi:stä kaikki tulevat keikat (JSON-LD
-  `MusicEvent` + sivun sisäinen Next.js-data, josta genre, hinta, kellonaika ja
-  loppuunmyynti). Sivutus `/kaupunki/sivu/N`, loppu tunnistetaan 404:stä.
+- `keikkahaku.py` hakee keikkalista.fi:stä kaikki tulevat keikat. Keikat luetaan
+  sivun keikkakorteista (`kaikki-gigs`), lisätiedot (genre, hinta, kellonaika,
+  loppuunmyynti) sivun sisäisestä Next.js-datasta ja esiintyjät JSON-LD:stä.
+  **Huom (korjattu 8.12.2026):** JSON-LD:ssä on vain 30 ensimmäistä keikkaa,
+  vaikka sivulla on jopa 70+; sitä ei saa käyttää keikkojen lähteenä.
+  Sivutus `/kaupunki/sivu/N` kokonaisina päivinä, loppu tunnistetaan 404:stä.
 - `rajaukset.toml`: kovat poistot (laivat, kirkot, klassinen, karaoke, joulu,
   opiskelijakonsertit, Rymy-Eetu, John Scott's) ja Helsingin kärkivenuet
   (Korjaamo, Kulttuuritalo, G Livelab, Ääniwalli, Tavastia, On the Rocks,
   Kuudes Linja). Tampereella ja Turulla ei venuerajausta.
-- Tulokset: `lista.html` (uudet julkistukset + seuraavat 14 pv, Helsinki
-  kärki/muut), `keikat.csv`, `data/nahdyt.json` (ensimmäinen havaintopäivä).
+- Tulokset: `lista.html` (uudet julkistukset seuraavalle 14 pv:lle kärkivenuet
+  ensin; kaupunkilistat seuraavat 14 pv, Helsinki kärki/muut, ja niiden perässä
+  myöhemmät uudet julkistukset UUSI-merkinnällä), `keikat.csv`, `data/nahdyt.json` (ensimmäinen havaintopäivä).
 - `.github/workflows/keikkahaku.yml` ajaa haun joka aamu (4.17 UTC), commitoi
   tulokset `main`-haaraan ja julkaisee `lista.html`:n GitHub Pages -sivuna
   (https://korpie-maker.github.io/keikkahaku/). Pages vaatii julkisen repon

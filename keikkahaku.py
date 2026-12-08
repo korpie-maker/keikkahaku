@@ -130,19 +130,53 @@ def muunna(keikka: dict, lisa: dict) -> dict:
     artisti = ", ".join(e.get("name", "") for e in esiintyjat if e.get("name"))
     alku = keikka.get("startDate", "")
     nimi = keikka.get("name", "").replace("­", "")   # näkymättömät tavutusmerkit pois
+    paiva = lue_paiva(alku)
+    klo = lisa.get("start_time") or (alku[11:16] if "T" in alku else "")
+    # Lähteessä on joskus päivämäärä luettu kellonajaksi (11.12. -> "11:12")
+    if klo == f"{paiva.day:02d}:{paiva.month:02d}":
+        klo = ""
 
     return {
         "artisti": (artisti or nimi).replace("­", ""),
         "tapahtuma": nimi,
         "venue": paikka.get("name", ""),
         "kaupunki": osoite.get("addressLocality", "") or lisa.get("venue_city", ""),
-        "paiva": lue_paiva(alku),
-        "klo": lisa.get("start_time") or (alku[11:16] if "T" in alku else ""),
+        "paiva": paiva,
+        "klo": klo,
         "genre": lisa.get("genre") or "",
         "hinta": lisa.get("price") or "",
         "loppuunmyyty": on_loppuunmyyty(keikka, lisa),
         "linkki": keikka.get("url", ""),
     }
+
+
+def keikkakortit(html: str) -> list[dict]:
+    """Sivun keikkakortit ("Kaikki keikat" -osio).
+
+    Kortit ovat ainoa paikka, jossa on sivun KAIKKI keikat linkkeineen:
+    JSON-LD-datassa on vain 30 ensimmäistä, vaikka sivulla voi olla yli 70.
+    Sivun alun "suosittuja"-nostot jätetään pois (ne ovat muilta päiviltä).
+    """
+    alku = html.find('id="kaikki-gigs"')
+    if alku < 0:
+        return []
+    kortit = []
+    for linkki, sisalto in re.findall(
+        r'<a class="gcell" href="(/keikat/[^"]+)"(.*?)</a>', html[alku:], re.S
+    ):
+        paiva = re.search(r"(\d{4}-\d{2}-\d{2})$", linkki)
+        nimi = re.search(r'<h3 class="gcn">(.*?)</h3>', sisalto, re.S)
+        if not (paiva and nimi):
+            continue
+        venue = re.search(r'<div class="gcvenue">(.*?)</div>', sisalto, re.S)
+        venue = htmllib.unescape(re.sub(r"<!-- -->", "", venue.group(1))) if venue else ""
+        kortit.append({
+            "url": PERUS_URL + linkki,
+            "name": htmllib.unescape(nimi.group(1)),
+            "paiva": paiva.group(1),
+            "venue": venue.rsplit(", ", 1)[0],
+        })
+    return kortit
 
 
 def hae_kaupunki(kaupunki: str) -> list[dict]:
@@ -151,19 +185,27 @@ def hae_kaupunki(kaupunki: str) -> list[dict]:
     for sivu in range(1, MAKS_SIVUJA + 1):
         url = f"{PERUS_URL}/{kaupunki}" + (f"/sivu/{sivu}" if sivu > 1 else "")
         html = hae_sivu(url)
-        keikat = jsonld_keikat(html) if html else []
-        if not keikat:
+        kortit = keikkakortit(html) if html else []
+        if not kortit:
             break
         lisat = lisatiedot(html)
-        for keikka in keikat:
-            if not keikka.get("startDate"):
-                continue
-            avain = (
-                keikka.get("name", ""),
-                lue_paiva(keikka["startDate"]).isoformat(),
-                (keikka.get("location") or {}).get("name", ""),
-            )
-            tulos.append(muunna(keikka, lisat.get(avain, {})))
+        jsonld = {k.get("url", ""): k for k in jsonld_keikat(html)}
+        for kortti in kortit:
+            lisa = lisat.get((kortti["name"], kortti["paiva"], kortti["venue"]))
+            if lisa is None:   # varalla: haku pelkällä nimellä ja päivällä
+                lisa = next((v for (n, p, _), v in lisat.items()
+                             if n == kortti["name"] and p == kortti["paiva"]), {})
+            # JSON-LD (esiintyjät, myyntitilanne) on vain osalle keikoista;
+            # muille rakennetaan sama muoto kortin ja lisätietojen pohjalta.
+            keikka = jsonld.get(kortti["url"]) or {
+                "name": kortti["name"],
+                "url": kortti["url"],
+                "startDate": kortti["paiva"],
+                "location": {"name": lisa.get("venue_name") or kortti["venue"]},
+            }
+            if lisa.get("artist") and not keikka.get("performer"):
+                keikka["performer"] = {"name": lisa["artist"]}
+            tulos.append(muunna(keikka, lisa))
         time.sleep(TAUKO_SEKUNTIA)
     print(f"  {kaupunki}: {sivu - 1} sivua, {len(tulos)} keikkaa")
     return tulos
@@ -354,6 +396,7 @@ h4{font-size:13px;margin:14px 0 2px;color:#888;font-weight:600}
 .tiivis .k{padding:3px 0}
 .tiivis .nimi a{font-weight:500}
 .tyhja{color:#888;font-style:italic}
+.myoh{margin:18px 0 2px;padding:3px 8px;background:#d7f5dd;color:#0b6b22;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;border-radius:3px}
 """
 
 
@@ -383,9 +426,13 @@ def _rivi_html(r: dict, tanaan: date, nayta_paiva: bool = False) -> str:
     )
 
 
-def _paivittain(rivit: list[dict], tanaan: date) -> str:
+def _paivittain(rivit: list[dict], tanaan: date, loppu: date | None = None) -> str:
+    """Rivit päivä kerrallaan. Jos loppu on annettu, sitä myöhemmät rivit
+    (uudet julkistukset kauempana) erotetaan omaksi jaksokseen."""
     osat, edellinen = [], None
     for r in rivit:
+        if loppu and r["paiva"] > loppu and (edellinen is None or edellinen <= loppu):
+            osat.append('<div class="myoh">Myöhemmin: uudet julkistukset</div>')
         if r["paiva"] != edellinen:
             osat.append(f"<h4>{paivateksti(r['paiva'])}</h4>")
             edellinen = r["paiva"]
@@ -400,16 +447,29 @@ def kirjoita_html(uudet: list[dict], lista: list[dict], rajaukset: dict, tanaan:
     osat = [
         f"<h1>Keikkalista</h1><div class='info'>Päivitetty {paivateksti(tanaan)}{tanaan.year} · "
         f"keikat {paivateksti(tanaan)} – {paivateksti(loppu)} · "
-        f"{len(uudet)} uutta julkistusta · {len(lista)} keikkaa listalla</div>",
+        f"{len(uudet)} uutta julkistusta lähipäiville · "
+        f"{sum(r['paiva'] > loppu for r in lista)} uutta myöhemmin · "
+        f"{sum(r['paiva'] <= loppu for r in lista)} keikkaa listalla</div>",
         "<nav><a href='#uudet'>Uudet julkistukset</a>"
         + "".join(f"<a href='#{c.lower()}'>{c}</a>" for c in kaupungit) + "</nav>",
         f"<h2 id='uudet'>Uudet julkistukset</h2>"
-        f"<div class='info'>Listalle viimeisen {UUSI_PAIVAA} päivän aikana ilmestyneet keikat, myös kauempana tulevaisuudessa.</div>",
+        f"<div class='info'>Viimeisen {UUSI_PAIVAA} päivän aikana ilmestyneet keikat seuraavalle "
+        f"{PAIVIA_ETEENPAIN} päivälle, kärkivenuet ensin. Myöhemmät uudet julkistukset ovat "
+        f"kaupunkien listoissa UUSI-merkinnällä.</div>",
     ]
     for c in kaupungit:
         omat = [r for r in uudet if r["kaupunki"] == c]
-        if omat:
-            osat.append(f"<h3>{c}</h3>" + "".join(_rivi_html(r, tanaan, nayta_paiva=True) for r in omat))
+        if not omat:
+            continue
+        karki = sorted((r for r in omat if on_karjessa(r, rajaukset)), key=lambda r: (r["paiva"], r["klo"]))
+        muut = sorted((r for r in omat if not on_karjessa(r, rajaukset)), key=lambda r: (r["paiva"], r["klo"]))
+        osat.append(f"<h3>{c}</h3>")
+        if muut:
+            osat.append(f"<h4>Kärkivenuet ({len(karki)})</h4>")
+        osat.extend(_rivi_html(r, tanaan, nayta_paiva=True) for r in karki)
+        if muut:
+            osat.append(f"<h4>Muut ({len(muut)})</h4><div class='tiivis'>"
+                        + "".join(_rivi_html(r, tanaan, nayta_paiva=True) for r in muut) + "</div>")
     if not uudet:
         osat.append('<p class="tyhja">Ei uusia julkistuksia.</p>')
 
@@ -419,10 +479,10 @@ def kirjoita_html(uudet: list[dict], lista: list[dict], rajaukset: dict, tanaan:
         muut = [r for r in omat if not on_karjessa(r, rajaukset)]
         osat.append(f"<h2 id='{c.lower()}'>{c} <small style='font-weight:400;color:#888'>({len(omat)})</small></h2>")
         if muut:
-            osat.append(f"<h3>Kärkivenuet ({len(karki)})</h3>" + _paivittain(karki, tanaan))
-            osat.append(f"<h3>Muut ({len(muut)})</h3><div class='tiivis'>" + _paivittain(muut, tanaan) + "</div>")
+            osat.append(f"<h3>Kärkivenuet ({len(karki)})</h3>" + _paivittain(karki, tanaan, loppu))
+            osat.append(f"<h3>Muut ({len(muut)})</h3><div class='tiivis'>" + _paivittain(muut, tanaan, loppu) + "</div>")
         else:
-            osat.append(_paivittain(karki, tanaan))
+            osat.append(_paivittain(karki, tanaan, loppu))
 
     sivu = (
         "<!DOCTYPE html><html lang='fi'><head><meta charset='utf-8'>"
@@ -480,12 +540,15 @@ def main():
             pidetyt.append(k)
 
     rivit = yhdista_perakkaiset(pidetyt)
-    lista = [r for r in rivit if r["paiva"] <= loppu]
-    uudet = [
-        r for r in rivit
-        if r["nahty"] and (tanaan - date.fromisoformat(r["nahty"])).days < UUSI_PAIVAA
-    ]
-    uudet.sort(key=lambda r: (r["kaupunki"], r["paiva"], r["klo"]))
+
+    def on_uusi(r: dict) -> bool:
+        return bool(r["nahty"]) and (tanaan - date.fromisoformat(r["nahty"])).days < UUSI_PAIVAA
+
+    # Uudet julkistukset -osioon vain lähipäivien uutuudet; myöhemmät uutuudet
+    # näytetään kaupunkien listoissa 14 päivän keikkojen perässä.
+    uudet = [r for r in rivit if on_uusi(r) and r["paiva"] <= loppu]
+    lista = [r for r in rivit if r["paiva"] <= loppu or on_uusi(r)]
+    myohemmat = sum(r["paiva"] > loppu for r in lista)
 
     kirjoita_html(uudet, lista, rajaukset, tanaan, loppu)
     kirjoita_csv(uudet, lista, rajaukset)
@@ -493,8 +556,9 @@ def main():
     print(f"\nKaikkiaan {len(kaikki)} tulevaa keikkaa, rajattu pois {len(kaikki) - len(pidetyt)}:")
     for syy, maara in sorted(syyt.items(), key=lambda x: -x[1]):
         print(f"  {syy}: {maara}")
-    print(f"Uusia julkistuksia: {len(uudet)}")
-    print(f"Listalla seuraavat {PAIVIA_ETEENPAIN} päivää: {len(lista)} riviä")
+    print(f"Uusia julkistuksia seuraavalle {PAIVIA_ETEENPAIN} päivälle: {len(uudet)}")
+    print(f"Listalla seuraavat {PAIVIA_ETEENPAIN} päivää: {len(lista) - myohemmat} riviä "
+          f"+ {myohemmat} myöhempää uutta julkistusta")
     print(f"Tallennettu: {HTML_TIEDOSTO.name}, {CSV_TIEDOSTO.name}")
 
 
