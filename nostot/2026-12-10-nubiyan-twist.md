@@ -15,13 +15,13 @@ lipputilanne_lahde: rocks.fi (myös Live Nation)
 spotify: https://open.spotify.com/artist/5HNkGissAKlCv88sus7rVO
 video: https://www.youtube.com/watch?v=3q1HePj7T98
 video_kuvaus: Cape Town International Jazz Festival 2026 (festivaalin virallinen kanava)
-kuva_tila: vanha kokoonpano (päätös auki)
-kuva: 
-kuvateksti: 
-kuva_lisenssi: 
-kuva_koko: 
+kuva_tila: vanha kokoonpano, käyttäjä hyväksyi 10.12.
+kuva: https://commons.wikimedia.org/wiki/File:Nubiyan_Twist_(52225495046).jpg
+kuvateksti: "Nubiyan Twist Doune the Rabbit Hole -festivaalilla 2022. Kuva: Conall / CC BY 2.0"
+kuva_lisenssi: https://creativecommons.org/licenses/by/2.0/
+kuva_koko: 3336 × 5008, pysty
 taustapaketti: taustat/nubiyan-twist.md
-valmis: tekstit kyllä, kuva auki
+valmis: kyllä
 ---
 
 # Nubiyan Twist · su 13.12. · On the Rocks, Helsinki
@@ -36,7 +36,7 @@ Alkuvuodesta uuden levyn julkaissut yhtye ei varmasti jätä kylmäksi ja tuo ta
 
 ## Esikatselu (näin kortti näkyy saitilla ja uutiskirjeessä)
 
-> **[kuva: päätös auki, ks. alla]**
+> **[kuva]** *Nubiyan Twist Doune the Rabbit Hole -festivaalilla 2022. Kuva: Conall / CC BY 2.0*
 >
 > ### Nubiyan Twist
 > **Su 13.12. · On the Rocks, Helsinki** · ovet 19.00 · K-18
@@ -77,9 +77,7 @@ Käyttövapaat kuvat ovat vuosilta 2017 ja 2022 (ennen vuoden 2026 kokoonpanoa):
 | Kuva | Vuosi | Koko | Lisenssi | Fokuksessa |
 |---|---|---|---|---|
 | [Doune the Rabbit Hole, 1](https://commons.wikimedia.org/wiki/File:Nubiyan_Twist_(52225980760).jpg) | 2022 | 3336 × 4202 pysty | CC BY 2.0, Conall | **entinen laulaja → ei käytetä** |
-| [Doune the Rabbit Hole, 2](https://commons.wikimedia.org/wiki/File:Nubiyan_Twist_(52225495046).jpg) | 2022 | 3336 × 5008 pysty | CC BY 2.0, Conall | ei tarkistettu (Wikimedia rajoitti latausta), katso itse |
+| [Doune the Rabbit Hole, 2](https://commons.wikimedia.org/wiki/File:Nubiyan_Twist_(52225495046).jpg) | 2022 | 3336 × 5008 pysty | CC BY 2.0, Conall | **valittu**: laulava kitaristi, rumpali taustalla; henkilöä ei tunnistettu kuvasta |
 | [Detmold, 15 kuvaa](https://commons.wikimedia.org/w/index.php?search=%22Nubiyan+Twist%22+Detmolder&ns6=1) | 2017 | esim. 4608 × 3456 vaaka | CC BY-SA 2.0, Thorsten Krienke | vaihtelee, ei käyty läpi |
 
-**Päätös:** jos kuva 2 tai jokin Detmoldin kuvista näyttää bändin yleisesti
-ilman entistä laulajaa fokuksessa, sitä voi käyttää kuvatekstillä, jossa on
-vuosi. Muuten tunnelmakuva (`kuvat/tunnelmakuvat.md`).
+**Päätös (käyttäjä 10.12.):** käytetään kuvaa 2 vuosiluvun kanssa.
