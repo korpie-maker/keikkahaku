@@ -153,6 +153,25 @@ Uudet keikkajulkistukset ovat olennainen osa sisältöä.
   **Artistilista aloitettu** `data/artistilista.md`: valinnat + käyttäjän
   BBK-nostot (13); myös ehdotetut mutta nostamatta jääneet (oppimista varten).
 
+**Jatka tästä (10.12.2026 illalla):**
+
+- Festivaalilista 58 (38 Eurooppa + 20 Suomi). Kortit valmiina 23 (ks.
+  `festivaalit/yhteenveto.md`). 15 uutta (Pitchfork Paris/London, End of the
+  Road, Green Man, Wilderness, Deer Shed, Release Athens, EJEKT, PhillGood,
+  FIB, Cruïlla, Kalorama, Fusion, INmusic, Cactus) tehtiin agenteilla
+  10.12. illalla: tarkista, että kortit ovat olemassa, ja lisää ne
+  yhteenvetoon. Sitten: Suomen 20 korttia.
+- Käyttäjä nostaa artisteja festivaalikorteista → `data/artistilista.md`
+  (malli: BBK Live, 13 nostoa). Lineupeista nostaminen on nopein tapa
+  kerätä makudataa.
+- Kiireelliset (10.12.): Love Supreme early bird päättyy 13.12., We Out
+  Here < 500 lippua, Øyan hinnat nousevat joulun jälkeen, Pukkelpopin myynti
+  helmikuussa.
+- Seuraavat isot työt: viikkoseuranta (skripti + agentti), festivaalipaketti,
+  listan yksityistäminen (Cloudflare).
+- Työhaara `claude/magical-goodall-2swqmk`: PR #7 yhdistetty 10.12.;
+  sen jälkeiset festivaali- ja nostotyöt odottavat uutta pull requestia.
+
 **Seuraavalla kerralla (sovittu 7.12.2026):**
 
 5. **Listan yksityistäminen** (ensin, pieni työ): repo yksityiseksi ja
