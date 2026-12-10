@@ -19,16 +19,6 @@ lahde = "kayttaja"
 tila = "aktiivinen"
 
 [[festivaali]]
-tunnus = "zurich-openair"
-nimi = "Zürich Openair"
-maa = "Sveitsi"
-kaupunki = "Zürich"
-sivu = "https://zurichopenair.ch/"
-lahde = "kayttaja"
-tila = "aktiivinen"
-huom = "Tulkittu viestistä 'Mad cool zurich' kahdeksi festivaaliksi, varmista käyttäjältä."
-
-[[festivaali]]
 tunnus = "oya"
 nimi = "Øyafestivalen"
 maa = "Norja"
@@ -128,6 +118,212 @@ kaupunki = "Aarhus"
 sivu = "https://www.northside.dk/"
 lahde = "kayttaja"
 tila = "aktiivinen"
+
+
+# --- Käyttäjän hyväksymät lisäykset (10.12.2026) ---
+
+[[festivaali]]
+tunnus = "we-out-here"
+nimi = "We Out Here"
+maa = "Englanti"
+kaupunki = ""
+sivu = "https://weoutherefestival.com/"
+lahde = "kayttaja"
+tila = "aktiivinen"
+
+[[festivaali]]
+tunnus = "love-supreme"
+nimi = "Love Supreme Jazz Festival"
+maa = "Englanti"
+kaupunki = ""
+sivu = "https://www.lovesupremefestival.com/"
+lahde = "kayttaja"
+tila = "aktiivinen"
+
+[[festivaali]]
+tunnus = "north-sea-jazz"
+nimi = "North Sea Jazz"
+maa = "Alankomaat"
+kaupunki = "Rotterdam"
+sivu = "https://www.northseajazz.com/"
+lahde = "kayttaja"
+tila = "aktiivinen"
+
+[[festivaali]]
+tunnus = "way-out-west"
+nimi = "Way Out West"
+maa = "Ruotsi"
+kaupunki = "Göteborg"
+sivu = "https://www.wayoutwest.se/"
+lahde = "kayttaja"
+tila = "aktiivinen"
+
+[[festivaali]]
+tunnus = "opener"
+nimi = "Open'er"
+maa = "Puola"
+kaupunki = "Gdynia"
+sivu = "https://opener.pl/"
+lahde = "kayttaja"
+tila = "aktiivinen"
+
+[[festivaali]]
+tunnus = "pohoda"
+nimi = "Pohoda"
+maa = "Slovakia"
+kaupunki = "Trenčín"
+sivu = "https://www.pohodafestival.sk/"
+lahde = "kayttaja"
+tila = "aktiivinen"
+
+[[festivaali]]
+tunnus = "roskilde"
+nimi = "Roskilde Festival"
+maa = "Tanska"
+kaupunki = "Roskilde"
+sivu = "https://www.roskilde-festival.dk/"
+lahde = "kayttaja"
+tila = "aktiivinen"
+huom = "Sivu estää automaattiset haut (Cloudflare 403): käytä selainta (nayta_sivu.js)."
+
+# --- Clauden ehdotukset (10.12.2026), käyttäjä karsii ---
+
+[[festivaali]]
+tunnus = "haldern-pop"
+nimi = "Haldern Pop"
+maa = "Saksa"
+kaupunki = "Rees-Haldern"
+sivu = "https://haldernpop.com/"
+lahde = "ehdotus"
+tila = "aktiivinen"
+
+[[festivaali]]
+tunnus = "pukkelpop"
+nimi = "Pukkelpop"
+maa = "Belgia"
+kaupunki = "Hasselt"
+sivu = "https://www.pukkelpop.be/"
+lahde = "ehdotus"
+tila = "aktiivinen"
+
+[[festivaali]]
+tunnus = "green-man"
+nimi = "Green Man"
+maa = "Wales"
+kaupunki = ""
+sivu = "https://www.greenman.net/"
+lahde = "ehdotus"
+tila = "aktiivinen"
+
+[[festivaali]]
+tunnus = "end-of-the-road"
+nimi = "End of the Road"
+maa = "Englanti"
+kaupunki = ""
+sivu = "https://endoftheroadfestival.com/"
+lahde = "ehdotus"
+tila = "aktiivinen"
+
+[[festivaali]]
+tunnus = "montreux-jazz"
+nimi = "Montreux Jazz Festival"
+maa = "Sveitsi"
+kaupunki = "Montreux"
+sivu = "https://www.montreuxjazzfestival.com/"
+lahde = "ehdotus"
+tila = "aktiivinen"
+
+[[festivaali]]
+tunnus = "copenhagen-jazz"
+nimi = "Copenhagen Jazz Festival"
+maa = "Tanska"
+kaupunki = "Kööpenhamina"
+sivu = "https://jazz.dk/"
+lahde = "ehdotus"
+tila = "aktiivinen"
+
+[[festivaali]]
+tunnus = "colours-of-ostrava"
+nimi = "Colours of Ostrava"
+maa = "Tšekki"
+kaupunki = "Ostrava"
+sivu = "https://www.colours.cz/"
+lahde = "ehdotus"
+tila = "aktiivinen"
+
+[[festivaali]]
+tunnus = "off-festival"
+nimi = "OFF Festival"
+maa = "Puola"
+kaupunki = "Katowice"
+sivu = "https://off-festival.pl/"
+lahde = "ehdotus"
+tila = "aktiivinen"
+
+[[festivaali]]
+tunnus = "bilbao-bbk-live"
+nimi = "Bilbao BBK Live"
+maa = "Espanja"
+kaupunki = "Bilbao"
+sivu = "https://bilbaobbklive.com/"
+lahde = "ehdotus"
+tila = "aktiivinen"
+
+[[festivaali]]
+tunnus = "le-guess-who"
+nimi = "Le Guess Who?"
+maa = "Alankomaat"
+kaupunki = "Utrecht"
+sivu = "https://leguesswho.com/"
+lahde = "ehdotus"
+tila = "aktiivinen"
+
+[[festivaali]]
+tunnus = "rock-en-seine"
+nimi = "Rock en Seine"
+maa = "Ranska"
+kaupunki = "Saint-Cloud (Pariisi)"
+sivu = "https://www.rockenseine.com/"
+lahde = "ehdotus"
+tila = "aktiivinen"
+
+[[festivaali]]
+tunnus = "smukfest"
+nimi = "Smukfest"
+maa = "Tanska"
+kaupunki = "Skanderborg"
+sivu = "https://www.smukfest.dk/"
+lahde = "ehdotus"
+tila = "aktiivinen"
+
+[[festivaali]]
+tunnus = "bergenfest"
+nimi = "Bergenfest"
+maa = "Norja"
+kaupunki = "Bergen"
+sivu = "https://www.bergenfest.no/"
+lahde = "ehdotus"
+tila = "aktiivinen"
+
+[[festivaali]]
+tunnus = "tallinn-music-week"
+nimi = "Tallinn Music Week"
+maa = "Viro"
+kaupunki = "Tallinna"
+sivu = "https://tmw.ee/"
+lahde = "ehdotus"
+tila = "tarkistettava"
+huom = "Showcase-festivaali keväällä, laivalla Helsingistä. Sivu esti haun (Vercel 429)."
+
+[[festivaali]]
+tunnus = "positivus"
+nimi = "Positivus"
+maa = "Latvia"
+kaupunki = ""
+sivu = "https://positivusfestival.com/"
+lahde = "ehdotus"
+tila = "tarkistettava"
+huom = "Tila ja paikka 2027 tarkistettava."
 
 # --- Suomi (kaikki mukaan, käyttäjän päätös 10.12.2026) ---
 
