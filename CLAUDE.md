@@ -146,7 +146,10 @@ Uudet keikkajulkistukset ovat olennainen osa sisältöä.
   (3–5 kärkiartistia kevyellä paketilla + max 10 yhdellä rivillä,
   matkustettavuus Suomesta), 5) samankaltaiset artistit pisteytykseen.
   Julkistusaallot ja lipunhinnat samalle aikajanalle.
-  Lista nyt 43 (23 Eurooppa + 20 Suomi). Kortit tehty: Flow, Bilbao BBK Live.
+  Lista nyt 43 (23 Eurooppa + 20 Suomi). Kortit tehty 10.12.: kaikki 23
+  Euroopan + Flow; yhteenveto `festivaalit/yhteenveto.md`. Suomen kortit tekemättä.
+  Avoinna: käyttäjän kuvasta 9 festivaalia lisättäväksi (Pitchfork Paris/London,
+  End of the Road, Release Athens, EJEKT, Green Man, FIB, Cruïlla, Fusion).
   **Artistilista aloitettu** `data/artistilista.md`: valinnat + käyttäjän
   BBK-nostot (13); myös ehdotetut mutta nostamatta jääneet (oppimista varten).
 
