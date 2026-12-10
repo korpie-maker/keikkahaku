@@ -120,6 +120,14 @@ Uudet keikkajulkistukset ovat olennainen osa sisältöä.
 - Aamuajo kaatui 10.12. keikkalista.fi:n aikakatkaisuun. `hae_sivu` yrittää
   nyt tilapäisten verkkovirheiden ja 5xx-virheiden jälkeen uudelleen
   (tauot 10, 30 ja 90 s).
+- Taustapaketti-taito: suljettu toistuvasti estävät lähteet pois (setlist.fm,
+  Bandcamp, AllMusic, Songkick, lipunmyyjät, maksumuurilehdet), 1 s tauko
+  MusicBrainz/Commons-pyyntöihin. Ensimmäinen vaihemittaus: Psychonaut.
+- **Palautesilmukka, vaihe 1**: valinnat kirjataan `data/valinnat.csv`:hen
+  (`/valitut` kysyy yhden rivin perusteen). Valitsematta jätetyt saadaan
+  `keikat.csv`:n git-historiasta. Vaihe 2 (makuprofiili
+  `data/makuprofiili.md`, jota käyttäjä voi korjata) ja vaihe 3 (`/ehdota`)
+  kun valintoja on n. 20–30. Myöhemmin myös yleisön reaktiot.
 
 **Seuraavalla kerralla (sovittu 7.12.2026):**
 
