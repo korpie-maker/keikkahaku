@@ -115,6 +115,26 @@ Uudet keikkajulkistukset ovat olennainen osa sisältöä.
   `mittaukset/taustapaketit.md`. Tavoite: hahmottaa, mihin aikaa kuluu, ja
   tehostaa prosessia. Analysoidaan, kun mittauksia on muutamasta paketista.
 
+**Tehty 10.12.2026:**
+
+- Aamuajo kaatui 10.12. keikkalista.fi:n aikakatkaisuun. `hae_sivu` yrittää
+  nyt tilapäisten verkkovirheiden ja 5xx-virheiden jälkeen uudelleen
+  (tauot 10, 30 ja 90 s).
+- Taustapaketti-taito: suljettu toistuvasti estävät lähteet pois (setlist.fm,
+  Bandcamp, AllMusic, Songkick, lipunmyyjät, maksumuurilehdet), 1 s tauko
+  MusicBrainz/Commons-pyyntöihin. Ensimmäinen vaihemittaus: Psychonaut.
+- **Palautesilmukka, vaihe 1**: valinnat kirjataan `data/valinnat.csv`:hen
+  (`/valitut` kysyy yhden rivin perusteen). Valitsematta jätetyt saadaan
+  `keikat.csv`:n git-historiasta. Vaihe 2 (makuprofiili
+  `data/makuprofiili.md`, jota käyttäjä voi korjata) ja vaihe 3 (`/ehdota`)
+  kun valintoja on n. 20–30. Myöhemmin myös yleisön reaktiot.
+- **Nostokortti** (`/nosto`, taito `.claude/skills/nosto/SKILL.md`):
+  yksi top pick = `nostot/<pvm>-<artisti>.md`, josta tehdään saitti ja
+  uutiskirje. Käyttäjä kirjoittaa vain tiiviin kuvauksen ja "miksi juuri
+  nyt"; keikka, liput, Spotify ja kuva syntyvät taustalla. Testi: Nubiyan
+  Twist. **Kuvahaaste**: käyttövapaat kuvat ovat usein vanhasta
+  kokoonpanosta; ratkaisuvaihtoehdot ilman kuvaa / lehdistökuvapyyntö.
+
 **Seuraavalla kerralla (sovittu 7.12.2026):**
 
 5. **Listan yksityistäminen** (ensin, pieni työ): repo yksityiseksi ja
