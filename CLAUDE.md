@@ -133,7 +133,19 @@ Uudet keikkajulkistukset ovat olennainen osa sisältöä.
   uutiskirje. Käyttäjä kirjoittaa vain tiiviin kuvauksen ja "miksi juuri
   nyt"; keikka, liput, Spotify ja kuva syntyvät taustalla. Testi: Nubiyan
   Twist. **Kuvahaaste**: käyttövapaat kuvat ovat usein vanhasta
-  kokoonpanosta; ratkaisuvaihtoehdot ilman kuvaa / lehdistökuvapyyntö.
+  kokoonpanosta. Käyttäjän sääntö: vanhan kokoonpanon kuva käy, jos
+  fokuksessa ei ole entistä solistia; kuviin ei käytetä paljon aikaa,
+  varalla tunnelmakuvapooli `kuvat/tunnelmakuvat.md`.
+- **Festivaalit (toinen kivijalka)**: kuratoinnin yksikkö on festivaali.
+  Siemenlista `festivaalit/lista.toml` (13 käyttäjän valitsemaa Euroopasta
+  + kaikki suomalaiset, yht. 34). Kortti `festivaalit/<tunnus>.md`, taito
+  `.claude/skills/festivaalikortti/SKILL.md`, malli: Flow 2027.
+  Suunnitelma: 1) siemenlista + kortit, 2) artistilista
+  (`data/artistilista.md`) + makuosumat, 3) viikkoseuranta (skripti
+  huomaa muutokset, agentti päivittää vain muuttuneet), 4) festivaalipaketti
+  (3–5 kärkiartistia kevyellä paketilla + max 10 yhdellä rivillä,
+  matkustettavuus Suomesta), 5) samankaltaiset artistit pisteytykseen.
+  Julkistusaallot ja lipunhinnat samalle aikajanalle.
 
 **Seuraavalla kerralla (sovittu 7.12.2026):**
 

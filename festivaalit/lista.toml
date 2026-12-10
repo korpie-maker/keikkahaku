@@ -1,0 +1,327 @@
+# Festivaalien siemenlista (aloitettu 10.12.2026)
+#
+# Kuratoinnin yksikkö on festivaali. Jokaisesta tehdään kortti
+# festivaalit/<tunnus>.md. Viikkoseuranta käy läpi tämän listan.
+#
+# lahde:  kayttaja = käyttäjän oma valinta, ehdotus = Clauden ehdotus
+#         (käyttäjä hyväksyy), suomi = suomalainen festivaali (kaikki mukaan)
+# tila:   aktiivinen = seurataan; tarkistettava = olemassaolo/sivu varmistamatta
+
+# --- Käyttäjän valinnat (Eurooppa) ---
+
+[[festivaali]]
+tunnus = "mad-cool"
+nimi = "Mad Cool"
+maa = "Espanja"
+kaupunki = "Madrid"
+sivu = "https://madcoolfestival.es/"
+lahde = "kayttaja"
+tila = "aktiivinen"
+
+[[festivaali]]
+tunnus = "zurich-openair"
+nimi = "Zürich Openair"
+maa = "Sveitsi"
+kaupunki = "Zürich"
+sivu = "https://zurichopenair.ch/"
+lahde = "kayttaja"
+tila = "aktiivinen"
+huom = "Tulkittu viestistä 'Mad cool zurich' kahdeksi festivaaliksi, varmista käyttäjältä."
+
+[[festivaali]]
+tunnus = "oya"
+nimi = "Øyafestivalen"
+maa = "Norja"
+kaupunki = "Oslo"
+sivu = "https://www.oyafestivalen.no/"
+lahde = "kayttaja"
+tila = "aktiivinen"
+
+[[festivaali]]
+tunnus = "la-prima-estate"
+nimi = "La Prima Estate"
+maa = "Italia"
+kaupunki = "Lido di Camaiore"
+sivu = "https://laprimaestate.it/"
+lahde = "kayttaja"
+tila = "aktiivinen"
+huom = "Oma iskulause: 'Più che un Festival. Una vacanza.' (enemmän loma kuin festivaali)."
+
+[[festivaali]]
+tunnus = "primavera-barcelona"
+nimi = "Primavera Sound Barcelona"
+maa = "Espanja"
+kaupunki = "Barcelona"
+sivu = "https://www.primaverasound.com/en"
+lahde = "kayttaja"
+tila = "aktiivinen"
+
+[[festivaali]]
+tunnus = "primavera-porto"
+nimi = "Primavera Sound Porto"
+maa = "Portugali"
+kaupunki = "Porto"
+sivu = "https://www.primaverasound.com/en"
+lahde = "kayttaja"
+tila = "aktiivinen"
+
+[[festivaali]]
+tunnus = "rock-werchter"
+nimi = "Rock Werchter"
+maa = "Belgia"
+kaupunki = "Werchter"
+sivu = "https://www.rockwerchter.be/"
+lahde = "kayttaja"
+tila = "aktiivinen"
+
+[[festivaali]]
+tunnus = "lollapalooza-berlin"
+nimi = "Lollapalooza Berlin"
+maa = "Saksa"
+kaupunki = "Berliini"
+sivu = "https://www.lollapaloozade.com/"
+lahde = "kayttaja"
+tila = "aktiivinen"
+
+[[festivaali]]
+tunnus = "sziget"
+nimi = "Sziget"
+maa = "Unkari"
+kaupunki = "Budapest"
+sivu = "https://szigetfestival.com/en/"
+lahde = "kayttaja"
+tila = "aktiivinen"
+
+[[festivaali]]
+tunnus = "best-kept-secret"
+nimi = "Best Kept Secret"
+maa = "Alankomaat"
+kaupunki = "Hilvarenbeek"
+sivu = "https://www.bestkeptsecret.nl/"
+lahde = "kayttaja"
+tila = "aktiivinen"
+
+[[festivaali]]
+tunnus = "nos-alive"
+nimi = "NOS Alive"
+maa = "Portugali"
+kaupunki = "Lissabon"
+sivu = "https://nosalive.com/"
+lahde = "kayttaja"
+tila = "aktiivinen"
+
+[[festivaali]]
+tunnus = "down-the-rabbit-hole"
+nimi = "Down The Rabbit Hole"
+maa = "Alankomaat"
+kaupunki = "Beuningen"
+sivu = "https://downtherabbithole.nl/"
+lahde = "kayttaja"
+tila = "aktiivinen"
+huom = "Hollantilainen. Ei sama kuin skotlantilainen Doune the Rabbit Hole."
+
+[[festivaali]]
+tunnus = "northside"
+nimi = "Northside"
+maa = "Tanska"
+kaupunki = "Aarhus"
+sivu = "https://www.northside.dk/"
+lahde = "kayttaja"
+tila = "aktiivinen"
+
+# --- Suomi (kaikki mukaan, käyttäjän päätös 10.12.2026) ---
+
+[[festivaali]]
+tunnus = "flow"
+nimi = "Flow Festival"
+maa = "Suomi"
+kaupunki = "Helsinki"
+sivu = "https://www.flowfestival.com/"
+lahde = "kayttaja"
+tila = "aktiivinen"
+
+[[festivaali]]
+tunnus = "tuska"
+nimi = "Tuska"
+maa = "Suomi"
+kaupunki = "Helsinki"
+sivu = "https://tuska.fi/"
+lahde = "suomi"
+tila = "aktiivinen"
+
+[[festivaali]]
+tunnus = "ruisrock"
+nimi = "Ruisrock"
+maa = "Suomi"
+kaupunki = "Turku"
+sivu = "https://ruisrock.fi/"
+lahde = "suomi"
+tila = "aktiivinen"
+
+[[festivaali]]
+tunnus = "provinssi"
+nimi = "Provinssi"
+maa = "Suomi"
+kaupunki = "Seinäjoki"
+sivu = "https://www.provinssi.fi/"
+lahde = "suomi"
+tila = "aktiivinen"
+
+[[festivaali]]
+tunnus = "ilosaarirock"
+nimi = "Ilosaarirock"
+maa = "Suomi"
+kaupunki = "Joensuu"
+sivu = "https://ilosaarirock.fi/"
+lahde = "suomi"
+tila = "aktiivinen"
+
+[[festivaali]]
+tunnus = "qstock"
+nimi = "Qstock"
+maa = "Suomi"
+kaupunki = "Oulu"
+sivu = "https://qstock.fi/"
+lahde = "suomi"
+tila = "aktiivinen"
+
+[[festivaali]]
+tunnus = "blockfest"
+nimi = "Blockfest"
+maa = "Suomi"
+kaupunki = "Tampere"
+sivu = "https://www.blockfest.fi/"
+lahde = "suomi"
+tila = "aktiivinen"
+huom = "Sivulla vielä 2026, 2027 päiviä ei julkaistu 10.12.2026."
+
+[[festivaali]]
+tunnus = "pori-jazz"
+nimi = "Pori Jazz"
+maa = "Suomi"
+kaupunki = "Pori"
+sivu = "https://porijazz.fi/"
+lahde = "suomi"
+tila = "aktiivinen"
+
+[[festivaali]]
+tunnus = "tampere-jazz-happening"
+nimi = "Tampere Jazz Happening"
+maa = "Suomi"
+kaupunki = "Tampere"
+sivu = "https://www.tamperejazz.fi/"
+lahde = "suomi"
+tila = "aktiivinen"
+huom = "Syksyllä (marraskuu)."
+
+[[festivaali]]
+tunnus = "we-jazz"
+nimi = "We Jazz"
+maa = "Suomi"
+kaupunki = "Helsinki"
+sivu = "https://wejazz.fi/"
+lahde = "suomi"
+tila = "aktiivinen"
+huom = "Talvella (joulukuu)."
+
+[[festivaali]]
+tunnus = "lost-in-music"
+nimi = "Lost in Music"
+maa = "Suomi"
+kaupunki = "Tampere"
+sivu = "https://lostinmusic.fi/fi/"
+lahde = "suomi"
+tila = "aktiivinen"
+huom = "Klubi-/showcase-festivaali, syksyllä."
+
+[[festivaali]]
+tunnus = "rockfest"
+nimi = "Rockfest"
+maa = "Suomi"
+kaupunki = "Turku"
+sivu = "https://rockfest.fi/"
+lahde = "suomi"
+tila = "aktiivinen"
+
+[[festivaali]]
+tunnus = "nummirock"
+nimi = "Nummirock"
+maa = "Suomi"
+kaupunki = "Kauhajoki"
+sivu = "https://nummirock.fi/"
+lahde = "suomi"
+tila = "aktiivinen"
+
+[[festivaali]]
+tunnus = "jalometalli"
+nimi = "Jalometalli"
+maa = "Suomi"
+kaupunki = "Oulu"
+sivu = "https://jalometalli.net/"
+lahde = "suomi"
+tila = "aktiivinen"
+
+[[festivaali]]
+tunnus = "kesarauha"
+nimi = "Kesärauha"
+maa = "Suomi"
+kaupunki = "Turku"
+sivu = "https://www.kesarauha.fi/"
+lahde = "suomi"
+tila = "aktiivinen"
+
+[[festivaali]]
+tunnus = "tammerfest"
+nimi = "Tammerfest"
+maa = "Suomi"
+kaupunki = "Tampere"
+sivu = "https://tammerfest.fi/"
+lahde = "suomi"
+tila = "aktiivinen"
+
+[[festivaali]]
+tunnus = "suomipop"
+nimi = "Suomipop Festivaali"
+maa = "Suomi"
+kaupunki = "Jyväskylä"
+sivu = "https://suomipopfestivaali.fi/"
+lahde = "suomi"
+tila = "aktiivinen"
+
+[[festivaali]]
+tunnus = "kaustinen"
+nimi = "Kaustisen kansanmusiikkijuhlat"
+maa = "Suomi"
+kaupunki = "Kaustinen"
+sivu = "https://kaustinen.net/"
+lahde = "suomi"
+tila = "aktiivinen"
+
+[[festivaali]]
+tunnus = "hellsinki-metal"
+nimi = "Hellsinki Metal Festival"
+maa = "Suomi"
+kaupunki = "Helsinki"
+sivu = "https://hellsinkimetalfestival.fi/"
+lahde = "suomi"
+tila = "aktiivinen"
+
+[[festivaali]]
+tunnus = "steelfest"
+nimi = "Steelfest"
+maa = "Suomi"
+kaupunki = "Hyvinkää"
+sivu = "https://steelfest.fi/"
+lahde = "suomi"
+tila = "tarkistettava"
+huom = "Sivu estää automaattiset haut (403)."
+
+[[festivaali]]
+tunnus = "john-smith-rock"
+nimi = "John Smith Rock Festival"
+maa = "Suomi"
+kaupunki = "Laukaa"
+sivu = ""
+lahde = "suomi"
+tila = "tarkistettava"
+huom = "Osoite johnsmithrockfestival.fi ei vastannut."
