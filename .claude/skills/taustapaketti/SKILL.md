@@ -18,11 +18,14 @@ analyysi ja tutkimus jäävät käyttäjälle. Esimerkki hyväksytystä tasosta:
 2. **Tunnista oikea artisti** MusicBrainzista (`musicbrainz.org/ws/2/artist/?query=...&fmt=json`,
    sitten `?inc=url-rels+artist-rels+release-groups`): kotipaikka, jäsenet,
    albumit, viralliset linkit. Varo samannimisiä artisteja.
+   MusicBrainz ja Commonsin API rajoittavat tahtia: pidä pyyntöjen välissä
+   vähintään 1 s tauko (`sleep 1`).
 3. **Perustiedot**: Wikipedia (fi/en/sv, `action=raw`), virallinen sivu.
 4. **Live-arviot**: hae verkosta "<artisti> live review" ja suomeksi
    "<artisti> keikka-arvio". Painota tuoreita arvioita (nykyinen kiertue ja
    kokoonpano). Lue arviot itse, älä luota hakutulosten tiivistelmiin.
-5. **Settilistat**: setlist.fm, jos saatavilla.
+5. **Settilistat**: älä avaa setlist.fm:ää (estää aina). Kokoa settitiedot
+   live-arvioista; setlist.fm:n hakutuloksen tiivistelmän saa käyttää ⚠️-merkinnällä.
 6. **Kuvat** (vain linkit, ei latauksia): etsi **käytettäviä** kuvia, joiden
    käyttöehto löytyy lähteestä.
    - **Tavoite: 2–3 pystykuvaa** (some, mobiili edellä) ja **1–2 vaakakuvaa**
@@ -71,6 +74,12 @@ analyysi ja tutkimus jäävät käyttäjälle. Esimerkki hyväksytystä tasosta:
   käyttöehto löytyy lähteestä. Ei fanikuvia, kuvapalveluita, somejulkaisuja,
   medioiden omia kuvia eikä keikkalista.fi:n kuvia. Huomaa: lehdistökuvan ehdot rajaavat
   usein käytön toimitukselliseen sisältöön, ei mainontaan; kirjaa rajaus.
-- Monet sivustot (AllMusic, setlist.fm, Bandcamp, osa medioista) estävät
-  automaattiset haut, ja osa medioista on maksumuurin takana: kerro tämä
-  "Mitä ei saatu" -kohdassa.
+- **Suljetut lähteet** (todettu 6 paketin perusteella 10.12.2026, estävät
+  joka kerta): **älä yritä avata** setlist.fm, Bandcamp (myös Bandcamp
+  Daily), AllMusic, Songkick, lipunmyyjiä (Ticketmaster, lippu.fi, Tiketti:
+  lipputiedot hoitaa loppuunmyynti-agentti) eikä maksumuurilehtiä (Kaleva,
+  HS, SvD, DN, Aquarium Drunkard). Niiden hakutuloksen tiivistelmää saa
+  käyttää ⚠️-merkinnällä. Ei tarvitse luetella "Mitä ei saatu" -kohdassa.
+- Jos muu sivu estää (403, 406, Cloudflare, jonotus), älä yritä uudelleen
+  äläkä kierrä: siirry seuraavaan lähteeseen ja kirjaa esto "Mitä ei saatu"
+  -kohtaan. Uusia toistuvia estoja lisätään yllä olevaan listaan.
