@@ -10,3 +10,4 @@ näkyvät agentin valmistumisilmoituksessa).
 |---|---|---|---|---|---|---|---|
 | 8.12.2026 | DJ Shadow | uusi | 5 min 39 s | 43 | 114 000 | ei mitattu | Ensimmäinen mittaus, vain kokonaisluvut. Estot: Ticketmaster, BrooklynVegan, DJ Mag, V13, city.fi. |
 | 10.12.2026 | Psychonaut | uusi | 4 min 25 s (agentin oma kirjaus 4 min 9 s) | 37 | 95 500 | kirjoittaminen 1,4 min; hauista live-arviot 0,7 min | Ensimmäinen vaihemittaus. 10/35 hakua epäonnistui: MusicBrainz nopeusraja, setlist.fm, Bandcamp, Atmostfear (403), Distorted Sound (406). 9 samannimistä yhtyettä rajattiin pois. |
+| 10.12.2026 | Nubiyan Twist | päivitys (Livenä lyhyesti) | 4 min 20 s | 23 hakua | – | kirjoittaminen 2,1 min; hauista live-arviot 1,2 min | Epäonnistui 8/23: Commons 429 (4), Bristol247 403, Outline ei vastannut, 2 vihjelinkkiä vanhoja/vääriä. Suljettuja lähteitä ei enää yritetty. |

@@ -13,6 +13,8 @@ lipputilanne: loppuunmyyty
 lipputilanne_tarkistettu: 2026-12-10 13.35
 lipputilanne_lahde: rocks.fi (myös Live Nation)
 spotify: https://open.spotify.com/artist/5HNkGissAKlCv88sus7rVO
+video: https://www.youtube.com/watch?v=3q1HePj7T98
+video_kuvaus: Cape Town International Jazz Festival 2026 (festivaalin virallinen kanava)
 kuva_tila: vanha kokoonpano (päätös auki)
 kuva: 
 kuvateksti: 
@@ -43,10 +45,23 @@ _kirjoita tähän_
 >
 > **Miksi nyt:** *(miksi juuri nyt)*
 >
-> 🎧 [Kuuntele Spotifyssa](https://open.spotify.com/artist/5HNkGissAKlCv88sus7rVO)
+> 📺 [Katso livenä: Cape Town Jazz Festival 2026](https://www.youtube.com/watch?v=3q1HePj7T98) · 🎧 [Kuuntele Spotifyssa](https://open.spotify.com/artist/5HNkGissAKlCv88sus7rVO)
 > 🎟️ **Loppuunmyyty** (tilanne 10.12. klo 13.35). Ovelta 36 €, jos lippuja jäljellä · [On the Rocks](https://www.rocks.fi/tapahtumat/)
 
 ## Ainekset teksteihisi (vain tarkistettuja ✅)
+
+**Livenä lyhyesti** (6 luettua arviota, 2 nykyisestä kokoonpanosta):
+energinen, tanssittava ja yleisöä mukaan vetävä yhdeksänhenkinen kokoonpano,
+joka saa istuvankin yleisön jaloilleen.
+- Yleisö nousee tanssimaan, myös istumapaikoilla (6/6 arviota; Blue Note
+  Londonissa 10/2026 pöytäyleisö tanssi lopussa).
+- Genrestä toiseen saumattomasti: jazz, afrobeat, soul, hip hop, dub, house (6/6).
+- Kollektiivinen, tiukka soitto, soolot ja vastuu kiertävät (5/6).
+- Uutta 2026: laulu vuorottelee Eniola Idowun, Nick Richardsin ja Tom Excellin
+  kesken; Manchesterissa Idowu toi "a fresh sense of clarity and energy" (GIITTV 4/2026).
+- Vertailukohta: Ezra Collective (GIITTV). Uusi single "Homecoming" (feat. Eniola) 2.10.2026.
+
+Muut faktat:
 
 - Ensimmäinen Helsingin-keikka, ja se myytiin loppuun etukäteen (Suomessa aiemmin Tampere Jazz Happening 2024).
 - Uusi kokoonpano 2026: laulajana Eniola Idowu, alkuperäisistä jäsenistä mukana enää Tom Excell ja Jonny Enser.
