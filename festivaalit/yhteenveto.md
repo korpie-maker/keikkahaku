@@ -31,11 +31,32 @@ Makuosumat: `data/artistilista.md` (17 artistia 10.12.).*
 | 19.–22.8. | [We Out Here](we-out-here.md) | UK | ei julkistettu | **viimeinen erä, < 500 jäljellä**, £341 | – |
 | 19.–22.8. | [Pukkelpop](pukkelpop.md) | BE | ei julkistettu | ei myynnissä (2026: myynti 14.2., loppu 8.3.) | – |
 
+## Lisätyt 10.12. illalla (aikajärjestyksessä)
+
+| Päivät | Festivaali | Maa | Lineup 10.12. | Liput (vaihe, hinta) | Makuosumat |
+|---|---|---|---|---|---|
+| 1.6.–24.7. | [Release Athens](release-athens.md) | GR | 11 erillistä iltaa, pääesiintyjät | ilta 45–85 € | – |
+| 27.–29.6. | [INmusic](inmusic.md) | HR | 8 nimeä | 3. eli viimeinen vaihe, 179 € + 3 € | – |
+| 2.–4.7. | [EJEKT](ejekt.md) | GR | pääesiintyjät (Foo Fighters, Faith No More) | päiväliput portaittain, 70–85 € | – |
+| 7.–10.7. | [Cruïlla](cruilla.md) | ES | 1. aalto + päiväjako, 18 | 4 pv 130 € + n. 7 % | – |
+| 9.–11.7. | [Cactus](cactus.md) | BE | 8 nimeä | ennakko, 3 pv 179 € | alt-J |
+| 15.–17.7. | [FIB Benicàssim](fib.md) | ES | 1. julkistus, 16 | eräittäin, 3 pv 57,50 € | – |
+| 16.–18.7. | [PhillGood](phillgood.md) | BG | 3 pääesiintyjää | porras 3/5, 3 pv 220 € | – |
+| 23.–25.7. | [Deer Shed](deer-shed.md) | UK | 1. aalto, 18 | tier 2, £219 | Antony Szmierek |
+| 5.–8.8. | [Wilderness](wilderness.md) | UK | ei julkistettu | ei myynnissä (talvitauko) | – |
+| 19.–22.8. | [Green Man](green-man.md) | UK | ei julkistettu | **loppuunmyyty** (vain Tixel) | – |
+| 26.–28.8. | [MEO Kalorama](kalorama.md) | PT | ei julkistettu | ei myynnissä (odotuslista) | – |
+| 2.–5.9. | [End of the Road](end-of-the-road.md) | UK | 1. aalto (Nick Cave, Lenker, ANOHNI) | tier 4, £335 + £24 | – |
+| marraskuu ⚠️ | [Pitchfork Paris](pitchfork-paris.md) | FR | 2027 ei julki (kortti 2026:n tiedoilla) | – | – |
+| 1.–7.11. ⚠️ | [Pitchfork London](pitchfork-london.md) | UK | 2027 ei julki | early bird postituslistalle | – |
+| **ei 2027** | [Fusion](fusion.md) | DE | välivuosi, seuraava 28.6.–2.7.2028 | arvonta | – |
+
 ## Kiireelliset
 
 - **Love Supreme**: early bird päättyy su 13.12. klo 23.59.
 - **We Out Here**: viimeinen erä, alle 500 lippua jäljellä.
 - **Øya**: hinnat nousevat joulun jälkeen.
+- **Green Man** on jo loppuunmyyty ennen lineupia; **INmusicin** halvemmat vaiheet loppuivat Foo Fightersin julkistuksen jälkeen.
 - **Pukkelpop**: myynti alkanee helmikuussa ja loppuu nopeasti (2026: 3 viikossa).
 
 ## Havainnot

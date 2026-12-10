@@ -155,12 +155,9 @@ Uudet keikkajulkistukset ovat olennainen osa sisältöä.
 
 **Jatka tästä (10.12.2026 illalla):**
 
-- Festivaalilista 58 (38 Eurooppa + 20 Suomi). Kortit valmiina 23 (ks.
-  `festivaalit/yhteenveto.md`). 15 uutta (Pitchfork Paris/London, End of the
-  Road, Green Man, Wilderness, Deer Shed, Release Athens, EJEKT, PhillGood,
-  FIB, Cruïlla, Kalorama, Fusion, INmusic, Cactus) tehtiin agenteilla
-  10.12. illalla: tarkista, että kortit ovat olemassa, ja lisää ne
-  yhteenvetoon. Sitten: Suomen 20 korttia.
+- Festivaalilista 58 (38 Eurooppa + 20 Suomi). **Kaikki 38 Euroopan
+  korttia + Flow valmiina** (`festivaalit/yhteenveto.md`). Fusion pitää
+  välivuoden 2027. Seuraavaksi: Suomen 19 korttia (Flow tehty).
 - Käyttäjä nostaa artisteja festivaalikorteista → `data/artistilista.md`
   (malli: BBK Live, 13 nostoa). Lineupeista nostaminen on nopein tapa
   kerätä makudataa.
