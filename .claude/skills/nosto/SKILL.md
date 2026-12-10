@@ -31,17 +31,20 @@ Mallikortti: `nostot/2026-12-10-nubiyan-twist.md`.
    - loppuunmyyty → "Loppuunmyyty" + ovimyynti/jonotus, jos järjestäjä kertoo
    - ei vielä myynnissä → "Liput myyntiin <pvm klo>"
    Juuri ennen julkaisua tilanne päivitetään `/loppuunmyynti`-komennolla.
-4. **Spotify**: artistisivun linkki paketin lähteistä tai MusicBrainzin
+4. **Katso livenä**: livevideon linkki paketin "Livenä lyhyesti" -osiosta
+   (kiinteä kenttä `video`).
+5. **Spotify**: artistisivun linkki paketin lähteistä tai MusicBrainzin
    url-rels-tiedoista. Varmista, että sivun otsikko on oikea artisti
    (samannimiset artistit!). Vain linkki (upotus ei toimi sähköpostissa).
-5. **Kuva**: katso kuvasäännöt alta. Kortissa yksi valittu kuva (tai ei
+6. **Kuva**: katso kuvasäännöt alta. Kortissa yksi valittu kuva (tai ei
    kuvaa) + kuvateksti valmiina + tila.
-6. **Ainekset käyttäjän teksteille**: 3–6 lyhyttä ✅-faktaa paketista,
+7. **Ainekset käyttäjän teksteille**: paketin "Livenä lyhyesti" -tuomio ja
+   vahvimmat kohdat (eniten arvioissa mainitut) ensin, sitten 3–6 lyhyttä ✅-faktaa paketista,
    jotka sopivat kuvaukseen tai "miksi nyt" -perusteluun (muutokset,
    ensimmäinen keikka, uusi levy, juhlakiertue, viimeinen keikka...).
    Käytä valintaperustetta `data/valinnat.csv`:stä vihjeenä siitä, mikä
    käyttäjää kiinnostaa. ⚠️-tietoja ei aineksiin.
-7. Kirjoita kortti tiedostoon `nostot/<tämä päivä>-<artisti>.md` mallin
+8. Kirjoita kortti tiedostoon `nostot/<tämä päivä>-<artisti>.md` mallin
    mukaan, commit + push työhaaraan, ja näytä käyttäjälle esikatselu +
    pyydä kaksi tekstiä. Kun käyttäjä antaa ne, lisää ne korttiin
    sellaisenaan (korjaa vain kirjoitusvirheet) ja aseta `valmis: kyllä`.

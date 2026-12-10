@@ -25,7 +25,8 @@ analyysi ja tutkimus jäävät käyttäjälle. Esimerkki hyväksytystä tasosta:
    requests", käytä HTML-sivuja (ks. `.claude/skills/nosto/SKILL.md`).
    Kuvista tarkista myös, esittääkö kuva **nykyistä kokoonpanoa**.
 3. **Perustiedot**: Wikipedia (fi/en/sv, `action=raw`), virallinen sivu.
-4. **Live-arviot**: hae verkosta "<artisti> live review" ja suomeksi
+4. **Live-arviot**: tavoite 4–6 luettua arviota (synteesiä varten). Hae
+   verkosta "<artisti> live review", "how good is <artisti> live" ja suomeksi
    "<artisti> keikka-arvio". Painota tuoreita arvioita (nykyinen kiertue ja
    kokoonpano). Lue arviot itse, älä luota hakutulosten tiivistelmiin.
 5. **Settilistat**: älä avaa setlist.fm:ää (estää aina). Kokoa settitiedot
@@ -55,17 +56,34 @@ analyysi ja tutkimus jäävät käyttäjälle. Esimerkki hyväksytystä tasosta:
    suunnanmuutokset, poikkeukselliset taustat. Käyttäjä pitää näitä erityisen
    arvokkaina tutkimuksen lähtökohtina.
 5. **Levytykset**
-6. **Live-esiintyjänä**: arviot (julkaisu, paikka, päivämäärä, lyhyet sitaatit)
+6. **Livenä lyhyesti** (käyttäjän toive 10.12.2026, malli Googlen
+   AI-yhteenvedosta): tiivis synteesi kaikista luetuista live-arvioista,
+   ennen yksittäisiä arvioita:
+   - **Yhden lauseen tuomio**: millainen keikka on (esim. "energinen,
+     tanssittava ja yleisöä mukaan vetävä isoa kokoonpanoa").
+   - **Mikä erottuu livenä**: 3 kohtaa, kukin yhdellä lauseella, ja perässä
+     lähteet ja **kuinka moni arvio mainitsee** (esim. "4/5 arviota").
+     Mitä useampi arvio, sitä vahvempi kohta.
+   - **Kenelle** (1 lause) ja **varaus** (1 lause, esim. "jamit venyvät,
+     studioversioita ei kuulla sellaisenaan"). Varaus vain, jos arvioissa on.
+   - **Ajantasaisuus**: jos kokoonpano on muuttunut, kerro, mitkä arviot
+     ovat nykyisestä kokoonpanosta. Vanhan kokoonpanon arvioiden teemoja
+     (esim. entisen solistin ääni) ei esitetä nykyhetken tietona.
+   - **Katso livenä**: 1 linkki tuoreeseen livevideoon (artistin tai
+     festivaalin virallinen kanava), vuosi mukaan.
+   Synteesi tehdään itse luetuista arvioista (✅). Hakukoneen tai tekoälyn
+   valmis yhteenveto kelpaa vain vihjeeksi lähteistä, ei lähteeksi.
+7. **Live-esiintyjänä**: arviot (julkaisu, paikka, päivämäärä, lyhyet sitaatit)
    ja toistuvat teemat, myös kriittiset huomiot
-7. **Kuvat**: vain käytettävät kuvat, kaksi taulukkoa: **Pysty** ja **Vaaka**.
+8. **Kuvat**: vain käytettävät kuvat, kaksi taulukkoa: **Pysty** ja **Vaaka**.
    Sarakkeet: kuva (linkki), live/promo, vuosi, koko, kuvaaja ja vaadittu
    merkintä (esim. "Kuva: Aki Roukala" tai "CC BY 4.0 / tekijä"), käyttöehto
    ja rajaukset (esim. vain toimituksellinen käyttö, ei mainontaan).
    Jos tavoitemäärä ei täyty, sano se. Lupaa vaativat tai epäselvät kuvat eivät
    kuulu taulukkoon: mainitse ne yhdellä rivillä vinkkinä ("lupa kysyttävä:
    <lähde/kuvaaja>"), älä linkitä.
-8. **Mitä ei saatu**: estetyt tai puuttuvat lähteet
-9. **Lähteet** linkkeinä
+9. **Mitä ei saatu**: estetyt tai puuttuvat lähteet
+10. **Lähteet** linkkeinä
 
 ## Säännöt
 
