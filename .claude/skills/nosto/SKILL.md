@@ -48,19 +48,29 @@ Mallikortti: `nostot/2026-12-10-nubiyan-twist.md`.
 
 ## Kuvasäännöt
 
+**Periaate (käyttäjän päätös 10.12.2026): kuvien etsimiseen ei käytetä
+paljon aikaa.** Katso vain se, mitä Commonsista ja julkisista kuvapankeista
+löytyy nopeasti (enintään muutama haku). Jos sopivaa ei löydy, käytetään
+tunnelmakuvaa.
+
 Kuvan tila kortissa:
 
 - **✅ käyttövalmis**: lisenssi tai käyttöehto löytyy lähteestä JA kuva
   esittää nykyistä kokoonpanoa (tai on kokoonpanosta riippumaton, esim.
   sooloartisti).
-- **⚠️ vanha kokoonpano**: lisenssi ok, mutta kuvassa on entisiä jäseniä.
-  Ei käytetä, jos teksti puhuu kokoonpanosta tai jäsenestä; muuten
-  käyttäjä päättää.
-- **❌ ei kuvaa**: julkaistaan ilman kuvaa tai pyydetään lehdistökuva
-  järjestäjältä (pohja alla).
+- **⚠️ vanha kokoonpano**: lisenssi ok, mutta kuva on ajalta ennen
+  kokoonpanomuutosta. **Käyttökelpoinen, jos fokuksessa on bändi
+  yleisesti** (koko lava, soittimet, tunnelma). **Ei koskaan kuvaa, jossa
+  fokuksessa on entinen solisti tai muu lähtenyt keulahahmo.** Käyttäjä
+  päättää tapauskohtaisesti; kerro kortissa, kuka kuvassa on fokuksessa.
+- **🎛️ tunnelmakuva**: ei sopivaa artistikuvaa → yleinen
+  livekeikkatunnelmakuva poolista `kuvat/tunnelmakuvat.md`. Kuvateksti
+  ei saa antaa ymmärtää, että kuvassa on artisti.
 
 Lähteet järjestyksessä: Wikimedia Commons (livekuvat) → agentuurin,
-levy-yhtiön tai järjestäjän julkinen kuvapankki → pyyntö järjestäjälle.
+levy-yhtiön tai järjestäjän julkinen kuvapankki → tunnelmakuva. Lehdistö-
+kuvan voi pyytää järjestäjältä isoihin nostoihin (pohja alla), mutta se ei
+ole oletus.
 Ei Instagram-, fani-, media- eikä keikkalista.fi:n kuvia.
 
 Tarkista kuva itse (lataa pieni versio scratchpadiin ja katso se): kuka
