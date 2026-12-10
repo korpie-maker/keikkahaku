@@ -133,7 +133,41 @@ Uudet keikkajulkistukset ovat olennainen osa sisältöä.
   uutiskirje. Käyttäjä kirjoittaa vain tiiviin kuvauksen ja "miksi juuri
   nyt"; keikka, liput, Spotify ja kuva syntyvät taustalla. Testi: Nubiyan
   Twist. **Kuvahaaste**: käyttövapaat kuvat ovat usein vanhasta
-  kokoonpanosta; ratkaisuvaihtoehdot ilman kuvaa / lehdistökuvapyyntö.
+  kokoonpanosta. Käyttäjän sääntö: vanhan kokoonpanon kuva käy, jos
+  fokuksessa ei ole entistä solistia; kuviin ei käytetä paljon aikaa,
+  varalla tunnelmakuvapooli `kuvat/tunnelmakuvat.md`.
+- **Festivaalit (toinen kivijalka)**: kuratoinnin yksikkö on festivaali.
+  Siemenlista `festivaalit/lista.toml` (13 käyttäjän valitsemaa Euroopasta
+  + kaikki suomalaiset, yht. 34). Kortti `festivaalit/<tunnus>.md`, taito
+  `.claude/skills/festivaalikortti/SKILL.md`, malli: Flow 2027.
+  Suunnitelma: 1) siemenlista + kortit, 2) artistilista
+  (`data/artistilista.md`) + makuosumat, 3) viikkoseuranta (skripti
+  huomaa muutokset, agentti päivittää vain muuttuneet), 4) festivaalipaketti
+  (3–5 kärkiartistia kevyellä paketilla + max 10 yhdellä rivillä,
+  matkustettavuus Suomesta), 5) samankaltaiset artistit pisteytykseen.
+  Julkistusaallot ja lipunhinnat samalle aikajanalle.
+  Lista nyt 43 (23 Eurooppa + 20 Suomi). Kortit tehty 10.12.: kaikki 23
+  Euroopan + Flow; yhteenveto `festivaalit/yhteenveto.md`. Suomen kortit tekemättä.
+  Avoinna: käyttäjän kuvasta 9 festivaalia lisättäväksi (Pitchfork Paris/London,
+  End of the Road, Release Athens, EJEKT, Green Man, FIB, Cruïlla, Fusion).
+  **Artistilista aloitettu** `data/artistilista.md`: valinnat + käyttäjän
+  BBK-nostot (13); myös ehdotetut mutta nostamatta jääneet (oppimista varten).
+
+**Jatka tästä (10.12.2026 illalla):**
+
+- Festivaalilista 58 (38 Eurooppa + 20 Suomi). **Kaikki 38 Euroopan
+  korttia + Flow valmiina** (`festivaalit/yhteenveto.md`). Fusion pitää
+  välivuoden 2027. Seuraavaksi: Suomen 19 korttia (Flow tehty).
+- Käyttäjä nostaa artisteja festivaalikorteista → `data/artistilista.md`
+  (malli: BBK Live, 13 nostoa). Lineupeista nostaminen on nopein tapa
+  kerätä makudataa.
+- Kiireelliset (10.12.): Love Supreme early bird päättyy 13.12., We Out
+  Here < 500 lippua, Øyan hinnat nousevat joulun jälkeen, Pukkelpopin myynti
+  helmikuussa.
+- Seuraavat isot työt: viikkoseuranta (skripti + agentti), festivaalipaketti,
+  listan yksityistäminen (Cloudflare).
+- Työhaara `claude/magical-goodall-2swqmk`: PR #7 yhdistetty 10.12.;
+  sen jälkeiset festivaali- ja nostotyöt odottavat uutta pull requestia.
 
 **Seuraavalla kerralla (sovittu 7.12.2026):**
 
