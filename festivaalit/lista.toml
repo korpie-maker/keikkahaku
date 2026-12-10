@@ -215,6 +215,152 @@ sivu = "https://bilbaobbklive.com/"
 lahde = "kayttaja"
 tila = "aktiivinen"
 
+
+# --- Käyttäjän lisäykset 10.12.2026 (2) ---
+
+[[festivaali]]
+tunnus = "pitchfork-paris"
+nimi = "Pitchfork Music Festival Paris"
+maa = "Ranska"
+kaupunki = "Pariisi"
+sivu = "https://pitchforkmusicfestival.fr/"
+lahde = "kayttaja"
+tila = "aktiivinen"
+huom = "Syksyllä (marras), klubimainen."
+
+[[festivaali]]
+tunnus = "pitchfork-london"
+nimi = "Pitchfork Music Festival London"
+maa = "Englanti"
+kaupunki = "Lontoo"
+sivu = "https://pitchforkmusicfestival.co.uk/"
+lahde = "kayttaja"
+tila = "aktiivinen"
+huom = "Syksyllä, klubimainen."
+
+[[festivaali]]
+tunnus = "end-of-the-road"
+nimi = "End of the Road"
+maa = "Englanti"
+kaupunki = "Dorset"
+sivu = "https://endoftheroadfestival.com/"
+lahde = "kayttaja"
+tila = "aktiivinen"
+
+[[festivaali]]
+tunnus = "green-man"
+nimi = "Green Man"
+maa = "Wales"
+kaupunki = "Brecon Beacons"
+sivu = "https://www.greenman.net/"
+lahde = "kayttaja"
+tila = "aktiivinen"
+
+[[festivaali]]
+tunnus = "wilderness"
+nimi = "Wilderness"
+maa = "Englanti"
+kaupunki = "Oxfordshire"
+sivu = "https://www.wildernessfestival.com/"
+lahde = "kayttaja"
+tila = "aktiivinen"
+
+[[festivaali]]
+tunnus = "deer-shed"
+nimi = "Deer Shed"
+maa = "Englanti"
+kaupunki = "Yorkshire"
+sivu = "https://deershedfestival.com/"
+lahde = "kayttaja"
+tila = "aktiivinen"
+huom = "Perhefestivaali."
+
+[[festivaali]]
+tunnus = "release-athens"
+nimi = "Release Athens"
+maa = "Kreikka"
+kaupunki = "Ateena"
+sivu = "https://www.releaseathens.gr/"
+lahde = "kayttaja"
+tila = "aktiivinen"
+huom = "Kaupunkifestivaali, erillisiä iltoja."
+
+[[festivaali]]
+tunnus = "ejekt"
+nimi = "EJEKT Festival"
+maa = "Kreikka"
+kaupunki = "Ateena"
+sivu = "https://ejekt.gr/"
+lahde = "kayttaja"
+tila = "aktiivinen"
+
+[[festivaali]]
+tunnus = "phillgood"
+nimi = "PhillGood Festival"
+maa = "Bulgaria"
+kaupunki = "Plovdiv"
+sivu = "https://phillgood.ink/en/"
+lahde = "kayttaja"
+tila = "aktiivinen"
+huom = "16.–18.7.2027, Rowing Canal."
+
+[[festivaali]]
+tunnus = "fib"
+nimi = "FIB Benicàssim"
+maa = "Espanja"
+kaupunki = "Benicàssim"
+sivu = "https://fiberfib.com/"
+lahde = "kayttaja"
+tila = "aktiivinen"
+huom = "15.–17.7.2027 sivun otsikon mukaan."
+
+[[festivaali]]
+tunnus = "cruilla"
+nimi = "Cruïlla"
+maa = "Espanja"
+kaupunki = "Barcelona"
+sivu = "https://www.cruillabarcelona.cat/"
+lahde = "kayttaja"
+tila = "aktiivinen"
+
+[[festivaali]]
+tunnus = "kalorama"
+nimi = "MEO Kalorama"
+maa = "Portugali"
+kaupunki = "Lissabon"
+sivu = "https://meokalorama.pt/"
+lahde = "kayttaja"
+tila = "aktiivinen"
+huom = "26.–28.8.2027."
+
+[[festivaali]]
+tunnus = "fusion"
+nimi = "Fusion Festival"
+maa = "Saksa"
+kaupunki = "Lärz"
+sivu = "https://fusion-festival.de/"
+lahde = "kayttaja"
+tila = "aktiivinen"
+huom = "Oma kulttuuri; lippuarvonta (tarkista)."
+
+[[festivaali]]
+tunnus = "inmusic"
+nimi = "INmusic"
+maa = "Kroatia"
+kaupunki = "Zagreb"
+sivu = "https://www.inmusicfestival.com/"
+lahde = "kayttaja"
+tila = "aktiivinen"
+
+[[festivaali]]
+tunnus = "cactus"
+nimi = "Cactus Festival"
+maa = "Belgia"
+kaupunki = "Brugge"
+sivu = "https://cactusfestival.be/"
+lahde = "kayttaja"
+tila = "aktiivinen"
+
 # --- Suomi (kaikki mukaan, käyttäjän päätös 10.12.2026) ---
 
 [[festivaali]]
