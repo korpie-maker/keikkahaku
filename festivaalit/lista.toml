@@ -186,16 +186,7 @@ lahde = "kayttaja"
 tila = "aktiivinen"
 huom = "Sivu estää automaattiset haut (Cloudflare 403): käytä selainta (nayta_sivu.js)."
 
-# --- Clauden ehdotukset (10.12.2026), käyttäjä karsii ---
-
-[[festivaali]]
-tunnus = "haldern-pop"
-nimi = "Haldern Pop"
-maa = "Saksa"
-kaupunki = "Rees-Haldern"
-sivu = "https://haldernpop.com/"
-lahde = "ehdotus"
-tila = "aktiivinen"
+# --- Clauden ehdotuksista hyväksytyt (10.12.2026) ---
 
 [[festivaali]]
 tunnus = "pukkelpop"
@@ -203,52 +194,7 @@ nimi = "Pukkelpop"
 maa = "Belgia"
 kaupunki = "Hasselt"
 sivu = "https://www.pukkelpop.be/"
-lahde = "ehdotus"
-tila = "aktiivinen"
-
-[[festivaali]]
-tunnus = "green-man"
-nimi = "Green Man"
-maa = "Wales"
-kaupunki = ""
-sivu = "https://www.greenman.net/"
-lahde = "ehdotus"
-tila = "aktiivinen"
-
-[[festivaali]]
-tunnus = "end-of-the-road"
-nimi = "End of the Road"
-maa = "Englanti"
-kaupunki = ""
-sivu = "https://endoftheroadfestival.com/"
-lahde = "ehdotus"
-tila = "aktiivinen"
-
-[[festivaali]]
-tunnus = "montreux-jazz"
-nimi = "Montreux Jazz Festival"
-maa = "Sveitsi"
-kaupunki = "Montreux"
-sivu = "https://www.montreuxjazzfestival.com/"
-lahde = "ehdotus"
-tila = "aktiivinen"
-
-[[festivaali]]
-tunnus = "copenhagen-jazz"
-nimi = "Copenhagen Jazz Festival"
-maa = "Tanska"
-kaupunki = "Kööpenhamina"
-sivu = "https://jazz.dk/"
-lahde = "ehdotus"
-tila = "aktiivinen"
-
-[[festivaali]]
-tunnus = "colours-of-ostrava"
-nimi = "Colours of Ostrava"
-maa = "Tšekki"
-kaupunki = "Ostrava"
-sivu = "https://www.colours.cz/"
-lahde = "ehdotus"
+lahde = "kayttaja"
 tila = "aktiivinen"
 
 [[festivaali]]
@@ -257,7 +203,7 @@ nimi = "OFF Festival"
 maa = "Puola"
 kaupunki = "Katowice"
 sivu = "https://off-festival.pl/"
-lahde = "ehdotus"
+lahde = "kayttaja"
 tila = "aktiivinen"
 
 [[festivaali]]
@@ -266,64 +212,8 @@ nimi = "Bilbao BBK Live"
 maa = "Espanja"
 kaupunki = "Bilbao"
 sivu = "https://bilbaobbklive.com/"
-lahde = "ehdotus"
+lahde = "kayttaja"
 tila = "aktiivinen"
-
-[[festivaali]]
-tunnus = "le-guess-who"
-nimi = "Le Guess Who?"
-maa = "Alankomaat"
-kaupunki = "Utrecht"
-sivu = "https://leguesswho.com/"
-lahde = "ehdotus"
-tila = "aktiivinen"
-
-[[festivaali]]
-tunnus = "rock-en-seine"
-nimi = "Rock en Seine"
-maa = "Ranska"
-kaupunki = "Saint-Cloud (Pariisi)"
-sivu = "https://www.rockenseine.com/"
-lahde = "ehdotus"
-tila = "aktiivinen"
-
-[[festivaali]]
-tunnus = "smukfest"
-nimi = "Smukfest"
-maa = "Tanska"
-kaupunki = "Skanderborg"
-sivu = "https://www.smukfest.dk/"
-lahde = "ehdotus"
-tila = "aktiivinen"
-
-[[festivaali]]
-tunnus = "bergenfest"
-nimi = "Bergenfest"
-maa = "Norja"
-kaupunki = "Bergen"
-sivu = "https://www.bergenfest.no/"
-lahde = "ehdotus"
-tila = "aktiivinen"
-
-[[festivaali]]
-tunnus = "tallinn-music-week"
-nimi = "Tallinn Music Week"
-maa = "Viro"
-kaupunki = "Tallinna"
-sivu = "https://tmw.ee/"
-lahde = "ehdotus"
-tila = "tarkistettava"
-huom = "Showcase-festivaali keväällä, laivalla Helsingistä. Sivu esti haun (Vercel 429)."
-
-[[festivaali]]
-tunnus = "positivus"
-nimi = "Positivus"
-maa = "Latvia"
-kaupunki = ""
-sivu = "https://positivusfestival.com/"
-lahde = "ehdotus"
-tila = "tarkistettava"
-huom = "Tila ja paikka 2027 tarkistettava."
 
 # --- Suomi (kaikki mukaan, käyttäjän päätös 10.12.2026) ---
 
