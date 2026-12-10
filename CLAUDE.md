@@ -146,6 +146,9 @@ Uudet keikkajulkistukset ovat olennainen osa sisältöä.
   (3–5 kärkiartistia kevyellä paketilla + max 10 yhdellä rivillä,
   matkustettavuus Suomesta), 5) samankaltaiset artistit pisteytykseen.
   Julkistusaallot ja lipunhinnat samalle aikajanalle.
+  Lista nyt 43 (23 Eurooppa + 20 Suomi). Kortit tehty: Flow, Bilbao BBK Live.
+  **Artistilista aloitettu** `data/artistilista.md`: valinnat + käyttäjän
+  BBK-nostot (13); myös ehdotetut mutta nostamatta jääneet (oppimista varten).
 
 **Seuraavalla kerralla (sovittu 7.12.2026):**
 

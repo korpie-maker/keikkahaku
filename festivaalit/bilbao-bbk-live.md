@@ -48,14 +48,16 @@ Festivaalin omat huomiot ✅: Lykke Li esittää yhden kahdesta ensi kesän Euro
 
 ## Makuosumat
 
-**1 suora osuma valintahistoriaasi** (`data/valinnat.csv`):
-- **DJ Shadow presents Endtroducing…..** pe 9.7. Sama *Endtroducing*-juhlakiertue tulee Helsingin Allas Liveen 19.7.2027, eli hieman Bilbaon jälkeen. Bilbaon keikka käy siis vertailukohdaksi tai ennakkotiedoksi Helsingin keikalle.
+**13 osumaa** (käyttäjä valitsi lineupista 10.12.2026, `data/artistilista.md`):
 
-**Arvio valintaperusteidesi pohjalta** (artistilistaa ei vielä ole):
-- **Perjantai on sinun päiväsi:** DJ Shadow, **Genesis Owusu** (festivaalin mukaan "funkia, soulia ja punkin sykettä", lähellä Nubiyan Twist -perustettasi "rytmimusiikkia, jopa punkia") ja **Los Bitchos** (instrumentaalista cumbiaa, surfia ja psykedeliaa, Dungen-linja). *arvio*
-- **The Womack Sisters** (to) on myös Flow'ssa. *arvio*
-- **Fat Dog** (to): festivaalin mukaan "punkin ja raven sekoitus". *arvio*
-- **The War on Drugs** ja **Pixies** (la): ainoa Espanjan-keikka ja klassikko. *arvio*
+| Päivä | Osumat |
+|---|---|
+| To 8.7. | The xx · Bonobo · Jack Johnson · The Womack Sisters |
+| Pe 9.7. | alt-J · **DJ Shadow** (myös valintahistoriassa) · Mike D 5D · Genesis Owusu · Antony Szmierek · Los Bitchos |
+| La 10.7. | The War on Drugs · Of Monsters and Men |
+| Elektroniset alueet | Boys Noize (päivä tarkistamatta) |
+
+**Perjantai on vahvin päivä (6 osumaa).** DJ Shadow'n *Endtroducing*-juhlakiertue tulee myös Helsingin Allas Liveen 19.7.2027.
 
 ## Matkustettavuus Suomesta
 

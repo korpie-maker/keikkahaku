@@ -40,6 +40,9 @@ Mallikortti: `festivaalit/flow.md`.
    (kun olemassa) ja `data/valinnat.csv`. Muoto: "X suoraa osumaa: ...".
    Ennen artistilistaa: mainitse varovasti artistit, jotka sopivat
    valintaperusteisiin (esim. genre), merkinnällä "arvio".
+   Näytä osumat **päivittäin** (vahvin päivä esiin). Kun käyttäjä nostaa
+   artisteja lineupista, lisää ne `data/artistilista.md`:hen (lähde
+   `festivaali`) ja ehdotetut mutta nostamatta jääneet sen alaosioon.
 6. **Matkustettavuus Suomesta**: lähin lentokenttä ja suora lento
    Helsingistä (kyllä/ei), laiva/juna-vaihtoehto, kenttä → festivaalialue,
    majoitusmuoto (leirintä, hotellit, festivaalin paketit). Ei hintoja,
