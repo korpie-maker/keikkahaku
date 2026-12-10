@@ -128,6 +128,12 @@ Uudet keikkajulkistukset ovat olennainen osa sisältöä.
   `keikat.csv`:n git-historiasta. Vaihe 2 (makuprofiili
   `data/makuprofiili.md`, jota käyttäjä voi korjata) ja vaihe 3 (`/ehdota`)
   kun valintoja on n. 20–30. Myöhemmin myös yleisön reaktiot.
+- **Nostokortti** (`/nosto`, taito `.claude/skills/nosto/SKILL.md`):
+  yksi top pick = `nostot/<pvm>-<artisti>.md`, josta tehdään saitti ja
+  uutiskirje. Käyttäjä kirjoittaa vain tiiviin kuvauksen ja "miksi juuri
+  nyt"; keikka, liput, Spotify ja kuva syntyvät taustalla. Testi: Nubiyan
+  Twist. **Kuvahaaste**: käyttövapaat kuvat ovat usein vanhasta
+  kokoonpanosta; ratkaisuvaihtoehdot ilman kuvaa / lehdistökuvapyyntö.
 
 **Seuraavalla kerralla (sovittu 7.12.2026):**
 

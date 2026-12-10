@@ -19,7 +19,11 @@ analyysi ja tutkimus jäävät käyttäjälle. Esimerkki hyväksytystä tasosta:
    sitten `?inc=url-rels+artist-rels+release-groups`): kotipaikka, jäsenet,
    albumit, viralliset linkit. Varo samannimisiä artisteja.
    MusicBrainz ja Commonsin API rajoittavat tahtia: pidä pyyntöjen välissä
-   vähintään 1 s tauko (`sleep 1`).
+   vähintään 1 s tauko (`sleep 1`). Käytä kuvaavaa User-Agentia
+   (`keikkahaku-taustatutkimus/1.0 (https://github.com/korpie-maker/keikkahaku)`):
+   Wikimedia estää tunnistamattomat haut. Jos Commonsin API vastaa "too many
+   requests", käytä HTML-sivuja (ks. `.claude/skills/nosto/SKILL.md`).
+   Kuvista tarkista myös, esittääkö kuva **nykyistä kokoonpanoa**.
 3. **Perustiedot**: Wikipedia (fi/en/sv, `action=raw`), virallinen sivu.
 4. **Live-arviot**: hae verkosta "<artisti> live review" ja suomeksi
    "<artisti> keikka-arvio". Painota tuoreita arvioita (nykyinen kiertue ja
