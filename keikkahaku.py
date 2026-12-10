@@ -48,15 +48,30 @@ VIIKONPAIVAT = ["ma", "ti", "ke", "to", "pe", "la", "su"]
 
 
 def hae_sivu(url: str) -> str | None:
-    """Hakee yhden sivun HTML:n. Palauttaa None, jos sivua ei ole (404)."""
+    """Hakee yhden sivun HTML:n. Palauttaa None, jos sivua ei ole (404).
+
+    Tilapäiset verkkovirheet (aikakatkaisu, yhteyskatkos, palvelimen 5xx)
+    yritetään uudelleen kasvavin tauoin, jotta yksi hidas hetki ei kaada
+    koko aamun ajoa (näin kävi 10.12.2026).
+    """
     pyynto = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
-    try:
-        with urllib.request.urlopen(pyynto, timeout=30) as vastaus:
-            return vastaus.read().decode("utf-8")
-    except urllib.error.HTTPError as virhe:
-        if virhe.code == 404:
-            return None
-        raise
+    tauot = [10, 30, 90]  # sekunteja yritysten välissä
+    for yritys in range(len(tauot) + 1):
+        try:
+            with urllib.request.urlopen(pyynto, timeout=30) as vastaus:
+                return vastaus.read().decode("utf-8")
+        except urllib.error.HTTPError as virhe:
+            if virhe.code == 404:
+                return None
+            if virhe.code < 500 or yritys == len(tauot):
+                raise
+            syy = f"HTTP {virhe.code}"
+        except (urllib.error.URLError, TimeoutError, ConnectionError) as virhe:
+            if yritys == len(tauot):
+                raise
+            syy = str(virhe)
+        print(f"  Haku epäonnistui ({syy}), uusi yritys {tauot[yritys]} s päästä: {url}")
+        time.sleep(tauot[yritys])
 
 
 def _kay_lapi(olio, tulos: list):

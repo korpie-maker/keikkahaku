@@ -115,6 +115,12 @@ Uudet keikkajulkistukset ovat olennainen osa sisältöä.
   `mittaukset/taustapaketit.md`. Tavoite: hahmottaa, mihin aikaa kuluu, ja
   tehostaa prosessia. Analysoidaan, kun mittauksia on muutamasta paketista.
 
+**Tehty 10.12.2026:**
+
+- Aamuajo kaatui 10.12. keikkalista.fi:n aikakatkaisuun. `hae_sivu` yrittää
+  nyt tilapäisten verkkovirheiden ja 5xx-virheiden jälkeen uudelleen
+  (tauot 10, 30 ja 90 s).
+
 **Seuraavalla kerralla (sovittu 7.12.2026):**
 
 5. **Listan yksityistäminen** (ensin, pieni työ): repo yksityiseksi ja
