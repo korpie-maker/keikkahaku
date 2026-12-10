@@ -21,7 +21,7 @@ kuvateksti:
 kuva_lisenssi: 
 kuva_koko: 
 taustapaketti: taustat/nubiyan-twist.md
-valmis: ei
+valmis: tekstit kyllä, kuva auki
 ---
 
 # Nubiyan Twist · su 13.12. · On the Rocks, Helsinki
@@ -29,10 +29,10 @@ valmis: ei
 ## Sinun tekstisi
 
 **Tiivis kuvaus** (2–3 lausetta):
-_kirjoita tähän_
+Huipputaitavien muusikoiden kollektiivi liikkuu musiikissaan sujuvasti genrerajojen yli jazzista afrobeatiin ja soulista hiphopiin rakentaen siitä täysin oman saundinsa, joka pääsee livenä entistä paremmin oikeuksiinsa.
 
 **Miksi juuri nyt** (1 lause):
-_kirjoita tähän_
+Alkuvuodesta uuden levyn julkaissut yhtye ei varmasti jätä kylmäksi ja tuo tarttuvat rytminsä ilahduttamaan vuoden pimeintä aikaa. Tanssikengät jalkaan!
 
 ## Esikatselu (näin kortti näkyy saitilla ja uutiskirjeessä)
 
@@ -41,9 +41,9 @@ _kirjoita tähän_
 > ### Nubiyan Twist
 > **Su 13.12. · On the Rocks, Helsinki** · ovet 19.00 · K-18
 >
-> *(tiivis kuvaus)*
+> Huipputaitavien muusikoiden kollektiivi liikkuu musiikissaan sujuvasti genrerajojen yli jazzista afrobeatiin ja soulista hiphopiin rakentaen siitä täysin oman saundinsa, joka pääsee livenä entistä paremmin oikeuksiinsa.
 >
-> **Miksi nyt:** *(miksi juuri nyt)*
+> **Miksi nyt:** Alkuvuodesta uuden levyn julkaissut yhtye ei varmasti jätä kylmäksi ja tuo tarttuvat rytminsä ilahduttamaan vuoden pimeintä aikaa. Tanssikengät jalkaan!
 >
 > 📺 [Katso livenä: Cape Town Jazz Festival 2026](https://www.youtube.com/watch?v=3q1HePj7T98) · 🎧 [Kuuntele Spotifyssa](https://open.spotify.com/artist/5HNkGissAKlCv88sus7rVO)
 > 🎟️ **Loppuunmyyty** (tilanne 10.12. klo 13.35). Ovelta 36 €, jos lippuja jäljellä · [On the Rocks](https://www.rocks.fi/tapahtumat/)
