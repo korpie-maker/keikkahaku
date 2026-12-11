@@ -22,7 +22,7 @@ Uudet keikkajulkistukset ovat olennainen osa sisältöä.
   **Huom (korjattu 8.12.2026):** JSON-LD:ssä on vain 30 ensimmäistä keikkaa,
   vaikka sivulla on jopa 70+; sitä ei saa käyttää keikkojen lähteenä.
   Sivutus `/kaupunki/sivu/N` kokonaisina päivinä, loppu tunnistetaan 404:stä.
-- `rajaukset.toml`: kovat poistot (laivat, kirkot, klassinen, karaoke, joulu,
+- `rajaukset.toml`: kovat poistot (laivat, hotellit, kirkot, klassinen, karaoke, joulu,
   opiskelijakonsertit, Rymy-Eetu, John Scott's) ja Helsingin kärkivenuet
   (Korjaamo, Kulttuuritalo, G Livelab, Ääniwalli, Tavastia, On the Rocks,
   Kuudes Linja). Tampereella ja Turulla ei venuerajausta.
@@ -165,6 +165,7 @@ Uudet keikkajulkistukset ovat olennainen osa sisältöä.
   havaintopäivän; ennen näkemätön venue, jolta tulee kerralla vähintään
   `UUSI_LAHDE_RAJA` (3) keikkaa, ei ole julkistus. Muisti tallentaa nyt myös
   venuen. Skripti tulostaa lokiin tunnistetut tapaukset.
+- Hotellit rajataan pois (`hotellit` rajauksissa, venuen nimestä).
 
 **Jatka tästä (10.12.2026 illalla):**
 

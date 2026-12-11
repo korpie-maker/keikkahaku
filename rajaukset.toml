@@ -13,6 +13,12 @@ poistettavat_venuet = [
 # Laivakeikat (vertailu venuen nimeen)
 laivat = ["M/S ", "Viking", "Silja", "Tallink", "Eckerö", "Baltic Princess"]
 
+# Hotellit (vertailu venuen nimeen)
+hotellit = [
+    "hotel", "hotelli", "Radisson", "Scandic", "Sokos", "Hilton", "Marriott",
+    "Clarion", "Holiday Inn", "Kämp", "Lapland Hotels", "Cumulus", "Novotel",
+]
+
 # Kirkkokonsertit (vertailu venuen nimeen)
 kirkot = ["kirkko", "kyrka", "kyrkan", "kappeli", "church"]
 

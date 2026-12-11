@@ -379,6 +379,8 @@ def poiston_syy(k: dict, r: dict) -> str | None:
         return "venue"
     if _sisaltaa(k["venue"], r.get("laivat", [])):
         return "laiva"
+    if _sisaltaa(k["venue"], r.get("hotellit", [])):
+        return "hotelli"
     if _sisaltaa(k["venue"], r.get("kirkot", [])):
         return "kirkko"
     if k["genre"] in r.get("poistettavat_genret", []):
