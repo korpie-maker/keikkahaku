@@ -60,6 +60,10 @@ Lähteet: `valinta` = valittu keikka (`data/valinnat.csv`),
 | CHVRCHES | festivaali | 11.12.2026 | Northside 2027, myös Primavera BCN 2027 (Opening Day) |
 | Thundercat | festivaali | 11.12.2026 | Roskilde 2027; Clauden ehdotus (jazz-funk, live), hyväksytty |
 | Kacey Musgraves | festivaali | 11.12.2026 | Roskilde 2027; oma nosto (country-pop) |
+| Angine de Poitrine | festivaali | 11.12.2026 | Øya 2027, myös Primavera BCN, BKS, Northside, Flow; tämän hetken ilmiö |
+| Slayyyter | festivaali | 11.12.2026 | Øya 2027, myös Flow 2027 |
+| Yebba | festivaali | 11.12.2026 | Øya 2027; Clauden ehdotus (soul), hyväksytty |
+| Dominic Fike | festivaali | 11.12.2026 | Øya 2027 |
 
 ## Ehkä (kiinnostaa varauksin)
 
@@ -86,6 +90,8 @@ Käyttäjän perusteluista tiivistetyt yleiset piirteet (pohja makuprofiilille).
 - **Clauden ehdotukset Mad Cooliin osuivat kaikki** (6/6: UK-jazz, live-energia,
   elektroninen live) eli profiilin suunta on oikea.
 - **Laaja kirjo yllättää**: myös country-pop (Kacey Musgraves) kelpaa.
+- **Ajan ilmiöt kiinnostavat**: nousevat, puhutut nimet (Angine de Poitrine), myös
+  popin puolelta (Slayyyter, Dominic Fike).
 - **Nostalgia ei yksin riitä**: vanha suosikki kiinnostaa vain, jos livekunto on
   tallella (The Strokes). Faith No More taas "loistaa livenä".
 - **Varaus**: trip hop voi olla livenä haastava; konemusiikki toimii, kun show kantaa.
@@ -105,3 +111,5 @@ kiinnosta, mutta kertoo, mitkä arviot menivät ohi.
 | Patti Smith Quartet | Roskilde 2027 (legenda, livekunto) | 11.12.2026 |
 | Neurosis | Roskilde 2027 (raskas, intensiivinen) | 11.12.2026 |
 | Karpe | Roskilde 2027 (norjalainen räp, liveshow) | 11.12.2026 |
+| Tierra Whack | Øya 2027 (leikkisä räp) | 11.12.2026 |
+| Kevin Morby | Øya 2027 (indie-folk, hiljaisempi pää) | 11.12.2026 |
