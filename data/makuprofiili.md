@@ -1,7 +1,7 @@
 # Makuprofiili v1
 
 *Koottu 11.12.2026 (v1, korjattu samana päivänä testin jälkeen): 73 nostettua artistia (4 keikkavalintaa, 12 festivaalin
-lineupit ja 2 omaa), 15 ohi mennyttä ehdotusta, 2 "ehkä". Lähde: `data/artistilista.md`,
+lineupeista ja 2 omaa), 15 ohi mennyttä ehdotusta, 2 "ehkä". Lähde: `data/artistilista.md`,
 `data/valinnat.csv`. Käyttäjä voi korjata tätä suoraan: korjaus on vahvin signaali.*
 
 ## Ydin yhdellä lauseella
