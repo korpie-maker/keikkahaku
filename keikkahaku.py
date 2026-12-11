@@ -9,6 +9,7 @@ Tulokset:
 """
 
 import csv
+import difflib
 import html as htmllib
 import json
 import re
@@ -24,6 +25,7 @@ from pathlib import Path
 KAUPUNGIT = ["helsinki", "tampere", "turku"]
 PAIVIA_ETEENPAIN = 14          # kuinka monen päivän keikat näytetään listassa
 UUSI_PAIVAA = 7                # näin monen päivän sisällä ilmestyneet ovat "uusia"
+UUSI_LAHDE_RAJA = 3            # näin monta keikkaa ennen näkemättömältä venuelta kerralla = uusi lähde, ei julkistuksia
 
 KANSIO = Path(__file__).parent
 RAJAUSTIEDOSTO = KANSIO / "rajaukset.toml"
@@ -231,22 +233,109 @@ def hae_kaupunki(kaupunki: str) -> list[dict]:
 # ---------------------------------------------------------------------------
 
 
+def venueavain(venue: str) -> str:
+    """Venuen nimi vertailukelpoiseksi: 'Linna-Bar' ja 'Linnabar' ovat sama."""
+    return re.sub(r"[^a-z0-9åäö]", "", venue.lower())
+
+
+def _slug(teksti: str) -> str:
+    return re.sub(r"[^a-z0-9]+", "-", teksti.lower()).strip("-")
+
+
+def _samat_venuet(a: str, b: str) -> bool:
+    """'olympiastadion' ja 'helsinginolympiastadionclubstadion' ovat sama paikka."""
+    return not a or not b or a in b or b in a or a[:6] == b[:6]
+
+
+def _vastaava_linkki(k: dict, ehdokkaat: list[tuple[str, dict]]) -> str | None:
+    """Etsii muistista saman päivän keikan, joka on sama kuin uusi keikka k.
+
+    Sama keikka, jos osoite on lähes sama (venuen nimi vaihtui) tai jos
+    artistin nimi esiintyy vanhassa osoitteessa ja venue on sama
+    (keikkalista.fi toi saman keikan toisesta lähteestä eri osoitteella).
+    """
+    def osa(l: str) -> str:   # osoitteen loppu ilman päivämäärää
+        return re.sub(r"-\d{4}-\d{2}-\d{2}$", "", l.rsplit("/", 1)[-1])
+    uusi = osa(k["linkki"])
+    artisti = _slug(k["artisti"])
+    venue = venueavain(k["venue"])
+    paras, paras_suhde = None, 0.0
+    for linkki, tieto in ehdokkaat:
+        vanha = osa(linkki)
+        if (len(artisti) >= 4 and f"-{artisti}-" in f"-{vanha}-"
+                and _samat_venuet(venue, tieto.get("venue", ""))):
+            return linkki
+        suhde = difflib.SequenceMatcher(None, uusi, vanha).ratio()
+        if suhde > paras_suhde:
+            paras, paras_suhde = linkki, suhde
+    return paras if paras_suhde >= 0.85 else None
+
+
 def paivita_muisti(keikat: list[dict], tanaan: date) -> None:
     """Lisää jokaiseen keikkaan kentän 'nahty' (ensimmäinen havaintopäivä).
 
     Ensimmäisellä ajokerralla kaikki keikat merkitään 'alkuperäisiksi', jotta
     niitä ei näytetä uusina julkistuksina.
+
+    Tilanteet, joissa uusi osoite EI ole uusi julkistus (11.12.2026 listalle
+    tuli 95 "uutta", joista valtaosa oli vanhoja):
+    - Keikan osoite vaihtuu (esim. venuen nimi muuttui "linna-bar" ->
+      "linnabar") tai sama keikka tulee toisesta lähteestä eri osoitteella
+      ("foo-fighters-take-cover-tour-2027-olympiastadion" ja
+      "foo-fighters-helsingin-olympiastadion"). Tunnistetaan: samana päivänä
+      on muistissa sama artisti samassa venuessa tai lähes sama osoite.
+      Uusi osoite perii vanhan havaintopäivän.
+    - keikkalista.fi alkaa seurata uutta venueta, jolloin sen koko kalenteri
+      ilmestyy kerralla (esim. M/S Victoria 22 keikkaa). Tunnistetaan: venueta
+      ei ole nähty ennen ja siltä tulee kerralla vähintään UUSI_LAHDE_RAJA
+      keikkaa. Nämä merkitään jo nähdyiksi.
     """
     ensimmainen_ajo = not MUISTI.exists()
     muisti = {} if ensimmainen_ajo else json.loads(MUISTI.read_text(encoding="utf-8"))
 
+    # Venuet, jotka on nähty aiemmin: muistiin tallennetut sekä tämän haun
+    # keikat, jotka olivat jo muistissa.
+    tutut_venuet = {t["venue"] for t in muisti.values() if t.get("venue")}
+    tutut_venuet |= {venueavain(k["venue"]) for k in keikat if k["linkki"] in muisti}
+
+    uudet = [k for k in keikat if k["linkki"] not in muisti]
+    # Tunnettujen keikkojen venuet talteen ennen vertailua
     for k in keikat:
-        if k["linkki"] not in muisti:
-            muisti[k["linkki"]] = {
-                "nahty": "" if ensimmainen_ajo else tanaan.isoformat(),
-                "paiva": k["paiva"].isoformat(),
-            }
+        if k["linkki"] in muisti:
+            muisti[k["linkki"]]["venue"] = venueavain(k["venue"])
+    paivittain = {}   # päivä -> muistissa jo olevat keikat
+    for linkki, tieto in muisti.items():
+        paivittain.setdefault(tieto["paiva"], []).append((linkki, tieto))
+
+    uusien_maara = {}
+    for k in uudet:
+        v = venueavain(k["venue"])
+        uusien_maara[v] = uusien_maara.get(v, 0) + 1
+    uudet_lahteet = {
+        v for v, n in uusien_maara.items()
+        if v not in tutut_venuet and n >= UUSI_LAHDE_RAJA
+    }
+
+    vaihtuneet = 0
+    for k in uudet:
+        paiva = k["paiva"].isoformat()
+        nahty = "" if ensimmainen_ajo else tanaan.isoformat()
+        vanha = _vastaava_linkki(k, paivittain.get(paiva, []))
+        if vanha:
+            nahty = muisti[vanha]["nahty"]
+            vaihtuneet += 1
+        elif venueavain(k["venue"]) in uudet_lahteet:
+            nahty = ""
+        muisti[k["linkki"]] = {"nahty": nahty, "paiva": paiva}
+
+    for k in keikat:
+        muisti[k["linkki"]]["venue"] = venueavain(k["venue"])
         k["nahty"] = muisti[k["linkki"]]["nahty"]
+
+    if vaihtuneet:
+        print(f"  Jo tunnettu keikka uudella osoitteella: {vaihtuneet} (ei merkitty uusiksi).")
+    for v in sorted(uudet_lahteet):
+        print(f"  Uusi venue lähteessä: {v} ({uusien_maara[v]} keikkaa, ei merkitty uusiksi).")
 
     # Menneet keikat pois muistista
     muisti = {

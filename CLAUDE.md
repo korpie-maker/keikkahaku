@@ -153,6 +153,19 @@ Uudet keikkajulkistukset ovat olennainen osa sisältöä.
   **Artistilista aloitettu** `data/artistilista.md`: valinnat + käyttäjän
   BBK-nostot (13); myös ehdotetut mutta nostamatta jääneet (oppimista varten).
 
+**Tehty 11.12.2026:**
+
+- Uutuuslistalle tuli vanhoja keikkoja (11.12. aamulla 95 "uutta", aidosti
+  uusia n. 21). Syyt: keikkalista.fi alkoi seurata uusia venueita (koko
+  kalenteri kerralla, esim. M/S Victoria 23), toi samoja keikkoja toisesta
+  lähteestä eri osoitteella (Foo Fighters, Isac Elliot, Rymy-Eetu) ja
+  vaihtoi venuen nimiä osoitteissa (linna-bar -> linnabar). Muisti tunnisti
+  keikat vain osoitteesta. Korjaus `paivita_muisti`-funktiossa: sama päivä +
+  sama artisti samassa venuessa tai lähes sama osoite perii vanhan
+  havaintopäivän; ennen näkemätön venue, jolta tulee kerralla vähintään
+  `UUSI_LAHDE_RAJA` (3) keikkaa, ei ole julkistus. Muisti tallentaa nyt myös
+  venuen. Skripti tulostaa lokiin tunnistetut tapaukset.
+
 **Jatka tästä (10.12.2026 illalla):**
 
 - Festivaalilista 58 (38 Eurooppa + 20 Suomi). **Kaikki 38 Euroopan
