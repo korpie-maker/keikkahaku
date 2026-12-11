@@ -56,6 +56,14 @@ Lähteet: `valinta` = valittu keikka (`data/valinnat.csv`),
 | Freddie Gibbs | festivaali | 11.12.2026 | Best Kept Secret 2027; Clauden ehdotus (räp), hyväksytty |
 | Joy Orbison | festivaali | 11.12.2026 | Best Kept Secret 2027, myös Primavera BCN 2027 |
 | Lee Fields | festivaali | 11.12.2026 | Best Kept Secret 2027; Clauden ehdotus (vanhan koulun soul), hyväksytty jälkikäteen |
+| Jalen Ngonda | festivaali | 11.12.2026 | Northside 2027; Clauden ehdotus (soul), hyväksytty: hyvä nosto |
+| CHVRCHES | festivaali | 11.12.2026 | Northside 2027, myös Primavera BCN 2027 (Opening Day) |
+
+## Ehkä (kiinnostaa varauksin)
+
+| Artisti | Missä | Päivä | Varaus |
+|---|---|---|---|
+| The Strokes | Northside, Mad Cool, Flow, Øya 2027 | 11.12.2026 | 20 vuotta sitten olisi ollut todella innoissaan; nykyinen livekunto arvoitus |
 
 ## Havaintoja mausta
 
@@ -75,6 +83,8 @@ Käyttäjän perusteluista tiivistetyt yleiset piirteet (pohja makuprofiilille).
   myös vanhan koulun soul: Lee Fields).
 - **Clauden ehdotukset Mad Cooliin osuivat kaikki** (6/6: UK-jazz, live-energia,
   elektroninen live) eli profiilin suunta on oikea.
+- **Nostalgia ei yksin riitä**: vanha suosikki kiinnostaa vain, jos livekunto on
+  tallella (The Strokes). Faith No More taas "loistaa livenä".
 - **Varaus**: trip hop voi olla livenä haastava; konemusiikki toimii, kun show kantaa.
 
 ## Ehdotettu, mutta ei valittu
@@ -88,3 +98,4 @@ kiinnosta, mutta kertoo, mitkä arviot menivät ohi.
 | Pixies | BBK Live 2027 | 10.12.2026 |
 | Altın Gün | Best Kept Secret 2027 (psykedelia, Dungen-linja) | 11.12.2026 |
 | Buraka Som Sistema | Best Kept Secret 2027 (elektroninen + livebändi) | 11.12.2026 |
+| Joey Valence & Brae | Northside 2027 (energinen räp; ei tuttu, ei arvioitu) | 11.12.2026 |
