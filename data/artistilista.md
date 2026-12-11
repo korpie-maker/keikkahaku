@@ -36,6 +36,22 @@ Lähteet: `valinta` = valittu keikka (`data/valinnat.csv`),
 | King Gizzard & The Lizard Wizard | festivaali | 11.12.2026 | Primavera BCN 2027; kiinnostaa monipuolisuutensa takia |
 | Richie Hawtin | festivaali | 11.12.2026 | Primavera Bits 2027; legenda |
 | Four Tet | festivaali | 11.12.2026 | Primavera Bits 2027; vahvasti omaa kuunteluhistoriaa |
+| Ezra Collective | festivaali | 11.12.2026 | Mad Cool 2027; Clauden ehdotus, hyväksytty; tämän hetken livelistan kärkinimiä |
+| Jungle | festivaali | 11.12.2026 | Mad Cool 2027; Clauden ehdotus, hyväksytty; livenä aivan poikkeuksellisen toimiva |
+| corto.alto | festivaali | 11.12.2026 | Mad Cool 2027; Clauden ehdotus (UK-jazz), hyväksytty |
+| IDLES | festivaali | 11.12.2026 | Mad Cool 2027; Clauden ehdotus (live-energia), hyväksytty |
+| Kneecap | festivaali | 11.12.2026 | Mad Cool 2027; Clauden ehdotus (live-energia), hyväksytty |
+| Hot Chip | festivaali | 11.12.2026 | Mad Cool 2027; Clauden ehdotus (elektroninen + live), hyväksytty |
+| Faith No More | festivaali | 11.12.2026 | Mad Cool 2027, myös EJEKT; all time favourite, loistaa livenä |
+| Primus | festivaali | 11.12.2026 | Mad Cool 2027; kiinnostaa |
+| Nothing But Thieves | festivaali | 11.12.2026 | Mad Cool 2027; kiinnostaa |
+| Perturbator | festivaali | 11.12.2026 | Mad Cool 2027; omaa kuuntelukamaa |
+| Tame Impala | festivaali | 11.12.2026 | Mad Cool 2027; erityisesti nyt uuden levyn jälkeen |
+| Leon Bridges | festivaali | 11.12.2026 | Mad Cool 2027; any time |
+| James Blake | festivaali | 11.12.2026 | Mad Cool 2027; any time |
+| Tom Misch | festivaali | 11.12.2026 | Mad Cool 2027 |
+| Biffy Clyro | festivaali | 11.12.2026 | Mad Cool 2027 |
+| The Avalanches | festivaali | 11.12.2026 | Mad Cool 2027 |
 
 ## Havaintoja mausta
 
@@ -49,6 +65,11 @@ Käyttäjän perusteluista tiivistetyt yleiset piirteet (pohja makuprofiilille).
 - **Energia ja intensiteetti livenä**: post-hardcore (Turnstile), räp livenä (Doechii),
   rytmikäs UK-jazz (Nubiyan Twist).
 - **Monipuolisuus ja yllätyksellisyys** kiinnostavat (King Gizzard, Ursus Factory 555).
+- **Rock ja alternative laajasti**: all time -suosikkina Faith No More; myös
+  Primus, Biffy Clyro, Nothing But Thieves, synthwave (Perturbator).
+- **Soul ja hienovarainen pop-R&B** "any time" (Leon Bridges, James Blake, Tom Misch).
+- **Clauden ehdotukset Mad Cooliin osuivat kaikki** (6/6: UK-jazz, live-energia,
+  elektroninen live) eli profiilin suunta on oikea.
 - **Varaus**: trip hop voi olla livenä haastava; konemusiikki toimii, kun show kantaa.
 
 ## Ehdotettu, mutta ei valittu
