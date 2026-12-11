@@ -1,7 +1,7 @@
 # Makuprofiili v1
 
-*Koottu 11.12.2026 (v1, korjattu samana päivänä testin jälkeen): 74 nostettua artistia (4 keikkavalintaa + 8 festivaalin
-lineupit), 9 ohi mennyttä ehdotusta, 1 "ehkä". Lähde: `data/artistilista.md`,
+*Koottu 11.12.2026 (v1, korjattu samana päivänä testin jälkeen): 73 nostettua artistia (4 keikkavalintaa, 12 festivaalin
+lineupit ja 2 omaa), 15 ohi mennyttä ehdotusta, 2 "ehkä". Lähde: `data/artistilista.md`,
 `data/valinnat.csv`. Käyttäjä voi korjata tätä suoraan: korjaus on vahvin signaali.*
 
 ## Ydin yhdellä lauseella
@@ -60,7 +60,7 @@ iskussa.
 - **Mahdollinen**: muu selvä linja, tai vahva linja ilman tietoa livestä.
 - Huom: soulissa ja popissa osumat vaihtelevat nimittäin (Maverick Sabre kyllä,
   Jacob Lusk ei): ehdota, mutta älä oleta.
-- **Epätodennäköinen**: osuu miinuksiin (nostalgia ilman nykykuntoa, psykedelia, hiljainen folk).
+- **Epätodennäköinen**: osuu miinuksiin (nostalgia ilman nykykuntoa, maailmanmusiikki, perusklubitekno, hiljainen folk).
 - Ehdota per lineup 3–6 nimeä, jokaiselle yhden rivin peruste profiilin kielellä.
 - Kirjaa tulos `data/artistilista.md`:hen (nostetut + ohi menneet) ja päivitä tätä
   profiilia, kun linja vahvistuu tai kumoutuu.
