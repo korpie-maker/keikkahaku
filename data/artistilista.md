@@ -58,6 +58,8 @@ Lähteet: `valinta` = valittu keikka (`data/valinnat.csv`),
 | Lee Fields | festivaali | 11.12.2026 | Best Kept Secret 2027; Clauden ehdotus (vanhan koulun soul), hyväksytty jälkikäteen |
 | Jalen Ngonda | festivaali | 11.12.2026 | Northside 2027; Clauden ehdotus (soul), hyväksytty: hyvä nosto |
 | CHVRCHES | festivaali | 11.12.2026 | Northside 2027, myös Primavera BCN 2027 (Opening Day) |
+| Thundercat | festivaali | 11.12.2026 | Roskilde 2027; Clauden ehdotus (jazz-funk, live), hyväksytty |
+| Kacey Musgraves | festivaali | 11.12.2026 | Roskilde 2027; oma nosto (country-pop) |
 
 ## Ehkä (kiinnostaa varauksin)
 
@@ -83,6 +85,7 @@ Käyttäjän perusteluista tiivistetyt yleiset piirteet (pohja makuprofiilille).
   myös vanhan koulun soul: Lee Fields).
 - **Clauden ehdotukset Mad Cooliin osuivat kaikki** (6/6: UK-jazz, live-energia,
   elektroninen live) eli profiilin suunta on oikea.
+- **Laaja kirjo yllättää**: myös country-pop (Kacey Musgraves) kelpaa.
 - **Nostalgia ei yksin riitä**: vanha suosikki kiinnostaa vain, jos livekunto on
   tallella (The Strokes). Faith No More taas "loistaa livenä".
 - **Varaus**: trip hop voi olla livenä haastava; konemusiikki toimii, kun show kantaa.
@@ -99,3 +102,6 @@ kiinnosta, mutta kertoo, mitkä arviot menivät ohi.
 | Altın Gün | Best Kept Secret 2027 (psykedelia, Dungen-linja) | 11.12.2026 |
 | Buraka Som Sistema | Best Kept Secret 2027 (elektroninen + livebändi) | 11.12.2026 |
 | Joey Valence & Brae | Northside 2027 (energinen räp; ei tuttu, ei arvioitu) | 11.12.2026 |
+| Patti Smith Quartet | Roskilde 2027 (legenda, livekunto) | 11.12.2026 |
+| Neurosis | Roskilde 2027 (raskas, intensiivinen) | 11.12.2026 |
+| Karpe | Roskilde 2027 (norjalainen räp, liveshow) | 11.12.2026 |
