@@ -52,6 +52,9 @@ Lähteet: `valinta` = valittu keikka (`data/valinnat.csv`),
 | Tom Misch | festivaali | 11.12.2026 | Mad Cool 2027 |
 | Biffy Clyro | festivaali | 11.12.2026 | Mad Cool 2027 |
 | The Avalanches | festivaali | 11.12.2026 | Mad Cool 2027 |
+| Kokoroko | festivaali | 11.12.2026 | Best Kept Secret 2027; Clauden ehdotus (UK-jazz), hyväksytty |
+| Freddie Gibbs | festivaali | 11.12.2026 | Best Kept Secret 2027; Clauden ehdotus (räp), hyväksytty |
+| Joy Orbison | festivaali | 11.12.2026 | Best Kept Secret 2027, myös Primavera BCN 2027 |
 
 ## Havaintoja mausta
 
@@ -81,3 +84,6 @@ kiinnosta, mutta kertoo, mitkä arviot menivät ohi.
 |---|---|---|
 | Fat Dog | BBK Live 2027 | 10.12.2026 |
 | Pixies | BBK Live 2027 | 10.12.2026 |
+| Altın Gün | Best Kept Secret 2027 (psykedelia, Dungen-linja) | 11.12.2026 |
+| Lee Fields | Best Kept Secret 2027 (vanhan koulun soul) | 11.12.2026 |
+| Buraka Som Sistema | Best Kept Secret 2027 (elektroninen + livebändi) | 11.12.2026 |
