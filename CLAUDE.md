@@ -37,6 +37,37 @@ Uudet keikkajulkistukset ovat olennainen osa sisältöä.
   `main`-haarasta, ja varo konflikteja tiedostoissa `data/nahdyt.json`,
   `lista.html` ja `keikat.csv` (ne ovat generoituja, ota niistä mainin versio).
 
+## Sisältölogiikka (sovittu 11.12.2026)
+
+Kortit ovat sisällön perusyksikkö. Saitti kokoaa kortit, uutiskirje poimii
+niistä viikon nostot ja some tekee niistä lyhyet versiot.
+
+- **Keikkakortti**: valittu keikka → `/nosto` → `nostot/<pvm>-<artisti>.md`.
+- **Festivaalikortti**: valittu festivaali → `festivaalit/<tunnus>.md`.
+- **Artistikortti**: yksi per artisti, `taustat/<artisti>.md`; sama kortti
+  palvelee keikkoja ja festivaaleja (festivaaliartistin kortti suunniteltu).
+- Puuttuu: yhteinen otsakeosa kortteihin (tyyppi, pvm, paikka, tila
+  luonnos/valmis/julkaistu, linkit), uutiskirjeen kokoaminen, someversio,
+  saitti. Otsakeosa ensin, koska muut nojaavat siihen.
+
+## Makusilmukka (sovittu 11.12.2026)
+
+Signaalit → `data/artistilista.md` → `data/makuprofiili.md` (käyttäjä voi
+korjata) → ehdotukset → käyttäjän reaktio takaisin signaaliksi.
+
+- Signaalit: valitut keikat (`data/valinnat.csv`, peruste), festivaalien
+  lineupeista nostetut, ehdotetut mutta ohi menneet, "ehkä"-merkinnät,
+  käyttäjän perustelut ja korjaukset (vahvin signaali). Tuntematon nimi ei
+  ole hylkäys.
+- **Makuprofiili v1 tehty 11.12.**: 73 nostoa 12 festivaalista + valinnat.
+  Testattu 4 lineupiin: 10/15 osui (vahvat 5/6). Käyttäjän korjaus: proge
+  ja psykedelia ovat vahva linja (Pink Floyd, VOLA).
+- Ehdotuksissa käytetään profiilin pisteytysohjetta (vahva / mahdollinen /
+  epätodennäköinen, 3–6 nimeä per lineup, peruste kullekin). Festivaalikortti-
+  taito käyttää profiilia. Osumatarkkuus kirjataan profiilin loppuun.
+- Läpikäymättä: Lollapalooza Berlin, Primavera Porto, NOS Alive, Flow, Open'er,
+  DTRH, La Prima Estate ym. Myöhemmin: `/ehdota` keikkalistalle.
+
 ## Tehdyt päätökset
 
 - Rajataan väljästi: kattavuus on tärkeämpää kuin tiukka karsinta, koska genret
@@ -166,8 +197,11 @@ Uudet keikkajulkistukset ovat olennainen osa sisältöä.
   `UUSI_LAHDE_RAJA` (3) keikkaa, ei ole julkistus. Muisti tallentaa nyt myös
   venuen. Skripti tulostaa lokiin tunnistetut tapaukset.
 - Hotellit rajataan pois (`hotellit` rajauksissa, venuen nimestä).
+- Makuprofiili v1 (ks. Makusilmukka) ja artistilista 73 nostoon.
+- Työhaara `claude/stoic-bohr-r0x3wx` (PR #8 yhdistetty 10.12.; tämän päivän
+  työt odottavat pull requestia, sisältää uutuuslistan korjauksen).
 
-**Jatka tästä (10.12.2026 illalla):**
+**Jatka tästä (päivitetty 11.12.2026):**
 
 - Festivaalilista 58 (38 Eurooppa + 20 Suomi). **Kaikki 38 Euroopan
   korttia + Flow valmiina** (`festivaalit/yhteenveto.md`). Fusion pitää
@@ -180,8 +214,9 @@ Uudet keikkajulkistukset ovat olennainen osa sisältöä.
   helmikuussa.
 - Seuraavat isot työt: viikkoseuranta (skripti + agentti), festivaalipaketti,
   listan yksityistäminen (Cloudflare).
-- Työhaara `claude/magical-goodall-2swqmk`: PR #7 yhdistetty 10.12.;
-  sen jälkeiset festivaali- ja nostotyöt odottavat uutta pull requestia.
+- 11.12. tehty: makuprofiili v1. Seuraavaksi vaihtoehdot: korttien
+  otsakeosa (sisältölogiikka), lisää lineupeja makuprofiiliin, Suomen
+  festivaalikortit, CLAUDE.md:n tiivistys (historia omaan tiedostoon).
 
 **Seuraavalla kerralla (sovittu 7.12.2026):**
 
