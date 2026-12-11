@@ -1,6 +1,6 @@
 # Makuprofiili v1
 
-*Koottu 11.12.2026: 55 nostettua artistia (4 keikkavalintaa + 8 festivaalin
+*Koottu 11.12.2026 (v1, korjattu samana päivänä testin jälkeen): 74 nostettua artistia (4 keikkavalintaa + 8 festivaalin
 lineupit), 9 ohi mennyttä ehdotusta, 1 "ehkä". Lähde: `data/artistilista.md`,
 `data/valinnat.csv`. Käyttäjä voi korjata tätä suoraan: korjaus on vahvin signaali.*
 
@@ -18,6 +18,7 @@ iskussa.
 | Elektroninen musiikki isona liveshow'na | The Chemical Brothers, BICEP, Jungle, Four Tet, Richie Hawtin, Bonobo, Boys Noize, Hot Chip | oma kuunteluhistoria + audiovisuaalinen kokonaisuus |
 | Live-energia: post-hardcore, punk, intensiivinen rock | Turnstile, IDLES, Kneecap, Fontaines D.C., Faith No More | "yksi parhaista keikoista kymmeneen vuoteen" |
 | Soul ja hienovarainen R&B | Leon Bridges, James Blake, Jalen Ngonda, Yebba, Lee Fields, Tom Misch, The Womack Sisters | "any time" |
+| Proge ja psykedelia | Pink Floyd (kaikkien aikojen lempiyhtye), VOLA (kuuntelee paljon nyt), Tame Impala, King Gizzard, Unknown Mortal Orchestra, Dungen | käyttäjän korjaus 11.12.: erityisesti proge kiinnostaa |
 | Räp livenä | Doechii, Freddie Gibbs, Genesis Owusu, Mike D 5D | "räp on syntynyt livemusiikiksi" |
 
 ## Muut selvät linjat
@@ -25,7 +26,9 @@ iskussa.
 - **Trip hop ja 90-luvun klassikot**: Massive Attack (varaus: trip hop voi olla livenä haastava).
 - **Rock ja alternative laajasti**: Tame Impala, Primus, Biffy Clyro, Nothing But Thieves,
   The War on Drugs, alt-J, The xx, Perturbator (synthwave).
-- **Ajan ilmiöt, myös pop**: Angine de Poitrine, Slayyyter, Dominic Fike, Robyn, CHVRCHES.
+- **Ajan ilmiöt, myös pop ja tanssittava pop**: Angine de Poitrine, Slayyyter, Dominic Fike,
+  Robyn, CHVRCHES, Lola Young, Sofi Tukker, Royel Otis, La Roux, Kelis, Peggy Gou.
+- **Isot rockshow't**: Muse, Royal Blood, Sam Fender, Biffy Clyro.
 - **Yllättävät avaukset**: Kacey Musgraves (country-pop), Jack Johnson. Pop ei ole miinus.
 - **Monipuolisuus ja erikoisuus**: King Gizzard, Ursus Factory 555, The Avalanches.
 
@@ -41,8 +44,10 @@ iskussa.
 
 - **Pelkkä legendan maine tai nostalgia ei riitä**: Patti Smith ja Pixies ohi, The Strokes vain
   "ehkä" (nykykunto arvoitus). Kysymys: onko artisti nyt iskussa?
-- **Psykedelia ja maailmanmusiikki eivät ole varma osuma** (Altın Gün, Buraka Som Sistema ohi),
-  vaikka Dungen ja King Gizzard kiinnostavat.
+- **Maailmanmusiikki ei ole varma osuma** (Altın Gün, Buraka Som Sistema, Gogol Bordello ohi).
+  Psykedelia sinänsä EI ole miinus (käyttäjän korjaus 11.12.).
+- **DJ-tekno ei ole varma osuma** (Amelie Lens, Ben UFO ohi), vaikka Four Tet, Richie Hawtin
+  ja Peggy Gou osuvat: legendat ja ilmiöt kyllä, perusklubitekno ei automaattisesti.
 - **Raskas ja hidas** ei ole varma osuma (Neurosis ohi), vaikka Havukruunu kiinnostaa.
 - **Hiljainen indie-folk** ei ole varma osuma (Kevin Morby ohi).
 - **Räp ei automaattisesti**: Tierra Whack ja Karpe ohi; osuneet ovat isoja nimiä tai
@@ -53,6 +58,8 @@ iskussa.
 
 - **Vahva osuma**: artistilistalla, tai vahvimmalla linjalla + vähintään yksi plussa.
 - **Mahdollinen**: muu selvä linja, tai vahva linja ilman tietoa livestä.
+- Huom: soulissa ja popissa osumat vaihtelevat nimittäin (Maverick Sabre kyllä,
+  Jacob Lusk ei): ehdota, mutta älä oleta.
 - **Epätodennäköinen**: osuu miinuksiin (nostalgia ilman nykykuntoa, psykedelia, hiljainen folk).
 - Ehdota per lineup 3–6 nimeä, jokaiselle yhden rivin peruste profiilin kielellä.
 - Kirjaa tulos `data/artistilista.md`:hen (nostetut + ohi menneet) ja päivitä tätä
@@ -63,3 +70,4 @@ iskussa.
 | Päivä | Ehdotettu | Osui | Huom |
 |---|---|---|---|
 | 10.–11.12.2026 | 22 | 13 | ennen profiilia; Mad Cool 6/6 |
+| 11.12.2026 | 15 | 10 | profiili v1: Rock Werchter, Love Supreme, Sziget, Pohoda. Vahvat 5/6, mahdolliset 5/9. Epätodennäköisistä 1/3 osui (UMO, psykedelia → korjattu) |

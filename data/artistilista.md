@@ -20,12 +20,12 @@ Lähteet: `valinta` = valittu keikka (`data/valinnat.csv`),
 | The Womack Sisters | festivaali | 10.12.2026 | BBK Live 2027, myös Flow 2027 |
 | alt-J | festivaali | 10.12.2026 | BBK Live 2027 |
 | Mike D 5D | festivaali | 10.12.2026 | BBK Live 2027 (Beastie Boys) |
-| Genesis Owusu | festivaali | 10.12.2026 | BBK Live 2027 |
+| Genesis Owusu | festivaali | 10.12.2026 | BBK Live 2027; nostettu uudelleen Szigetistä 11.12. |
 | Antony Szmierek | festivaali | 10.12.2026 | BBK Live 2027 |
 | Los Bitchos | festivaali | 10.12.2026 | BBK Live 2027 |
 | The War on Drugs | festivaali | 10.12.2026 | BBK Live 2027 |
 | Of Monsters and Men | festivaali | 10.12.2026 | BBK Live 2027 |
-| Boys Noize | festivaali | 10.12.2026 | BBK Live 2027 |
+| Boys Noize | festivaali | 10.12.2026 | BBK Live 2027; nostettu uudelleen Rock Werchteristä 11.12. |
 | Fontaines D.C. | festivaali | 11.12.2026 | Primavera BCN 2027; kurantti ja kiinnostava, nähty livenä: hyvä |
 | Massive Attack | festivaali | 11.12.2026 | Primavera BCN 2027, myös Flow/Øya; omaa kuunteluhistoriaa; trip hop livenä välillä haastava, mutta uusin kiertue (nähty Helsingissä syksyllä) vakuutti biiseillä ja audiovisuaalisella kokonaisuudella |
 | Turnstile | festivaali | 11.12.2026 | Primavera BCN 2027; uutta post-hardcorea; edellinen levy vuoden kuunnelluin, livenä yksi parhaista keikoista kymmeneen vuoteen |
@@ -64,12 +64,31 @@ Lähteet: `valinta` = valittu keikka (`data/valinnat.csv`),
 | Slayyyter | festivaali | 11.12.2026 | Øya 2027, myös Flow 2027 |
 | Yebba | festivaali | 11.12.2026 | Øya 2027; Clauden ehdotus (soul), hyväksytty |
 | Dominic Fike | festivaali | 11.12.2026 | Øya 2027 |
+| Pink Floyd | oma | 11.12.2026 | kaikkien aikojen lempiyhtye; proge ja psykedelia |
+| VOLA | oma | 11.12.2026 | kuuntelee paljon nyt; proge |
+| Royal Blood | festivaali | 11.12.2026 | Rock Werchter, Sziget 2027; profiilin ehdotus, hyväksytty |
+| Muse | festivaali | 11.12.2026 | Rock Werchter 2027; profiilin ehdotus, hyväksytty |
+| Tricky | festivaali | 11.12.2026 | Rock Werchter 2027; profiilin ehdotus, hyväksytty |
+| Sam Fender | festivaali | 11.12.2026 | Rock Werchter 2027 |
+| Sons of Kemet | festivaali | 11.12.2026 | Love Supreme 2027; profiilin ehdotus, hyväksytty |
+| Jorja Smith | festivaali | 11.12.2026 | Love Supreme 2027; profiilin ehdotus, hyväksytty |
+| Lettuce | festivaali | 11.12.2026 | Love Supreme 2027; profiilin ehdotus, hyväksytty |
+| Maverick Sabre | festivaali | 11.12.2026 | Love Supreme 2027 |
+| Lola Young | festivaali | 11.12.2026 | Sziget 2027, myös Primavera BCN; profiilin ehdotus, hyväksytty |
+| Kelis | festivaali | 11.12.2026 | Sziget 2027 |
+| Royel Otis | festivaali | 11.12.2026 | Sziget 2027 |
+| Sofi Tukker | festivaali | 11.12.2026 | Sziget 2027 |
+| Peggy Gou | festivaali | 11.12.2026 | Pohoda 2027; profiilin ehdotus, hyväksytty |
+| Joshua Idehen | festivaali | 11.12.2026 | Pohoda 2027; profiilin ehdotus, hyväksytty |
+| La Roux | festivaali | 11.12.2026 | Pohoda 2027; profiilin ehdotus, hyväksytty |
+| Unknown Mortal Orchestra | festivaali | 11.12.2026 | Pohoda 2027; profiili arvioi epätodennäköiseksi (psykedelia), mutta osui |
 
 ## Ehkä (kiinnostaa varauksin)
 
 | Artisti | Missä | Päivä | Varaus |
 |---|---|---|---|
 | The Strokes | Northside, Mad Cool, Flow, Øya 2027 | 11.12.2026 | 20 vuotta sitten olisi ollut todella innoissaan; nykyinen livekunto arvoitus |
+| Interpol | Rock Werchter 2027 | 11.12.2026 | 50/50 |
 
 ## Havaintoja mausta
 
@@ -105,7 +124,7 @@ kiinnosta, mutta kertoo, mitkä arviot menivät ohi.
 |---|---|---|
 | Fat Dog | BBK Live 2027 | 10.12.2026 |
 | Pixies | BBK Live 2027 | 10.12.2026 |
-| Altın Gün | Best Kept Secret 2027 (psykedelia, Dungen-linja) | 11.12.2026 |
+| Altın Gün | Best Kept Secret 2027 (psykedelia, Dungen-linja; huom. psykedelia sinänsä ei ole miinus) | 11.12.2026 |
 | Buraka Som Sistema | Best Kept Secret 2027 (elektroninen + livebändi) | 11.12.2026 |
 | Joey Valence & Brae | Northside 2027 (energinen räp; ei tuttu, ei arvioitu) | 11.12.2026 |
 | Patti Smith Quartet | Roskilde 2027 (legenda, livekunto) | 11.12.2026 |
@@ -113,3 +132,9 @@ kiinnosta, mutta kertoo, mitkä arviot menivät ohi.
 | Karpe | Roskilde 2027 (norjalainen räp, liveshow) | 11.12.2026 |
 | Tierra Whack | Øya 2027 (leikkisä räp) | 11.12.2026 |
 | Kevin Morby | Øya 2027 (indie-folk, hiljaisempi pää) | 11.12.2026 |
+| Amelie Lens pres. AURA | Rock Werchter 2027 (tekno-show) | 11.12.2026 |
+| Jacob Lusk (Gabriels) | Love Supreme 2027 (soul) | 11.12.2026 |
+| Earth, Wind & Fire Experience | Love Supreme 2027 (profiili: epätodennäköinen, oikein) | 11.12.2026 |
+| Ben UFO | Sziget 2027 (DJ, Four Tet -linja) | 11.12.2026 |
+| Gogol Bordello | Sziget 2027 (live-energia) | 11.12.2026 |
+| Moonchild Sanelly | Pohoda 2027 (energinen, ajankohtainen) | 11.12.2026 |
