@@ -55,6 +55,7 @@ Lähteet: `valinta` = valittu keikka (`data/valinnat.csv`),
 | Kokoroko | festivaali | 11.12.2026 | Best Kept Secret 2027; Clauden ehdotus (UK-jazz), hyväksytty |
 | Freddie Gibbs | festivaali | 11.12.2026 | Best Kept Secret 2027; Clauden ehdotus (räp), hyväksytty |
 | Joy Orbison | festivaali | 11.12.2026 | Best Kept Secret 2027, myös Primavera BCN 2027 |
+| Lee Fields | festivaali | 11.12.2026 | Best Kept Secret 2027; Clauden ehdotus (vanhan koulun soul), hyväksytty jälkikäteen |
 
 ## Havaintoja mausta
 
@@ -70,7 +71,8 @@ Käyttäjän perusteluista tiivistetyt yleiset piirteet (pohja makuprofiilille).
 - **Monipuolisuus ja yllätyksellisyys** kiinnostavat (King Gizzard, Ursus Factory 555).
 - **Rock ja alternative laajasti**: all time -suosikkina Faith No More; myös
   Primus, Biffy Clyro, Nothing But Thieves, synthwave (Perturbator).
-- **Soul ja hienovarainen pop-R&B** "any time" (Leon Bridges, James Blake, Tom Misch).
+- **Soul ja hienovarainen pop-R&B** "any time" (Leon Bridges, James Blake, Tom Misch,
+  myös vanhan koulun soul: Lee Fields).
 - **Clauden ehdotukset Mad Cooliin osuivat kaikki** (6/6: UK-jazz, live-energia,
   elektroninen live) eli profiilin suunta on oikea.
 - **Varaus**: trip hop voi olla livenä haastava; konemusiikki toimii, kun show kantaa.
@@ -85,5 +87,4 @@ kiinnosta, mutta kertoo, mitkä arviot menivät ohi.
 | Fat Dog | BBK Live 2027 | 10.12.2026 |
 | Pixies | BBK Live 2027 | 10.12.2026 |
 | Altın Gün | Best Kept Secret 2027 (psykedelia, Dungen-linja) | 11.12.2026 |
-| Lee Fields | Best Kept Secret 2027 (vanhan koulun soul) | 11.12.2026 |
 | Buraka Som Sistema | Best Kept Secret 2027 (elektroninen + livebändi) | 11.12.2026 |
