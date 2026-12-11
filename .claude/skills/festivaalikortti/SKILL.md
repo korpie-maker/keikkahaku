@@ -38,8 +38,9 @@ Mallikortti: `festivaalit/flow.md`.
    kun julkaistu.
 5. **Makuosumat**: vertaa lineupia tiedostoihin `data/artistilista.md`
    (kun olemassa) ja `data/valinnat.csv`. Muoto: "X suoraa osumaa: ...".
-   Ennen artistilistaa: mainitse varovasti artistit, jotka sopivat
-   valintaperusteisiin (esim. genre), merkinnällä "arvio".
+   Lisäksi profiilin perusteella **arviot** (`data/makuprofiili.md`,
+   pisteytysohje): 3–6 nimeä "vahva" tai "mahdollinen", yhden rivin
+   peruste kullekin.
    Näytä osumat **päivittäin** (vahvin päivä esiin). Kun käyttäjä nostaa
    artisteja lineupista, lisää ne `data/artistilista.md`:hen (lähde
    `festivaali`) ja ehdotetut mutta nostamatta jääneet sen alaosioon.
