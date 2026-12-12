@@ -123,6 +123,7 @@ lineupeja julkaistaan. Fusion pitää välivuoden 2027.
   sopimatta (Clauden ehdotus: yksityinen repo + Cloudflare Pages/Access).
 - Toimitustapa: tarvitaanko Pages-sivun lisäksi sähköposti (esim. ma ja to)?
 - Valintojen merkitseminen listalta (tunnisteet, valintaruudut, taulukko)?
+- Kootaanko istunnon muutokset yhteen pull requestiin istunnon lopussa?
 - Geneeristen keikkakuvien pooli, kun sopivaa artistikuvaa ei löydy: mistä
   kuvat ja millä säännöillä niitä käytetään (`kuvat/tunnelmakuvat.md` tyhjä).
 
@@ -131,11 +132,13 @@ lineupeja julkaistaan. Fusion pitää välivuoden 2027.
 Aikasidonnaiset: Love Supreme early bird päättyy 13.12.; We Out Here < 500
 lippua; Øyan hinnat nousevat joulun jälkeen; Pukkelpopin myynti helmikuussa.
 Tarkista uutuuslista (9.12. ja 12.12. 0 uutta; toimiiko 11.12. korjaus).
+Reagoi 12.12. ehdotuksiin (`ehdotukset/2026-12-12.md`); osumatarkkuus profiiliin.
 
 - Korttien otsakeosa
 - Viikkoseuranta (skripti huomaa muutokset, agentti päivittää muuttuneet)
 - Festivaalipaketti (3–5 kärkiartistia + max 10 riveinä, matkustettavuus)
-- Suomen festivaalikortit
+- Suomen festivaalikortit (ilman kortteja Suomen festivaalit eivät näy
+  `/ehdota`-komennon festivaaliosassa)
 - Ajankäytön mittausten analyysi, kun paketteja on muutama
 - Kuvapankkitiedosto (agentuurit, levy-yhtiöt; Nem Agencyn tunnus pyydettävä)
 - Myöhemmin: brändin nimi ja osoite, alusta (Ghost ehdolla),
