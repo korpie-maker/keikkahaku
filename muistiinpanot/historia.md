@@ -9,6 +9,17 @@ Ylläpito: istunnon lopussa uusi päivä lisätään ylimmäksi.
 
 ## 12.12.2026
 
+- **`/ehdota` rakennettu** (taito `ehdota`, esikarsinta
+  `tyokalut/ehdokkaat.py`). Käyttäjä huomautti, että makuprofiili on
+  festivaalinostojen ansiosta jo riittävä (73 nostoa), joten raja
+  "20–30 valintaa" poistui. Festivaaliosa on käyttäjän idea: festivaalit,
+  joilla profiilin artistit esiintyvät. "Uudet yhteydet" erottaa ne
+  nostoista, jotka on tehty saman festivaalin lineupista.
+- Ensimmäinen ajo (`ehdotukset/2026-12-12.md`): festivaaliosa toimii
+  (kärjessä NOS Alive, Rock Werchter, Way Out West). Keikkojen esikarsinta
+  on karkea (genre ei erota kiinnostavaa), joten Claude käy listan läpi
+  itse ja tunnistaa nimet. Verkkohaut eivät auttaneet pienten suomalaisten
+  nimien kohdalla. Käyttäjä: "lupaavalta".
 - CLAUDE.md tiivistetty: nykytila CLAUDE.md:hen, historia tähän tiedostoon.
   Tavoite täsmennettiin kysymyksillä: CLAUDE.md on Clauden muistiksi
   (n. 100 riviä, toteutui n. 145), historia siirretään sellaisenaan,
