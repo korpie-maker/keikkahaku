@@ -10,9 +10,16 @@ Tässä on vain nykytila. Tehdyt työt, perustelut ja vanhat suunnitelmat:
 - **Botti commitoi `main`-haaraan päivittäin**: aloita uusi työ aina tuoreesta
   `main`-haarasta. Generoiduista tiedostoista (`data/nahdyt.json`,
   `lista.html`, `keikat.csv`) otetaan konfliktissa mainin versio.
-- **Istunnon lopussa**: päivitä tämän tiedoston nykytila ja jatkolista, ja
-  lisää tehdyt työt `muistiinpanot/historia.md`:n alkuun (uusi päivä ylimmäksi).
-  Tämä tiedosto ei kasva: historia ei kuulu tänne.
+- **Istunnon lopussa**: näytä käyttäjälle ehdotus kolmessa osassa ennen
+  kirjoittamista:
+  1. **Nykytilaan**: mitä tässä tiedostossa muuttuu (uudet säännöt, tehdyt
+     kohdat pois jatkolistalta, uudet avoimet kysymykset).
+  2. **Historiaan**: tehdyt työt ja päätökset perusteluineen
+     `muistiinpanot/historia.md`:n alkuun (uusi päivä ylimmäksi).
+  3. **Unohdetaan**: vanhentunut tai turha, lyhyt syy kullekin.
+
+  Kirjoita vasta käyttäjän hyväksynnän jälkeen. Tämä tiedosto ei kasva:
+  historia ei kuulu tänne.
 
 ## Tavoite
 
