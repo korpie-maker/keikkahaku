@@ -33,8 +33,9 @@ analyysi ja tutkimus jäävät käyttäjälle. Esimerkki hyväksytystä tasosta:
    live-arvioista; setlist.fm:n hakutuloksen tiivistelmän saa käyttää ⚠️-merkinnällä.
 6. **Kuvat** (vain linkit, ei latauksia): etsi **käytettäviä** kuvia, joiden
    käyttöehto löytyy lähteestä.
-   - **Tavoite: 2–3 pystykuvaa** (some, mobiili edellä) ja **1–2 vaakakuvaa**
-     (saitti). Pystykuvat ensin.
+   - **1 pystykuva** (some, mobiili edellä) ja **1 vaakakuva** (saitti)
+     riittää; enemmän vain, jos löytyy helposti. Pystykuvat ensin. Jos
+     sopivia ei löydy, kirjaa se (geneeristen kuvien pooli on ratkaisematta).
    - **Livekuvat ensin**, staattiset promokuvat vain, jos käytettäviä
      livekuvia ei löydy. Tuoreet ennen vanhoja (nykyinen kokoonpano).
    - Lähteet tässä järjestyksessä:
