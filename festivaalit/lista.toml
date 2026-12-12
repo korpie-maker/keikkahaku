@@ -393,6 +393,26 @@ tila = "aktiivinen"
 huom = "Solstice Festivalin talviversio. 2026: la 19.12.2026 Helsingissä, kaksi tapahtumapaikkaa (käyttäjän tieto 12.12.). Omaa sivua ei löytynyt solsticefestival.fi:stä."
 
 [[festivaali]]
+tunnus = "festivaali"
+nimi = "Festivaali"
+maa = "Suomi"
+kaupunki = "Tampere (Pyynikki)"
+sivu = "https://festivaalifestivaali.fi/"
+lahde = "kayttaja"
+tila = "aktiivinen"
+huom = "20.–21.8.2027. Kotimainen lineup julki 12.12.2026: Aaro630, Arppa 8-pack, Emma & Matilda, F, Helmi Marleena, Litku Klemetti, OLGA, Pariisin Kevät, Pehmoaino, Saimaa."
+
+[[festivaali]]
+tunnus = "battre-folk"
+nimi = "Bättre Folk i Fjällen"
+maa = "Suomi"
+kaupunki = "Pyhätunturi"
+sivu = "https://www.battrefolk.fi/"
+lahde = "kayttaja"
+tila = "aktiivinen"
+huom = "29.–31.1.2027, talvinen minifestivaali. Sivu 12.12.2026 kertoo vain tunturiversiosta; kesäfestivaalista ei mainintaa."
+
+[[festivaali]]
 tunnus = "tuska"
 nimi = "Tuska"
 maa = "Suomi"

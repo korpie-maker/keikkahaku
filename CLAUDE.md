@@ -203,9 +203,9 @@ korjata) → ehdotukset → käyttäjän reaktio takaisin signaaliksi.
 
 **Jatka tästä (päivitetty 11.12.2026):**
 
-- Festivaalilista 58 (37 muualla Euroopassa + 21 Suomessa, joista Flow,
-  Solstice ja Winter Solstice käyttäjän valintoja). **Kaikki Euroopan kortit + Flow valmiina** (`festivaalit/yhteenveto.md`). Fusion pitää
-  välivuoden 2027. Suomen 20 korttia tekemättä. Huom: Suomen lista on
+- Festivaalilista 60 (37 muualla Euroopassa + 23 Suomessa, joista Flow,
+  Solstice, Winter Solstice, Festivaali ja Bättre Folk käyttäjän valintoja). **Kaikki Euroopan kortit + Flow valmiina** (`festivaalit/yhteenveto.md`). Fusion pitää
+  välivuoden 2027. Suomen 22 korttia tekemättä. Huom: Suomen lista on
   Clauden kokoama ("kaikki suomalaiset"), ei käyttäjän valinta; Steelfest ja
   John Smith Rock poistettu 12.12. (eivät relevantteja); käyttäjä
   hyväksyi muut toistaiseksi.
