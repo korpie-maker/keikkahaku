@@ -203,9 +203,12 @@ korjata) → ehdotukset → käyttäjän reaktio takaisin signaaliksi.
 
 **Jatka tästä (päivitetty 11.12.2026):**
 
-- Festivaalilista 60 (37 muualla Euroopassa + 23 Suomessa, joista Flow,
-  Solstice, Winter Solstice, Festivaali ja Bättre Folk käyttäjän valintoja). **Kaikki Euroopan kortit + Flow valmiina** (`festivaalit/yhteenveto.md`). Fusion pitää
-  välivuoden 2027. Suomen 22 korttia tekemättä. Huom: Suomen lista on
+- Festivaalilista 62 (37 muualla Euroopassa + 25 Suomessa, joista Flow,
+  Solstice, Winter Solstice, Festivaali ja Bättre Folk käyttäjän valintoja).
+  **Artistihaku** (12.12.): Suomen festivaaleja etsitään artistien kautta
+  (esim. missä Arppa, F ja Saimaa esiintyvät); löydöt `lahde = "haku"`
+  (Kuopiorock, Koiteli elää). Toista, kun 2027 lineupeja julkaistaan lisää. **Kaikki Euroopan kortit + Flow valmiina** (`festivaalit/yhteenveto.md`). Fusion pitää
+  välivuoden 2027. Suomen 24 korttia tekemättä. Huom: Suomen lista on
   Clauden kokoama ("kaikki suomalaiset"), ei käyttäjän valinta; Steelfest ja
   John Smith Rock poistettu 12.12. (eivät relevantteja); käyttäjä
   hyväksyi muut toistaiseksi.

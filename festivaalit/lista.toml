@@ -4,7 +4,8 @@
 # festivaalit/<tunnus>.md. Viikkoseuranta käy läpi tämän listan.
 #
 # lahde:  kayttaja = käyttäjän oma valinta, ehdotus = Clauden ehdotus
-#         (käyttäjä hyväksyy), suomi = suomalainen festivaali (kaikki mukaan)
+#         (käyttäjä hyväksyy), suomi = suomalainen festivaali (kaikki mukaan),
+#         haku = löytyi artistihaulla (artistit, joita käyttäjän festivaaleilla on)
 # tila:   aktiivinen = seurataan; tarkistettava = olemassaolo/sivu varmistamatta
 
 # --- Käyttäjän valinnat (Eurooppa) ---
@@ -411,6 +412,26 @@ sivu = "https://www.battrefolk.fi/"
 lahde = "kayttaja"
 tila = "aktiivinen"
 huom = "29.–31.1.2027, talvinen minifestivaali. Sivu 12.12.2026 kertoo vain tunturiversiosta; kesäfestivaalista ei mainintaa."
+
+[[festivaali]]
+tunnus = "kuopiorock"
+nimi = "Kuopiorock"
+maa = "Suomi"
+kaupunki = "Kuopio"
+sivu = "https://kuopiorock.fi/"
+lahde = "haku"
+tila = "aktiivinen"
+huom = "29.–31.7.2027. Löytyi 12.12.2026 haulla 'missä Arppa, F ja Saimaa esiintyvät': Saimaa ohjelmassa (ohjelman vuosi tarkistettava)."
+
+[[festivaali]]
+tunnus = "koiteli-elaa"
+nimi = "Koiteli elää"
+maa = "Suomi"
+kaupunki = "Kiiminki (Oulu)"
+sivu = "https://koitelielaa.fi/"
+lahde = "haku"
+tila = "aktiivinen"
+huom = "27.–28.8.2027. Löytyi 12.12.2026 haulla: Arppa la 28.8."
 
 [[festivaali]]
 tunnus = "tuska"
