@@ -10,7 +10,13 @@ Ylläpito: istunnon lopussa uusi päivä lisätään ylimmäksi.
 ## 12.12.2026
 
 - CLAUDE.md tiivistetty: nykytila CLAUDE.md:hen, historia tähän tiedostoon.
-  Sovittu ylläpitosääntö (ks. CLAUDE.md, Työtapa).
+  Tavoite täsmennettiin kysymyksillä: CLAUDE.md on Clauden muistiksi
+  (n. 100 riviä, toteutui n. 145), historia siirretään sellaisenaan,
+  brändilinjaukset tiiviisti CLAUDE.md:hen, jatkolista ilman järjestystä.
+  PR #11 yhdistetty.
+- Ylläpitosääntö: istunnon lopussa Claude näyttää ehdotuksen kolmessa osassa
+  (nykytilaan / historiaan / unohdetaan) ja kirjoittaa vasta käyttäjän
+  hyväksynnän jälkeen (ks. CLAUDE.md, Työtapa).
 - Kuvasäännöt täsmennetty (käyttäjä): 1 pystykuva ja 1 vaakakuva riittää,
   enemmän vain jos löytyy helposti. Jos sopivia kuvia ei löydy, tarvitaan
   geneeristen keikkakuvien pooli; poolin lähde ja käyttösäännöt ratkaisematta.
