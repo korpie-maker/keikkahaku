@@ -67,6 +67,9 @@ lipputilanne ja kevyt taustabio. Uudet julkistukset ovat olennainen osa sisält�
 - `/nosto` (taito `nosto`): `nostot/<pvm>-<artisti>.md`; käyttäjä kirjoittaa
   kuvauksen ja "miksi juuri nyt", muu syntyy taustalla.
 - Festivaalikortti (taito `festivaalikortti`): `festivaalit/<tunnus>.md`.
+- `/ehdota` (taito `ehdota`): 5–10 keikkaa makuprofiilin mukaan + festivaalit
+  artistilistan osumien mukaan ("uudet yhteydet"), tulos `ehdotukset/<pvm>.md`.
+  Esikarsinta `python3 tyokalut/ehdokkaat.py`. Reaktiot artistilistaan.
 - Kuvat: käyttövapaat, livekuvat ensin. **1 pysty + 1 vaaka riittää**
   (käyttäjä 12.12.). Vanhan kokoonpanon kuva käy, jos fokuksessa ei ole
   entistä solistia. Kuviin ei käytetä paljon aikaa. Kuvasäännöt
@@ -133,7 +136,6 @@ Tarkista uutuuslista (9.12. ja 12.12. 0 uutta; toimiiko 11.12. korjaus).
 - Viikkoseuranta (skripti huomaa muutokset, agentti päivittää muuttuneet)
 - Festivaalipaketti (3–5 kärkiartistia + max 10 riveinä, matkustettavuus)
 - Suomen festivaalikortit
-- `/ehdota` keikkalistalle, kun valintoja n. 20–30
 - Ajankäytön mittausten analyysi, kun paketteja on muutama
 - Kuvapankkitiedosto (agentuurit, levy-yhtiöt; Nem Agencyn tunnus pyydettävä)
 - Myöhemmin: brändin nimi ja osoite, alusta (Ghost ehdolla),
