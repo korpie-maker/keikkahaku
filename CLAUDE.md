@@ -203,11 +203,12 @@ korjata) → ehdotukset → käyttäjän reaktio takaisin signaaliksi.
 
 **Jatka tästä (päivitetty 11.12.2026):**
 
-- Festivaalilista 56 (37 muualla Euroopassa + 19 Suomessa, joista Flow
-  käyttäjän valinta). **Kaikki Euroopan kortit + Flow valmiina** (`festivaalit/yhteenveto.md`). Fusion pitää
-  välivuoden 2027. Suomen 18 korttia tekemättä. Huom: Suomen lista on
+- Festivaalilista 57 (37 muualla Euroopassa + 20 Suomessa, joista Flow ja
+  Solstice käyttäjän valintoja; Solsticen talviversio selvitettävä). **Kaikki Euroopan kortit + Flow valmiina** (`festivaalit/yhteenveto.md`). Fusion pitää
+  välivuoden 2027. Suomen 19 korttia tekemättä. Huom: Suomen lista on
   Clauden kokoama ("kaikki suomalaiset"), ei käyttäjän valinta; Steelfest ja
-  John Smith Rock poistettu 12.12. (eivät relevantteja).
+  John Smith Rock poistettu 12.12. (eivät relevantteja); käyttäjä
+  hyväksyi muut toistaiseksi.
 - Kiireelliset (10.12.): Love Supreme early bird päättyy 13.12., We Out
   Here < 500 lippua, Øyan hinnat nousevat joulun jälkeen, Pukkelpopin myynti
   helmikuussa.

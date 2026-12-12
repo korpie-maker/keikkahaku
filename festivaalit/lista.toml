@@ -373,6 +373,16 @@ lahde = "kayttaja"
 tila = "aktiivinen"
 
 [[festivaali]]
+tunnus = "solstice"
+nimi = "Solstice Festival"
+maa = "Suomi"
+kaupunki = "Ruka (Kuusamo)"
+sivu = "https://solsticefestival.fi/"
+lahde = "kayttaja"
+tila = "aktiivinen"
+huom = "24.–26.6.2027 (sivun otsikko 12.12.2026). Käyttäjän mukaan myös talviversio: nimi ja sivu selvittämättä."
+
+[[festivaali]]
 tunnus = "tuska"
 nimi = "Tuska"
 maa = "Suomi"
