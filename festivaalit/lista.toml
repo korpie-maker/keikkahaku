@@ -383,6 +383,16 @@ tila = "aktiivinen"
 huom = "24.–26.6.2027 (sivun otsikko 12.12.2026). Käyttäjän mukaan myös talviversio: nimi ja sivu selvittämättä."
 
 [[festivaali]]
+tunnus = "winter-solstice"
+nimi = "Winter Solstice"
+maa = "Suomi"
+kaupunki = "Helsinki"
+sivu = "https://solsticefestival.fi/"
+lahde = "kayttaja"
+tila = "aktiivinen"
+huom = "Solstice Festivalin talviversio. 2026: la 19.12.2026 Helsingissä, kaksi tapahtumapaikkaa (käyttäjän tieto 12.12.). Omaa sivua ei löytynyt solsticefestival.fi:stä."
+
+[[festivaali]]
 tunnus = "tuska"
 nimi = "Tuska"
 maa = "Suomi"
