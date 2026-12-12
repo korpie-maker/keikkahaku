@@ -4,7 +4,8 @@
 # festivaalit/<tunnus>.md. Viikkoseuranta käy läpi tämän listan.
 #
 # lahde:  kayttaja = käyttäjän oma valinta, ehdotus = Clauden ehdotus
-#         (käyttäjä hyväksyy), suomi = suomalainen festivaali (kaikki mukaan)
+#         (käyttäjä hyväksyy), suomi = suomalainen festivaali (kaikki mukaan),
+#         haku = löytyi artistihaulla (artistit, joita käyttäjän festivaaleilla on)
 # tila:   aktiivinen = seurataan; tarkistettava = olemassaolo/sivu varmistamatta
 
 # --- Käyttäjän valinnat (Eurooppa) ---
@@ -373,6 +374,66 @@ lahde = "kayttaja"
 tila = "aktiivinen"
 
 [[festivaali]]
+tunnus = "solstice"
+nimi = "Solstice Festival"
+maa = "Suomi"
+kaupunki = "Ruka (Kuusamo)"
+sivu = "https://solsticefestival.fi/"
+lahde = "kayttaja"
+tila = "aktiivinen"
+huom = "24.–26.6.2027 (sivun otsikko 12.12.2026). Käyttäjän mukaan myös talviversio: nimi ja sivu selvittämättä."
+
+[[festivaali]]
+tunnus = "winter-solstice"
+nimi = "Winter Solstice"
+maa = "Suomi"
+kaupunki = "Helsinki"
+sivu = "https://solsticefestival.fi/"
+lahde = "kayttaja"
+tila = "aktiivinen"
+huom = "Solstice Festivalin talviversio. 2026: la 19.12.2026 Helsingissä, kaksi tapahtumapaikkaa (käyttäjän tieto 12.12.). Omaa sivua ei löytynyt solsticefestival.fi:stä."
+
+[[festivaali]]
+tunnus = "festivaali"
+nimi = "Festivaali"
+maa = "Suomi"
+kaupunki = "Tampere (Pyynikki)"
+sivu = "https://festivaalifestivaali.fi/"
+lahde = "kayttaja"
+tila = "aktiivinen"
+huom = "20.–21.8.2027. Kotimainen lineup julki 12.12.2026: Aaro630, Arppa 8-pack, Emma & Matilda, F, Helmi Marleena, Litku Klemetti, OLGA, Pariisin Kevät, Pehmoaino, Saimaa."
+
+[[festivaali]]
+tunnus = "battre-folk"
+nimi = "Bättre Folk i Fjällen"
+maa = "Suomi"
+kaupunki = "Pyhätunturi"
+sivu = "https://www.battrefolk.fi/"
+lahde = "kayttaja"
+tila = "aktiivinen"
+huom = "29.–31.1.2027, talvinen minifestivaali. Sivu 12.12.2026 kertoo vain tunturiversiosta; kesäfestivaalista ei mainintaa."
+
+[[festivaali]]
+tunnus = "kuopiorock"
+nimi = "Kuopiorock"
+maa = "Suomi"
+kaupunki = "Kuopio"
+sivu = "https://kuopiorock.fi/"
+lahde = "haku"
+tila = "aktiivinen"
+huom = "29.–31.7.2027. Löytyi 12.12.2026 haulla 'missä Arppa, F ja Saimaa esiintyvät': Saimaa ohjelmassa (ohjelman vuosi tarkistettava)."
+
+[[festivaali]]
+tunnus = "koiteli-elaa"
+nimi = "Koiteli elää"
+maa = "Suomi"
+kaupunki = "Kiiminki (Oulu)"
+sivu = "https://koitelielaa.fi/"
+lahde = "haku"
+tila = "aktiivinen"
+huom = "27.–28.8.2027. Löytyi 12.12.2026 haulla: Arppa la 28.8."
+
+[[festivaali]]
 tunnus = "tuska"
 nimi = "Tuska"
 maa = "Suomi"
@@ -537,23 +598,3 @@ kaupunki = "Helsinki"
 sivu = "https://hellsinkimetalfestival.fi/"
 lahde = "suomi"
 tila = "aktiivinen"
-
-[[festivaali]]
-tunnus = "steelfest"
-nimi = "Steelfest"
-maa = "Suomi"
-kaupunki = "Hyvinkää"
-sivu = "https://steelfest.fi/"
-lahde = "suomi"
-tila = "tarkistettava"
-huom = "Sivu estää automaattiset haut (403)."
-
-[[festivaali]]
-tunnus = "john-smith-rock"
-nimi = "John Smith Rock Festival"
-maa = "Suomi"
-kaupunki = "Laukaa"
-sivu = ""
-lahde = "suomi"
-tila = "tarkistettava"
-huom = "Osoite johnsmithrockfestival.fi ei vastannut."
