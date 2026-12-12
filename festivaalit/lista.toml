@@ -537,23 +537,3 @@ kaupunki = "Helsinki"
 sivu = "https://hellsinkimetalfestival.fi/"
 lahde = "suomi"
 tila = "aktiivinen"
-
-[[festivaali]]
-tunnus = "steelfest"
-nimi = "Steelfest"
-maa = "Suomi"
-kaupunki = "Hyvinkää"
-sivu = "https://steelfest.fi/"
-lahde = "suomi"
-tila = "tarkistettava"
-huom = "Sivu estää automaattiset haut (403)."
-
-[[festivaali]]
-tunnus = "john-smith-rock"
-nimi = "John Smith Rock Festival"
-maa = "Suomi"
-kaupunki = "Laukaa"
-sivu = ""
-lahde = "suomi"
-tila = "tarkistettava"
-huom = "Osoite johnsmithrockfestival.fi ei vastannut."

@@ -65,8 +65,8 @@ korjata) → ehdotukset → käyttäjän reaktio takaisin signaaliksi.
 - Ehdotuksissa käytetään profiilin pisteytysohjetta (vahva / mahdollinen /
   epätodennäköinen, 3–6 nimeä per lineup, peruste kullekin). Festivaalikortti-
   taito käyttää profiilia. Osumatarkkuus kirjataan profiilin loppuun.
-- Läpikäymättä: Lollapalooza Berlin, Primavera Porto, NOS Alive, Flow, Open'er,
-  DTRH, La Prima Estate ym. Myöhemmin: `/ehdota` keikkalistalle.
+- Lineupeja ei käydä enää systemaattisesti läpi (käyttäjä 12.12.): profiili
+  tarkentuu matkan varrella. Myöhemmin: `/ehdota` keikkalistalle.
 
 ## Tehdyt päätökset
 
@@ -101,8 +101,8 @@ korjata) → ehdotukset → käyttäjän reaktio takaisin signaaliksi.
 ## Avoimet kysymykset
 
 - **Toimitustapa**: verkkosivu (GitHub Pages) on käytössä. Tarvitaanko lisäksi
-  sähköposti (esim. ma ja to)? Jos kuratoinnin pitää olla yksityistä, vaihtoehto
-  on Cloudflare Pages yksityisestä reposta.
+  sähköposti (esim. ma ja to)? Jos kuratoinnin pitää olla yksityistä, yksi
+  vaihtoehto (Clauden ehdotus, ei sovittu) on Cloudflare Pages yksityisestä reposta.
 - **Valintojen tekotapa**: miten käyttäjä merkitsee 2–10 valittua (tunnisteet,
   valintaruudut, taulukko)?
 - Listan hienosäätö myöhemmin (käyttäjä: "lista on ok tässä vaiheessa").
@@ -203,27 +203,29 @@ korjata) → ehdotukset → käyttäjän reaktio takaisin signaaliksi.
 
 **Jatka tästä (päivitetty 11.12.2026):**
 
-- Festivaalilista 58 (38 Eurooppa + 20 Suomi). **Kaikki 38 Euroopan
-  korttia + Flow valmiina** (`festivaalit/yhteenveto.md`). Fusion pitää
-  välivuoden 2027. Seuraavaksi: Suomen 19 korttia (Flow tehty).
-- Käyttäjä nostaa artisteja festivaalikorteista → `data/artistilista.md`
-  (malli: BBK Live, 13 nostoa). Lineupeista nostaminen on nopein tapa
-  kerätä makudataa.
+- Festivaalilista 56 (37 muualla Euroopassa + 19 Suomessa, joista Flow
+  käyttäjän valinta). **Kaikki Euroopan kortit + Flow valmiina** (`festivaalit/yhteenveto.md`). Fusion pitää
+  välivuoden 2027. Suomen 18 korttia tekemättä. Huom: Suomen lista on
+  Clauden kokoama ("kaikki suomalaiset"), ei käyttäjän valinta; Steelfest ja
+  John Smith Rock poistettu 12.12. (eivät relevantteja).
 - Kiireelliset (10.12.): Love Supreme early bird päättyy 13.12., We Out
   Here < 500 lippua, Øyan hinnat nousevat joulun jälkeen, Pukkelpopin myynti
   helmikuussa.
 - Seuraavat isot työt: viikkoseuranta (skripti + agentti), festivaalipaketti,
-  listan yksityistäminen (Cloudflare).
+  listan yksityistäminen (tapa auki).
+- **Tarkista uutuuslista parin päivän datan jälkeen** (sovittu 12.12.): 9.12. ja
+  12.12. uusia keikkoja 0, ja 12.12. haussa 1 906 keikkaa, joista käsiteltiin
+  1 583 (11.12.: 1 958 → 1 956). Voi olla, ettei keikkalista.fi päivittänyt.
+  Lokista näkyy myös, toimiiko 11.12. korjaus ("Jo tunnettu…", "Uusi venue…").
 - 11.12. tehty: makuprofiili v1. Seuraavaksi vaihtoehdot: korttien
   otsakeosa (sisältölogiikka), lisää lineupeja makuprofiiliin, Suomen
   festivaalikortit, CLAUDE.md:n tiivistys (historia omaan tiedostoon).
 
 **Seuraavalla kerralla (sovittu 7.12.2026):**
 
-5. **Listan yksityistäminen** (ensin, pieni työ): repo yksityiseksi ja
-   `lista.html` Cloudflare Pagesiin Cloudflare Accessin (ilmainen) taakse,
-   vain käyttäjän sähköposti. Käyttäjä luo Cloudflare-tilin, neuvo vaihe
-   vaiheelta. GitHub Actions toimii yksityisessäkin reposta.
+5. **Listan yksityistäminen**: tapa EI ole sovittu. Clauden ehdotus:
+   repo yksityiseksi ja `lista.html` Cloudflare Pagesiin Cloudflare Accessin
+   taakse. Käyttäjä ei ole hyväksynyt; vaihtoehdot käydään läpi erikseen.
 6. **Festivaalikokonaisuus** (Euroopan festivaalit saitille): festivaalitutkija-
    agentti samalla mallilla (esiintyjäjulkistukset, liput, festivaalisivun
    päivitys). Havukruunun agentuuri listasi jo kesän 2027 festareita.
