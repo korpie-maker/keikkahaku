@@ -71,3 +71,4 @@ iskussa.
 |---|---|---|---|
 | 10.–11.12.2026 | 22 | 13 | ennen profiilia; Mad Cool 6/6 |
 | 11.12.2026 | 15 | 10 | profiili v1: Rock Werchter, Love Supreme, Sziget, Pohoda. Vahvat 5/6, mahdolliset 5/9. Epätodennäköisistä 1/3 osui (UMO, psykedelia → korjattu) |
+| 12.12.2026 | 11 | 7 | ensimmäinen /ehdota. Keikat 1/5 (vahva 1/1, mahdolliset 0/4, 1 ehkä); festivaalit 6/6. Pois jätetty Dumari & Spuget olisi kelvannut (ehkä) |
