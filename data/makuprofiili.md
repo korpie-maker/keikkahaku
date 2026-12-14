@@ -65,6 +65,17 @@ iskussa.
 - Kirjaa tulos `data/artistilista.md`:hen (nostetut + ohi menneet) ja päivitä tätä
   profiilia, kun linja vahvistuu tai kumoutuu.
 
+## Avoimet havainnot (ei vielä sääntöjä)
+
+Kiinnostus on hyvin artistikohtaista, joten yksittäinen reaktio ei muuta
+profiilia. Havainto lukitaan sääntöön vasta, kun valinnat vahvistavat sen
+toistuvasti (käyttäjä 14.12.2026).
+
+- Underground-räp ei osu (Are & Kriso 12.12.); isot nimet ja vahvat livet voivat.
+- Klubi-DJ-setit, myös house, eivät osu (YOTTO+ 12.12.).
+- Nostalgiaa ei kannata jättää kokonaan pois (Dumari & Spuget olisi kelvannut
+  12.12.), vaikka legendan maine yksin ei riitä (Jukka Gustavson 12.12.).
+
 ## Osumatarkkuus
 
 | Päivä | Ehdotettu | Osui | Huom |
