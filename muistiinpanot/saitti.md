@@ -129,3 +129,41 @@ menneet tapahtumat siirtyvät arkistoon. Niiden sivut säilyvät.
 Suunnitelmaa arvioi myös toinen tekoäly 14.12.2026. Sen täsmennykset
 (julkaisutilat, tietomalli, kaksi järjestystä, julkaisuketju, analytiikka,
 järjestys "sisältömalli ennen ulkoasua") on otettu mukaan.
+
+## Ensimmäisen julkaisun tehtävälista
+
+Seurataan tätä istunnosta toiseen. Tila: ✅ tehty, 🔶 kesken, ⬜ tekemättä.
+"Estää" = ilman tätä ensimmäistä julkaisua ei voi tehdä.
+
+**A. Käyttäjän päätökset**
+
+| # | Tehtävä | Estää | Tila |
+|---|---|---|---|
+| 1 | Brändin nimi ja osoite | kyllä | ✅ Keikat, keikat ja festarit (osoite ostamatta) |
+| 2 | Alusta | kyllä | ✅ oma saitti, GitHub Pages (14.12.) |
+| 3 | Yleisö ja kieli | kyllä | 🔶 Clauden arvaukset esitetty 14.12., vastaus puuttuu |
+| 4 | Sävy ja ääni | kyllä | ⬜ |
+| 5 | Somekanavat (alkuun yksi) | ei | 🔶 Instagram-tunnus varattu |
+| 6 | Monetisaation suunta | ei | ⬜ |
+
+**B. Rakennetaan yhdessä**
+
+| # | Tehtävä | Estää | Tila |
+|---|---|---|---|
+| 7 | Uutiskirjeen rakenne (osiot, pituus, päivä) | kyllä | ⬜ |
+| 8 | Korttien tietomalli ja otsakeosa | kyllä | 🔶 kentät luonnosteltu tähän tiedostoon |
+| 9 | Saitin rakenne | osittain | 🔶 sivut luonnosteltu tähän tiedostoon |
+| 10 | Julkaisumuoto: taustapaketista lukijan tekstiksi | kyllä | ⬜ |
+| 11 | Uutiskirjeen kokoaminen (`/uutiskirje`) | ei | ⬜ ensimmäinen kirje käsin |
+| 12 | Someversio kortista | ei | ⬜ |
+| 13 | Kuvat ja visuaalinen ilme (logo, värit) | osittain | ⬜ |
+| 14 | Sisältövaranto: 10–20 julkaisukelpoista korttia | kyllä | 🔶 1 nosto (Nubiyan Twist) |
+
+**C. Ennen julkaisua**
+
+| # | Tehtävä | Estää | Tila |
+|---|---|---|---|
+| 15 | Käyttöehdot ja datan käyttö (ei keikkalista.fi:n sisältöä) | kyllä | 🔶 linjaus tehty, tarkistetaan ensimmäisestä kirjeestä |
+| 16 | Tietosuoja (seloste, tilauksen vahvistus ja peruminen) | kyllä | ⬜ |
+| 17 | Kaupallisen yhteistyön merkintä | kun rahaa mukana | ⬜ |
+| 18 | Sisäisen listan yksityistäminen ja toimitustapa | ei (ennen repojen järjestelyä) | ⬜ |
