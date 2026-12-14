@@ -7,6 +7,47 @@ Koko CLAUDE.md ennen tiivistystä: git-commit `7dc427c`.
 
 Ylläpito: istunnon lopussa uusi päivä lisätään ylimmäksi.
 
+## 14.12.2026
+
+- **Uutuuslista tarkistettu**: 11.12. korjaus toimii. Uusia julkistuksia
+  12.–14.12. vain 0–1 päivässä, ja keikkojen kokonaismäärä vaihtelee
+  ajojen välillä (1456–1611). Käyttäjä ei ole huolissaan: keikkalista.fi:n
+  päivitysrytmi selittää vaihtelua. Seurataan.
+- **Reaktiot 12.12. ehdotuksiin**: Von Hertzen Brothers kyllä, Suistamon
+  Sähkö ehkä (kuriositeettina), Gustavson ei (kiinnostuksen reunalla),
+  YOTTO+ ei (klubiskene), Are & Kriso ei (liian underground-räppiä);
+  pois jätetty Dumari & Spuget olisi voinut nousta. Festivaalit 6/6,
+  keikat 1/5. Claude ehdotti kolmea profiilisääntöä (underground-räp,
+  klubi-DJ:t, nostalgia); käyttäjä ei halunnut tiukkoja sääntöjä, koska
+  kiinnostus on artistikohtaista. Kirjattiin avoimiksi havainnoiksi.
+- **Iso kuva**: keikkalista toimii ja festivaaleista riittävät
+  perustiedot. Seuraava tavoite on ensimmäinen julkaisu (saitti,
+  uutiskirje, some). Claude listasi 18 ratkaistavaa asiaa; lista
+  seurantaan `muistiinpanot/saitti.md`:hen käyttäjän pyynnöstä.
+- **Nimi**: Keikat, keikat ja festarit. .fi, .com ja .net vapaina (RDAP).
+- **Alusta**: Ghost hylättiin (n. 30 €/kk ei perusteltu ennen tuloja),
+  Substack (brändi palvelun alla), Framer (oma osoite maksullinen, sisältö
+  ei kulje automaattisesti). Valittiin oma saitti samalla periaatteella
+  kuin keikkalista: Python, Markdown-kortit, kaksi repoa, GitHub Pages
+  omalla osoitteella. Kulu vain osoite (n. 15 €/v).
+- **Toinen tekoäly arvioi suunnitelman** (9/10). Mukaan otettiin
+  julkaisutilat (luonnos/julkaistu/piilotettu, skripti ei kirjoita
+  kortteihin), laajempi tietomalli, kaksi järjestystä (uusimmat / tulevat),
+  tapahtuman ja noston erottaminen, julkaisuketju, validointi, SEO,
+  analytiikka ja järjestys "sisältömalli ennen ulkoasua". Claude korjasi:
+  kirjastot (vain Markdown ja Jinja2, otsake TOML-muodossa), Tulevat-osio
+  on kuratoitu eikä kattava (keikkalista.fi:n dataa ei julkaista),
+  lipputilanteelle tarkistuspäivä, MailerLiten ilmaisraja 250 tilaajaa.
+- **Havainto**: pullonkaula on sisältö, ei tekniikka (julkaisukelpoisia
+  nostoja yksi).
+- **Työnjako**: käyttäjä koki olevansa ymmärryksensä rajoilla teknisissä
+  asioissa. Sovittiin, että Claude päättää tekniset ratkaisut ja kertoo ne
+  selkokielellä; käyttäjä keskittyy kuratointiin, brändiin ja
+  yleisösuhteeseen. Suunnitelma selkokielisenä `muistiinpanot/saitti.md`.
+- Vaihe 0 (yleisö) aloitettu: Claude esitti arvaukset (lukija 25–50 v,
+  ongelmana hajallaan oleva tieto ja loppuvat liput, oma ääni, suomi);
+  käyttäjän vastaus jäi seuraavaan istuntoon.
+
 ## 12.12.2026
 
 - **`/ehdota` rakennettu** (taito `ehdota`, esikarsinta

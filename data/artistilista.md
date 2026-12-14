@@ -82,6 +82,7 @@ Lähteet: `valinta` = valittu keikka (`data/valinnat.csv`),
 | Joshua Idehen | festivaali | 11.12.2026 | Pohoda 2027; profiilin ehdotus, hyväksytty |
 | La Roux | festivaali | 11.12.2026 | Pohoda 2027; profiilin ehdotus, hyväksytty |
 | Unknown Mortal Orchestra | festivaali | 11.12.2026 | Pohoda 2027; profiili arvioi epätodennäköiseksi (psykedelia), mutta osui |
+| Von Hertzen Brothers | ehdotus | 14.12.2026 | Tavastia 18.12. (Rarities 25th Anniversary); proge + erikoiskeikka, "osuu hyvin" |
 
 ## Ehkä (kiinnostaa varauksin)
 
@@ -89,6 +90,8 @@ Lähteet: `valinta` = valittu keikka (`data/valinnat.csv`),
 |---|---|---|---|
 | The Strokes | Northside, Mad Cool, Flow, Øya 2027 | 11.12.2026 | 20 vuotta sitten olisi ollut todella innoissaan; nykyinen livekunto arvoitus |
 | Interpol | Rock Werchter 2027 | 11.12.2026 | 50/50 |
+| Suistamon Sähkö | G Livelab 17.12.2026 (ehdotus) | 14.12.2026 | kuriositeettina voisi olla ok |
+| Dumari & Spuget | Helsinki 12/2026 (Claude jätti pois: nostalgia) | 14.12.2026 | olisi voinut nousta ehdotuksiin |
 
 ## Havaintoja mausta
 
@@ -138,3 +141,6 @@ kiinnosta, mutta kertoo, mitkä arviot menivät ohi.
 | Ben UFO | Sziget 2027 (DJ, Four Tet -linja) | 11.12.2026 |
 | Gogol Bordello | Sziget 2027 (live-energia) | 11.12.2026 |
 | Moonchild Sanelly | Pohoda 2027 (energinen, ajankohtainen) | 11.12.2026 |
+| Jukka Gustavson | Hard Rock House 13.12.2026 (suomiproge-legenda) | 14.12.2026: kiinnostuksen reunalla, ei osu riittävästi |
+| YOTTO+ | Ääniwalli 26.12.2026 (melodinen house) | 14.12.2026: menee klubiskeneen |
+| Are & Kriso + Raimo & Setä Koponen | Ääniwalli 18.12.2026 (räp, levynjulkkarit) | 14.12.2026: liian underground-räppiä |

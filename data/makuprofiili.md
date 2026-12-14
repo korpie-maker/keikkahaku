@@ -65,9 +65,21 @@ iskussa.
 - Kirjaa tulos `data/artistilista.md`:hen (nostetut + ohi menneet) ja päivitä tätä
   profiilia, kun linja vahvistuu tai kumoutuu.
 
+## Avoimet havainnot (ei vielä sääntöjä)
+
+Kiinnostus on hyvin artistikohtaista, joten yksittäinen reaktio ei muuta
+profiilia. Havainto lukitaan sääntöön vasta, kun valinnat vahvistavat sen
+toistuvasti (käyttäjä 14.12.2026).
+
+- Underground-räp ei osu (Are & Kriso 12.12.); isot nimet ja vahvat livet voivat.
+- Klubi-DJ-setit, myös house, eivät osu (YOTTO+ 12.12.).
+- Nostalgiaa ei kannata jättää kokonaan pois (Dumari & Spuget olisi kelvannut
+  12.12.), vaikka legendan maine yksin ei riitä (Jukka Gustavson 12.12.).
+
 ## Osumatarkkuus
 
 | Päivä | Ehdotettu | Osui | Huom |
 |---|---|---|---|
 | 10.–11.12.2026 | 22 | 13 | ennen profiilia; Mad Cool 6/6 |
 | 11.12.2026 | 15 | 10 | profiili v1: Rock Werchter, Love Supreme, Sziget, Pohoda. Vahvat 5/6, mahdolliset 5/9. Epätodennäköisistä 1/3 osui (UMO, psykedelia → korjattu) |
+| 12.12.2026 | 11 | 7 | ensimmäinen /ehdota. Keikat 1/5 (vahva 1/1, mahdolliset 0/4, 1 ehkä); festivaalit 6/6. Pois jätetty Dumari & Spuget olisi kelvannut (ehkä) |

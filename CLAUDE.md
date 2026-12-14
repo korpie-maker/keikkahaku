@@ -19,7 +19,12 @@ Tässä on vain nykytila. Tehdyt työt, perustelut ja vanhat suunnitelmat:
   3. **Unohdetaan**: vanhentunut tai turha, lyhyt syy kullekin.
 
   Kirjoita vasta käyttäjän hyväksynnän jälkeen. Tämä tiedosto ei kasva:
-  historia ei kuulu tänne.
+  historia ei kuulu tänne. Istunnon muutokset kootaan lopuksi yhteen pull
+  requestiin.
+- **Työnjako**: käyttäjä päättää kaiken, mikä näkyy ulospäin tai maksaa
+  (kuratointi, brändi, julkaisu, raha). Claude päättää tekniset ratkaisut ja
+  kertoo ne yhdellä selkokielisellä lauseella; tulos näytetään esikatseluna,
+  ei koodina. Kehitys ei saa uppota tekniikkaan.
 
 ## Tavoite
 
@@ -27,6 +32,11 @@ Viikoittainen uutiskirje ja some (pari kertaa viikossa) Helsingin, Tampereen
 ja Turun keikoista sekä Euroopan festivaaleista. Työnkulku: skripti tuottaa
 kaupunkikohtaisen listan → käyttäjä valitsee 2–10 keikkaa → valituista
 lipputilanne ja kevyt taustabio. Uudet julkistukset ovat olennainen osa sisältöä.
+
+Brändi: **Keikat, keikat ja festarit** (Instagram `keikatkeikatjafestarit`,
+`keikatkeikatjafestarit.fi` vapaana 14.12., ostamatta). Saitin ja uutiskirjeen
+suunnitelma ja **ensimmäisen julkaisun tehtävälista**: `muistiinpanot/saitti.md`
+(päivitä tilat istunnon lopussa).
 
 ## Keikkahaku
 
@@ -82,8 +92,8 @@ Kortit ovat perusyksikkö: saitti kokoaa ne, uutiskirje poimii viikon nostot,
 some tekee lyhyet versiot. Keikkakortti (`nostot/`), festivaalikortti
 (`festivaalit/`), artistikortti (`taustat/<artisti>.md`, yksi per artisti,
 palvelee keikkoja ja festivaaleja). Puuttuu: yhteinen otsakeosa (tyyppi, pvm,
-paikka, tila luonnos/valmis/julkaistu, linkit; tehdään ensin), uutiskirjeen
-kokoaminen, someversio, saitti.
+paikka, tila luonnos/julkaistu/piilotettu, linkit; kentät luonnosteltu
+`muistiinpanot/saitti.md`:hen), uutiskirjeen kokoaminen, someversio, saitti.
 
 ## Makusilmukka
 
@@ -94,6 +104,9 @@ käyttäjän perustelut ja korjaukset (vahvin). Tuntematon nimi ei ole hylkäys.
 Ehdotuksissa profiilin pisteytys (vahva / mahdollinen / epätodennäköinen,
 3–6 nimeä per lineup, peruste kullekin); osumatarkkuus profiilin loppuun.
 Proge ja psykedelia ovat vahva linja. Lineupeja ei käydä systemaattisesti läpi.
+Kiinnostus on artistikohtaista: yksittäinen reaktio ei muuta sääntöjä, vaan
+kirjataan profiilin "Avoimet havainnot" -osioon ja lukitaan vasta, kun
+valinnat vahvistavat sen.
 
 ## Festivaalit
 
@@ -101,7 +114,8 @@ Proge ja psykedelia ovat vahva linja. Lineupeja ei käydä systemaattisesti läp
 Flow valmiina (`festivaalit/yhteenveto.md`); Suomen 24 korttia tekemättä.
 Suomen lista on Clauden kokoama, käyttäjä hyväksynyt toistaiseksi. Suomen
 festivaaleja etsitään myös artistihaulla (`lahde = "haku"`); toista, kun 2027
-lineupeja julkaistaan. Fusion pitää välivuoden 2027.
+lineupeja julkaistaan. Fusion pitää välivuoden 2027. Perustiedot riittävät
+nyt; matkustus- ja saavutettavuusosa myöhemmin.
 
 ## Pysyvät päätökset ja linjaukset
 
@@ -119,32 +133,37 @@ lineupeja julkaistaan. Fusion pitää välivuoden 2027.
 
 ## Avoimet kysymykset
 
-- Listan yksityistäminen: `lista.html` ja `keikat.csv` ovat julkisia. Tapa
-  sopimatta (Clauden ehdotus: yksityinen repo + Cloudflare Pages/Access).
-- Toimitustapa: tarvitaanko Pages-sivun lisäksi sähköposti (esim. ma ja to)?
+- Sisäisen listan yksityistäminen ja toimitus: kun `keikkahaku` muutetaan
+  yksityiseksi (saitin suunnitelma), Pages-sivu lakkaa. Miten lista tulee
+  käyttäjälle (esim. sähköposti ma ja to, kirjautumissivu)?
+- Vaihe 0 kesken: yleisö, arvolupaus, kieli, sävy ja validoinnin mittarit.
+  Clauden arvaukset esitetty 14.12. (lukija 25–50 v, oma ääni, suomi),
+  käyttäjän vastaus puuttuu.
 - Valintojen merkitseminen listalta (tunnisteet, valintaruudut, taulukko)?
-- Kootaanko istunnon muutokset yhteen pull requestiin istunnon lopussa?
 - Geneeristen keikkakuvien pooli, kun sopivaa artistikuvaa ei löydy: mistä
   kuvat ja millä säännöillä niitä käytetään (`kuvat/tunnelmakuvat.md` tyhjä).
 
 ## Jatkolista (ei järjestystä)
 
-Aikasidonnaiset: Love Supreme early bird päättyy 13.12.; We Out Here < 500
-lippua; Øyan hinnat nousevat joulun jälkeen; Pukkelpopin myynti helmikuussa.
-Tarkista uutuuslista (9.12. ja 12.12. 0 uutta; toimiiko 11.12. korjaus).
-Reagoi 12.12. ehdotuksiin (`ehdotukset/2026-12-12.md`); osumatarkkuus profiiliin.
+Ensin: vaihe 0 (yleisö ja sävy); nostoja kirjoitetaan rinnakkain saitin
+kanssa (tarvitaan 10–20); `/valitut` Von Hertzen Brothersille, jos ehditään
+ennen Tavastian keikkaa pe 18.12.
+Aikasidonnaiset: We Out Here < 500 lippua; Øyan hinnat nousevat joulun
+jälkeen; Pukkelpopin myynti helmikuussa.
+Uutuuslista: seurataan; päiväkohtainen vaihtelu on normaalia.
 
-- Korttien otsakeosa
+- Korttien otsakeosa (osa saitin vaihetta 1)
 - Viikkoseuranta (skripti huomaa muutokset, agentti päivittää muuttuneet)
 - Festivaalipaketti (3–5 kärkiartistia + max 10 riveinä, matkustettavuus)
 - Suomen festivaalikortit (ilman kortteja Suomen festivaalit eivät näy
   `/ehdota`-komennon festivaaliosassa)
 - Ajankäytön mittausten analyysi, kun paketteja on muutama
 - Kuvapankkitiedosto (agentuurit, levy-yhtiöt; Nem Agencyn tunnus pyydettävä)
-- Myöhemmin: brändin nimi ja osoite, alusta (Ghost ehdolla),
-  sisältösuunnitelma, julkistuskanavat (sähköpostitili, Ticketmaster API, RSS)
+- Myöhemmin: sisältösuunnitelma, julkistuskanavat (sähköpostitili,
+  Ticketmaster API, RSS)
 
 ## Tekniset huomiot
 
-- Python 3.11+, vain standardikirjasto.
+- Python 3.11+, vain standardikirjasto. Poikkeus: saitti saa käyttää
+  Markdown- ja Jinja2-kirjastoja.
 - Testaa välimuistiin haetuilla sivuilla, ettei sivustoa kuormiteta turhaan.
