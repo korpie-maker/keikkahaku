@@ -29,7 +29,7 @@ valmis: ei
 ## Sinun tekstisi
 
 **Tiivis kuvaus** (2–3 lausetta):
-_(kirjoita)_
+Von Hertzen Brothersin 25-vuotisjuhlavuoden viimeinen Helsingin-keikka. Rarities-keikoilla setti koostuu harvoin esitetyistä arkiston helmistä, ja lavalla on laajennettu kuusihenkinen kokoonpano. Luvassa pitkä ja hikinen prog-rock-ilta hienoilla lauluharmonioilla.
 
 **Miksi juuri nyt** (1 lause):
 _(kirjoita)_
@@ -41,7 +41,7 @@ _(kirjoita)_
 > ### Von Hertzen Brothers: Rarities
 > **Pe 18.12. · Tavastia, Helsinki** · ovet 20.00, lavalla 21.30 · K-18
 >
-> _(tiivis kuvaus)_
+> Von Hertzen Brothersin 25-vuotisjuhlavuoden viimeinen Helsingin-keikka. Rarities-keikoilla setti koostuu harvoin esitetyistä arkiston helmistä, ja lavalla on laajennettu kuusihenkinen kokoonpano. Luvassa pitkä ja hikinen prog-rock-ilta hienoilla lauluharmonioilla.
 >
 > **Miksi nyt:** _(miksi juuri nyt)_
 >
