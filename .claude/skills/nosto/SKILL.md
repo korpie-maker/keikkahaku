@@ -11,6 +11,9 @@ uutiskirje tehdään samasta kortista (kirjoitetaan kerran).
 
 **Työnjako (käyttäjän päätös 10.12.2026):** käyttäjä kirjoittaa vain kaksi
 tekstiä: **tiivis kuvaus** (2–3 lausetta) ja **miksi juuri nyt** (1 lause).
+**"Miksi nyt" ei ole pakollinen** (käyttäjän päätös 15.12.2026): jos
+käyttäjä antaa vain kuvauksen, rivi jätetään kortista ja esikatselusta pois.
+Pyydä kuvausta; mainitse "miksi nyt" vapaaehtoisena lisänä.
 Kaikki muu syntyy taustalla eikä vaadi käyttäjältä mitään. Älä kirjoita
 käyttäjän tekstejä valmiiksi: anna niille vain aineksia.
 

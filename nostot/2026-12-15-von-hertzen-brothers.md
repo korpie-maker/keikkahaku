@@ -21,7 +21,7 @@ kuvateksti: "Von Hertzen Brothers Provinssirockissa 2013. Kuva: Cecil / CC BY-SA
 kuva_lisenssi: https://creativecommons.org/licenses/by-sa/3.0/
 kuva_koko: 3119 × 2339, vaaka
 taustapaketti: taustat/von-hertzen-brothers.md
-valmis: ei
+valmis: kyllä
 ---
 
 # Von Hertzen Brothers · pe 18.12. · Tavastia, Helsinki
@@ -31,8 +31,7 @@ valmis: ei
 **Tiivis kuvaus** (2–3 lausetta):
 Von Hertzen Brothersin 25-vuotisjuhlavuoden viimeinen Helsingin-keikka. Rarities-keikoilla setti koostuu harvoin esitetyistä arkiston helmistä, ja lavalla on laajennettu kuusihenkinen kokoonpano. Luvassa pitkä ja hikinen prog-rock-ilta hienoilla lauluharmonioilla.
 
-**Miksi juuri nyt** (1 lause):
-_(kirjoita)_
+**Miksi juuri nyt**: ei käytetä (kuvaus kertoo jo sen).
 
 ## Esikatselu (näin kortti näkyy saitilla ja uutiskirjeessä)
 
@@ -42,8 +41,6 @@ _(kirjoita)_
 > **Pe 18.12. · Tavastia, Helsinki** · ovet 20.00, lavalla 21.30 · K-18
 >
 > Von Hertzen Brothersin 25-vuotisjuhlavuoden viimeinen Helsingin-keikka. Rarities-keikoilla setti koostuu harvoin esitetyistä arkiston helmistä, ja lavalla on laajennettu kuusihenkinen kokoonpano. Luvassa pitkä ja hikinen prog-rock-ilta hienoilla lauluharmonioilla.
->
-> **Miksi nyt:** _(miksi juuri nyt)_
 >
 > 📺 [Katso livenä: Peace Patrol, Live at Tavastia](https://www.youtube.com/watch?v=ctZ1jYVz4Ro) · 🎧 [Kuuntele Spotifyssa](https://open.spotify.com/artist/5QA702pGd9qa2oWvp21ofG)
 > 🎟️ **Liput vähissä** (tilanne 15.12. klo 20.58). Ennakko 39,90 €, ovelta 45 € · [Tavastia](https://tavastiaklubi.fi/events/2026-12-18/von-hertzen-brothers-rarities-25th-anniversary-tour/120425/)
