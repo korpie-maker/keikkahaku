@@ -2,6 +2,8 @@
 
 *Koottu 15.12.2026*
 
+*Päivitetty 15.12.2026: vuoden viimeinen keikka on la 19.12. Olympia, Tampere (käyttäjän havainto); Tavastia ei ole juhlavuoden päätös.*
+
 **Merkinnät:** ✅ tarkistettu lähteestä · ⚠️ vain hakutuloksen tiivistelmä tai epävarma (tarkista ennen julkaisua)
 
 ## Keikka
@@ -11,14 +13,14 @@
 - **Hinta:** ennakko alk. 39,90 € (keikkalista.fi), **ovelta 45 €** (Tavastia) ✅. Eteispalvelu 4 € / hlö (Tavastia) ✅.
 - **Loppuunmyynti:** keikkalista.fi ei merkitse keikkaa loppuunmyydyksi. JSON-LD:n tila on "InStock" (15.12.) ✅. Lipunmyyjä: [Tiketti](https://www.tiketti.fi/von-hertzen-brothers-rarities-25th-anniversary-tour-lippuja/120425). Lipputilanteen tarkistaa loppuunmyynti-agentti.
 - **Järjestäjä/agentuuri:** Fullsteam (artistisivulla Tiketti-linkki tälle keikalle) ✅.
-- **Kiertue:** Rarities-keikkoja on neljä, kaikki joulukuussa: **Jyväskylä, Turku, Helsinki ja Tampere** ✅ (Tavastia). Jyväskylän keikka oli ⚠️ pe 11.12. Tanssisali Lutakossa (Eventworldin hakutulostiivistelmä). Turun ja Tampereen päiviä ja paikkoja ei saatu.
+- **Kiertue:** Rarities-keikkoja on neljä, kaikki joulukuussa: **Jyväskylä, Turku, Helsinki ja Tampere** ✅ (Tavastia). Jyväskylän keikka oli ⚠️ pe 11.12. Tanssisali Lutakossa (Eventworldin hakutulostiivistelmä). **Tampere la 19.12.2026, Olympia: vuoden viimeinen keikka** ✅ ([Lippu.fi](https://www.lippu.fi/event/von-hertzen-brothers-rarities-25th-anniversary-tour-olympia-22065533/), käyttäjän antama linkki; Lippu.fi ei vastaa automaattisiin hakuihin, joten lipputilannetta ei tarkistettu). Turun päivää ja paikkaa ei saatu. Huom: keikkalista.fi ei tunne Tampereen keikkaa.
 - **Seuraavaksi** ✅ (keikkalista.fi, Fullsteam): 5.2.2027 Tullikamarin Pakkahuone, Tampere, mukana **Moon Shot (FI)**, ja 6.2.2027 Ravintola Kerubi, Joensuu. Lisäksi Laukon kartano, Vesilahti (päivä ei näkynyt, Fullsteamilla Tiketti-linkki).
 
 ## Nostoehdotukset (lyhyet, sisältöön)
 
 1. **Fanit valitsivat setin, ja osaa kappaleista ei ole soitettu livenä koskaan.** Rarities-keikoilla soitetaan levyjen "aarteita ja harvinaisuuksia", ja yhtye keräsi soittotoiveet somessa syksyllä (Tavastia, virallinen sivu). Tavallisten keikkojen vakionumerot (Flowers and Rust, Sunday Child, New Day Rising, Peace Patrol) eivät siis välttämättä kuulu settiin.
 2. **Juha Kuoppala palaa kymmenen vuoden jälkeen.** Bändin mukaan kosketinsoittaja (2006–2016) on "the longest serving VHB member" veljesten jälkeen. Hän palaa neljälle keikalle kuusihenkisessä kokoonpanossa, jota yhtye kutsuu "unelmiensa kokoonpanoksi". Mukana ovat myös ex-Apocalyptica-rumpali Mikko Sirén ja Markus Pajakkalan saksofoni ja huilu.
-3. **25-vuotisjuhlavuoden päätös Tavastialla, kotiklubilla.** Tavastialla äänitettiin yhtyeen ensimmäinen livealbumi (10.2.2023). Mikko von Hertzen kuvasi klubia Chaoszinelle "the capital of Rock N' Roll in Finland". Juhlavuoteen kuuluivat myös Kansallisteatterin konsertti ja kuuden albumin uusintapainokset.
+3. **Juhlavuoden viimeinen Helsingin-keikka kotiklubilla** (vuoden viimeinen keikka on seuraavana päivänä Tampereella). Tavastialla äänitettiin yhtyeen ensimmäinen livealbumi (10.2.2023). Mikko von Hertzen kuvasi klubia Chaoszinelle "the capital of Rock N' Roll in Finland". Juhlavuoteen kuuluivat myös Kansallisteatterin konsertti ja kuuden albumin uusintapainokset.
 
 ## Perustiedot
 

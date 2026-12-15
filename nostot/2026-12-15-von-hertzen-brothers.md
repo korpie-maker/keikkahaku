@@ -63,7 +63,8 @@ Muut faktat:
 
 - **Harvinaisuuksien ilta**: setti koostuu levyjen aarteista ja harvinaisuuksista, osaa ei ole koskaan soitettu livenä. Fanit saivat toivoa kappaleita.
 - **Juha Kuoppala palaa**: kosketinsoittaja vuosilta 2006–2016 mukana kymmenen vuoden jälkeen, kuusihenkinen "unelmakokoonpano".
-- **25-vuotisjuhlavuoden päätös kotiklubilla**: Tavastialla äänitettiin yhtyeen ensimmäinen livealbumi (2023); Mikko kutsui klubia "the capital of Rock N' Roll in Finland".
+- **Juhlavuoden viimeinen Helsingin-keikka kotiklubilla**: Tavastialla äänitettiin yhtyeen ensimmäinen livealbumi (2023); Mikko kutsui klubia "the capital of Rock N' Roll in Finland".
+- **Vuoden viimeinen keikka on seuraavana päivänä**: la 19.12. Olympia, Tampere ([Lippu.fi](https://www.lippu.fi/event/von-hertzen-brothers-rarities-25th-anniversary-tour-olympia-22065533/)). Tamperelaisille vaihtoehto, voidaan mainita kortissa.
 - Juhlavuoteen kuuluivat Kansallisteatterin konsertti ja kuuden albumin uusintapainokset; seuraavaksi työn alle 10. albumi.
 - Tausta: Emma 2006 (*Approach*), kolme listaykköstä, Progressive Music Awardsin Anthem of the Year 2013 (Flowers and Rust).
 - Sinun reaktiosi 12.12. ehdotukseen: "kyllä" (proge ja psykedelia ovat vahva linjasi).
