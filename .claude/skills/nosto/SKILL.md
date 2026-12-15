@@ -33,8 +33,8 @@ Mallikortti: `nostot/2026-12-10-nubiyan-twist.md`.
    Juuri ennen julkaisua tilanne päivitetään `/loppuunmyynti`-komennolla.
 4. **Katso livenä**: livevideon linkki paketin "Livenä lyhyesti" -osiosta
    (kiinteä kenttä `video`).
-5. **Spotify**: artistisivun linkki paketin lähteistä tai MusicBrainzin
-   url-rels-tiedoista. Varmista, että sivun otsikko on oikea artisti
+5. **Spotify**: artistisivun linkki paketin lähteistä, artistin omalta
+   sivulta tai MusicBrainzin url-rels-tiedoista. Varmista, että sivun otsikko on oikea artisti
    (samannimiset artistit!). Vain linkki (upotus ei toimi sähköpostissa).
 6. **Kuva**: katso kuvasäännöt alta. Kortissa yksi valittu kuva (tai ei
    kuvaa) + kuvateksti valmiina + tila.

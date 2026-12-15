@@ -10,12 +10,27 @@ Paketti on **muistiinpano käyttäjälle**, ei julkaistava teksti: lopullinen
 analyysi ja tutkimus jäävät käyttäjälle. Esimerkki hyväksytystä tasosta:
 `taustat/nubiyan-twist.md`.
 
+**Tiivis paketti (käyttäjän päätös 15.12.2026):** paketti palvelee
+ensisijaisesti nostokorttia. Tärkeintä on kolme asiaa: **muutokset ja
+erityispiirteet**, **Livenä lyhyesti** ja **tämän keikan erityispiirteet**
+(miksi juuri tämä keikka). Muu tieto lyhyesti. Tavoitepituus noin 80–110
+riviä. Laaja versio on arkistossa `muistiinpanot/arkisto/taustapaketti-laaja.md`.
+
+**Hakujen katkaisu:** enintään kaksi hakua per aihe, jos ne eivät tuota
+mitään (esim. tuoreet arviot, kiertuepäivät). Kirjaa puute "Mitä ei saatu"
+-kohtaan ja siirry eteenpäin.
+
 ## Työvaihe
 
 1. **Keikan tiedot omasta datasta**: hae keikka keikkalista.fi:n datasta
    (`keikkahaku.py`: `jsonld_keikat`, `lisatiedot`): aika, venue, hinta,
    loppuunmyynti, järjestäjän kuvaus.
-2. **Tunnista oikea artisti** MusicBrainzista (`musicbrainz.org/ws/2/artist/?query=...&fmt=json`,
+2. **Viralliset linkit ensin artistin omalta sivulta**: Spotify, YouTube,
+   Instagram ym. löytyvät yleensä etusivun linkeistä
+   (`curl -sL ... | grep -o 'open.spotify.com/artist/[A-Za-z0-9]*'`).
+   **Tunnista oikea artisti** MusicBrainzista (varalla ja jäsenten,
+   albumien ja kotipaikan tarkistukseen; jos ei vastaa kahdella yrityksellä,
+   käytä Wikipediaa ja virallista sivua) (`musicbrainz.org/ws/2/artist/?query=...&fmt=json`,
    sitten `?inc=url-rels+artist-rels+release-groups`): kotipaikka, jäsenet,
    albumit, viralliset linkit. Varo samannimisiä artisteja.
    MusicBrainz ja Commonsin API rajoittavat tahtia: pidä pyyntöjen välissä
@@ -25,6 +40,8 @@ analyysi ja tutkimus jäävät käyttäjälle. Esimerkki hyväksytystä tasosta:
    requests", käytä HTML-sivuja (ks. `.claude/skills/nosto/SKILL.md`).
    Kuvista tarkista myös, esittääkö kuva **nykyistä kokoonpanoa**.
 3. **Perustiedot**: Wikipedia (fi/en/sv, `action=raw`), virallinen sivu.
+   Vain se, mitä nostossa tarvitaan: ei sukutaustoja, levy-yhtiöhistoriaa
+   tai koko diskografiaa, ellei niillä ole merkitystä tälle keikalle.
 4. **Live-arviot**: tavoite 4–6 luettua arviota (synteesiä varten). Hae
    verkosta "<artisti> live review", "how good is <artisti> live" ja suomeksi
    "<artisti> keikka-arvio". Painota tuoreita arvioita (nykyinen kiertue ja
@@ -50,13 +67,18 @@ analyysi ja tutkimus jäävät käyttäjälle. Esimerkki hyväksytystä tasosta:
 
 ## Paketin rakenne (tiedosto `taustat/<artisti>.md`)
 
-1. **Keikka**: aika, paikka, loppuunmyynti ja sen lähde
+1. **Keikka**: aika, paikka, loppuunmyynti ja sen lähde, sekä **tämän
+   keikan erityispiirteet** (juhlakiertue, erikoissetti, vieraat,
+   ensimmäinen/viimeinen keikka)
 2. **Nostoehdotukset**: 2–3 lyhyttä (1–2 lausetta), sisältöön sopivaa kulmaa
-3. **Perustiedot**: taulukko, jossa jokaisella rivillä lähde
+3. **Perustiedot**: lyhyt taulukko (enintään 6 riviä: kotipaikka,
+   perustettu, kokoonpano nyt, tyyli, merkittävin tunnustus, levy-yhtiö),
+   jokaisella rivillä lähde
 4. **Muutokset ja erityispiirteet**: kokoonpano- ja solistivaihdokset, tauot,
    suunnanmuutokset, poikkeukselliset taustat. Käyttäjä pitää näitä erityisen
    arvokkaina tutkimuksen lähtökohtina.
-5. **Levytykset**
+5. **Levytykset**: vain viimeisin julkaisu ja 2–3 merkittävintä
+   (läpimurto, palkittu, listaykkönen), yksi rivi kukin
 6. **Livenä lyhyesti** (käyttäjän toive 10.12.2026, malli Googlen
    AI-yhteenvedosta): tiivis synteesi kaikista luetuista live-arvioista,
    ennen yksittäisiä arvioita:
@@ -74,8 +96,10 @@ analyysi ja tutkimus jäävät käyttäjälle. Esimerkki hyväksytystä tasosta:
      festivaalin virallinen kanava), vuosi mukaan.
    Synteesi tehdään itse luetuista arvioista (✅). Hakukoneen tai tekoälyn
    valmis yhteenveto kelpaa vain vihjeeksi lähteistä, ei lähteeksi.
-7. **Live-esiintyjänä**: arviot (julkaisu, paikka, päivämäärä, lyhyet sitaatit)
-   ja toistuvat teemat, myös kriittiset huomiot
+7. **Live-esiintyjänä**: luetut arviot lyhyesti, enintään 2–3 riviä per
+   arvio (julkaisu, paikka, päivä, yksi sitaatti), ja toistuvat teemat,
+   myös kriittiset huomiot. Ei kokonaisia settilistoja; mainitse vain, jos
+   setti liittyy tämän keikan erityispiirteeseen.
 8. **Kuvat**: vain käytettävät kuvat, kaksi taulukkoa: **Pysty** ja **Vaaka**.
    Sarakkeet: kuva (linkki), live/promo, vuosi, koko, kuvaaja ja vaadittu
    merkintä (esim. "Kuva: Aki Roukala" tai "CC BY 4.0 / tekijä"), käyttöehto
