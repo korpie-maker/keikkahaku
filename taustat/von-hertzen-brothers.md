@@ -2,7 +2,7 @@
 
 *Koottu 15.12.2026*
 
-*Päivitetty 15.12.2026: vuoden viimeinen keikka on la 19.12. Olympia, Tampere (käyttäjän havainto); Tavastia ei ole juhlavuoden päätös.*
+*Päivitetty 15.12.2026: vuoden viimeinen keikka on la 19.12. Olympia, Tampere (käyttäjän havainto); Tavastia ei ole juhlavuoden päätös. Turun keikka 12.12. Logomossa lisätty.*
 
 **Merkinnät:** ✅ tarkistettu lähteestä · ⚠️ vain hakutuloksen tiivistelmä tai epävarma (tarkista ennen julkaisua)
 
@@ -13,7 +13,7 @@
 - **Hinta:** ennakko alk. 39,90 € (keikkalista.fi), **ovelta 45 €** (Tavastia) ✅. Eteispalvelu 4 € / hlö (Tavastia) ✅.
 - **Loppuunmyynti:** keikkalista.fi ei merkitse keikkaa loppuunmyydyksi. JSON-LD:n tila on "InStock" (15.12.) ✅. Lipunmyyjä: [Tiketti](https://www.tiketti.fi/von-hertzen-brothers-rarities-25th-anniversary-tour-lippuja/120425). Lipputilanteen tarkistaa loppuunmyynti-agentti.
 - **Järjestäjä/agentuuri:** Fullsteam (artistisivulla Tiketti-linkki tälle keikalle) ✅.
-- **Kiertue:** Rarities-keikkoja on neljä, kaikki joulukuussa: **Jyväskylä, Turku, Helsinki ja Tampere** ✅ (Tavastia). Jyväskylän keikka oli ⚠️ pe 11.12. Tanssisali Lutakossa (Eventworldin hakutulostiivistelmä). **Tampere la 19.12.2026, Olympia: vuoden viimeinen keikka** ✅ ([Lippu.fi](https://www.lippu.fi/event/von-hertzen-brothers-rarities-25th-anniversary-tour-olympia-22065533/), käyttäjän antama linkki; Lippu.fi ei vastaa automaattisiin hakuihin, joten lipputilannetta ei tarkistettu). Turun päivää ja paikkaa ei saatu. Huom: keikkalista.fi ei tunne Tampereen keikkaa.
+- **Kiertue:** Rarities-keikkoja on neljä, kaikki joulukuussa: **Jyväskylä, Turku, Helsinki ja Tampere** ✅ (Tavastia). Jyväskylän keikka oli ⚠️ pe 11.12. Tanssisali Lutakossa (Eventworldin hakutulostiivistelmä). **Tampere la 19.12.2026, Olympia: vuoden viimeinen keikka** ✅ ([Lippu.fi](https://www.lippu.fi/event/von-hertzen-brothers-rarities-25th-anniversary-tour-olympia-22065533/), käyttäjän antama linkki; Lippu.fi ei vastaa automaattisiin hakuihin, joten lipputilannetta ei tarkistettu). **Turku la 12.12.2026, Logomo**, klo 21, 35 € ✅ (oli omalla listallamme kärkiosiossa; taustatutkija ei nähnyt sitä, koska menneet keikat poistuvat datasta). Huom: keikkalista.fi ei tunne Tampereen keikkaa (Olympia-kortteli on siellä muuten mukana).
 - **Seuraavaksi** ✅ (keikkalista.fi, Fullsteam): 5.2.2027 Tullikamarin Pakkahuone, Tampere, mukana **Moon Shot (FI)**, ja 6.2.2027 Ravintola Kerubi, Joensuu. Lisäksi Laukon kartano, Vesilahti (päivä ei näkynyt, Fullsteamilla Tiketti-linkki).
 
 ## Nostoehdotukset (lyhyet, sisältöön)

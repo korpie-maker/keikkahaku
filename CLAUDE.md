@@ -70,7 +70,8 @@ suunnitelma ja **ensimmäisen julkaisun tehtävälista**: `muistiinpanot/saitti.
   alkanut, lipputilannetta ei tarkisteta.
 - `/loppuunmyynti`: lipputilanne uudelleen juuri ennen julkaisua.
   lippu.fi ei vastaa automaattisiin hakuihin; lippuosiot näkyvät komennolla
-  `node tyokalut/nayta_sivu.js <venuen tapahtumasivu>` (Tiketti: vihreä = myynnissä).
+  `node tyokalut/nayta_sivu.js <venuen tapahtumasivu>` (Tiketin värimerkit: vihreä = hyvä tilanne,
+  oranssi = hupenevat, punainen = vähissä; käyttäjä vahvisti 15.12.).
 - Taustapaketti (`taustat/<artisti>.md`, taito `taustapaketti`): muoto
   hyväksytty (malli `taustat/nubiyan-twist.md`). Muutokset ja erityispiirteet
   ovat arvokkaimpia. Kesto kirjataan, kokonaisluvut `mittaukset/taustapaketit.md`.
