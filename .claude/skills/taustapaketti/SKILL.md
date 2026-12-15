@@ -24,10 +24,9 @@ mitään (esim. tuoreet arviot, kiertuepäivät). Kirjaa puute "Mitä ei saatu"
 
 1. **Keikan tiedot omasta datasta**: hae keikka keikkalista.fi:n datasta
    (`keikkahaku.py`: `jsonld_keikat`, `lisatiedot`): aika, venue, hinta,
-   loppuunmyynti, järjestäjän kuvaus. **Artistin muut keikat** (kiertueen
-   päivät) myös omasta datasta: `grep -i <artisti> data/nahdyt.json` ja
-   menneet keikat git-historiasta (`git log -S <artisti> --oneline --
-   data/nahdyt.json`, sitten `git show <commit>:data/nahdyt.json`).
+   loppuunmyynti, järjestäjän kuvaus. **Artistin muut tulevat
+   keikat** (kiertueen päivät) myös omasta datasta:
+   `grep -i <artisti> data/nahdyt.json`. Menneitä keikkoja ei etsitä.
    Keikkalista.fi:stä voi puuttua keikkoja (esim. Lippu.fi:n myymiä), joten
    tarkista kiertue myös artistin ja venuen sivuilta.
 2. **Viralliset linkit ensin artistin omalta sivulta**: Spotify, YouTube,
