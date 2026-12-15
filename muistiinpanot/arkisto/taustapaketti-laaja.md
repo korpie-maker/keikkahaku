@@ -1,0 +1,130 @@
+# Taustapaketin laaja versio (arkistoitu 15.12.2026)
+
+Käyttäjän päätös 15.12.2026: taustapaketit tiivistetään nostokortin
+tarpeisiin. Tämä tiedosto säilyttää laajan version, jos siihen halutaan
+palata (esim. kun artistikortteja tarvitaan festivaalinostoihin tai
+saitin artistisivuille).
+
+**Esimerkit laajasta paketista:** `taustat/von-hertzen-brothers.md`
+(187 riviä, 6,9 min, 148 000 tokenia) ja `taustat/nubiyan-twist.md`.
+
+**Palauttaminen:** kopioi alla oleva ohje takaisin tiedostoon
+`.claude/skills/taustapaketti/SKILL.md` (tai katso git-historiasta
+versio ennen 15.12.2026 tiivistystä).
+
+Mitä laajassa versiossa on enemmän kuin tiivistetyssä:
+- perustiedot täytenä taulukkona (suku, taustabändit, levy-yhtiöt, palkinnot)
+- koko levytyshistoria ja levyarviot
+- jokaisesta live-arviosta oma osio sitaatteineen ja settilistoineen
+- haut jatkuvat, kunnes tavoitemäärä täyttyy (ei hakujen katkaisua)
+
+---
+
+---
+name: taustapaketti
+description: Kokoaa artistista taustapaketin uutiskirjettä ja somea varten (perustiedot, muutokset, live-arviot, lyhyet nostot, lähteet). Käytä, kun käyttäjä pyytää taustapakettia, biota tai taustatietoja artistista tai keikkalistalta valitusta keikasta.
+---
+
+# Taustapaketti
+
+Käyttäjä valitsee keikkalistalta 2–10 keikkaa ja kirjoittaa niistä sisältöä.
+Paketti on **muistiinpano käyttäjälle**, ei julkaistava teksti: lopullinen
+analyysi ja tutkimus jäävät käyttäjälle. Esimerkki hyväksytystä tasosta:
+`taustat/nubiyan-twist.md`.
+
+## Työvaihe
+
+1. **Keikan tiedot omasta datasta**: hae keikka keikkalista.fi:n datasta
+   (`keikkahaku.py`: `jsonld_keikat`, `lisatiedot`): aika, venue, hinta,
+   loppuunmyynti, järjestäjän kuvaus.
+2. **Tunnista oikea artisti** MusicBrainzista (`musicbrainz.org/ws/2/artist/?query=...&fmt=json`,
+   sitten `?inc=url-rels+artist-rels+release-groups`): kotipaikka, jäsenet,
+   albumit, viralliset linkit. Varo samannimisiä artisteja.
+   MusicBrainz ja Commonsin API rajoittavat tahtia: pidä pyyntöjen välissä
+   vähintään 1 s tauko (`sleep 1`). Käytä kuvaavaa User-Agentia
+   (`keikkahaku-taustatutkimus/1.0 (https://github.com/korpie-maker/keikkahaku)`):
+   Wikimedia estää tunnistamattomat haut. Jos Commonsin API vastaa "too many
+   requests", käytä HTML-sivuja (ks. `.claude/skills/nosto/SKILL.md`).
+   Kuvista tarkista myös, esittääkö kuva **nykyistä kokoonpanoa**.
+3. **Perustiedot**: Wikipedia (fi/en/sv, `action=raw`), virallinen sivu.
+4. **Live-arviot**: tavoite 4–6 luettua arviota (synteesiä varten). Hae
+   verkosta "<artisti> live review", "how good is <artisti> live" ja suomeksi
+   "<artisti> keikka-arvio". Painota tuoreita arvioita (nykyinen kiertue ja
+   kokoonpano). Lue arviot itse, älä luota hakutulosten tiivistelmiin.
+5. **Settilistat**: älä avaa setlist.fm:ää (estää aina). Kokoa settitiedot
+   live-arvioista; setlist.fm:n hakutuloksen tiivistelmän saa käyttää ⚠️-merkinnällä.
+6. **Kuvat** (vain linkit, ei latauksia): etsi **käytettäviä** kuvia, joiden
+   käyttöehto löytyy lähteestä.
+   - **1 pystykuva** (some, mobiili edellä) ja **1 vaakakuva** (saitti)
+     riittää; enemmän vain, jos löytyy helposti. Pystykuvat ensin. Jos
+     sopivia ei löydy, kirjaa se (geneeristen kuvien pooli on ratkaisematta).
+   - **Livekuvat ensin**, staattiset promokuvat vain, jos käytettäviä
+     livekuvia ei löydy. Tuoreet ennen vanhoja (nykyinen kokoonpano).
+   - Lähteet tässä järjestyksessä:
+     - Wikimedia Commons (livekuvia usein; lisenssi, tekijä ja koko
+       tiedostosivulta; hae myös artistin kategoria "Category:<artisti>")
+     - keikkamyyntiagentuurin tai levy-yhtiön kuvapankki / press-sivu
+       (esim. Fullsteam Media), venuen tai promoottorin lehdistösivu
+   - Selvitä kuvan koko ja suunta (leveys × korkeus): pysty = korkeus >
+     leveys. Jos käytettäviä pystykuvia ei ole, mainitse vaakakuva, josta voi
+     rajata pystykuvan, ja kerro, salliiko lisenssi muokkauksen (CC BY ja CC
+     BY-SA sallivat; lehdistökuvien ehdot vaihtelevat).
+
+## Paketin rakenne (tiedosto `taustat/<artisti>.md`)
+
+1. **Keikka**: aika, paikka, loppuunmyynti ja sen lähde
+2. **Nostoehdotukset**: 2–3 lyhyttä (1–2 lausetta), sisältöön sopivaa kulmaa
+3. **Perustiedot**: taulukko, jossa jokaisella rivillä lähde
+4. **Muutokset ja erityispiirteet**: kokoonpano- ja solistivaihdokset, tauot,
+   suunnanmuutokset, poikkeukselliset taustat. Käyttäjä pitää näitä erityisen
+   arvokkaina tutkimuksen lähtökohtina.
+5. **Levytykset**
+6. **Livenä lyhyesti** (käyttäjän toive 10.12.2026, malli Googlen
+   AI-yhteenvedosta): tiivis synteesi kaikista luetuista live-arvioista,
+   ennen yksittäisiä arvioita:
+   - **Yhden lauseen tuomio**: millainen keikka on (esim. "energinen,
+     tanssittava ja yleisöä mukaan vetävä isoa kokoonpanoa").
+   - **Mikä erottuu livenä**: 3 kohtaa, kukin yhdellä lauseella, ja perässä
+     lähteet ja **kuinka moni arvio mainitsee** (esim. "4/5 arviota").
+     Mitä useampi arvio, sitä vahvempi kohta.
+   - **Kenelle** (1 lause) ja **varaus** (1 lause, esim. "jamit venyvät,
+     studioversioita ei kuulla sellaisenaan"). Varaus vain, jos arvioissa on.
+   - **Ajantasaisuus**: jos kokoonpano on muuttunut, kerro, mitkä arviot
+     ovat nykyisestä kokoonpanosta. Vanhan kokoonpanon arvioiden teemoja
+     (esim. entisen solistin ääni) ei esitetä nykyhetken tietona.
+   - **Katso livenä**: 1 linkki tuoreeseen livevideoon (artistin tai
+     festivaalin virallinen kanava), vuosi mukaan.
+   Synteesi tehdään itse luetuista arvioista (✅). Hakukoneen tai tekoälyn
+   valmis yhteenveto kelpaa vain vihjeeksi lähteistä, ei lähteeksi.
+7. **Live-esiintyjänä**: arviot (julkaisu, paikka, päivämäärä, lyhyet sitaatit)
+   ja toistuvat teemat, myös kriittiset huomiot
+8. **Kuvat**: vain käytettävät kuvat, kaksi taulukkoa: **Pysty** ja **Vaaka**.
+   Sarakkeet: kuva (linkki), live/promo, vuosi, koko, kuvaaja ja vaadittu
+   merkintä (esim. "Kuva: Aki Roukala" tai "CC BY 4.0 / tekijä"), käyttöehto
+   ja rajaukset (esim. vain toimituksellinen käyttö, ei mainontaan).
+   Jos tavoitemäärä ei täyty, sano se. Lupaa vaativat tai epäselvät kuvat eivät
+   kuulu taulukkoon: mainitse ne yhdellä rivillä vinkkinä ("lupa kysyttävä:
+   <lähde/kuvaaja>"), älä linkitä.
+9. **Mitä ei saatu**: estetyt tai puuttuvat lähteet
+10. **Lähteet** linkkeinä
+
+## Säännöt
+
+- Merkitse jokainen tieto: ✅ tarkistettu lähteestä · ⚠️ vain hakutuloksen
+  tiivistelmä tai epävarma. Älä keksi mitään. Jos tietoa ei saatu, sano se.
+- Sitaatit lyhyitä (alle ~25 sanaa) ja lähteellä merkittyjä. Ei kopioitua tekstiä.
+- Merkitse ristiriidat lähteiden välillä.
+- Kirjoita suomeksi, tiiviisti.
+- Kuvista vain linkit: älä lataa kuvia repoon. Listaa kuva vain, jos
+  käyttöehto löytyy lähteestä. Ei fanikuvia, kuvapalveluita, somejulkaisuja,
+  medioiden omia kuvia eikä keikkalista.fi:n kuvia. Huomaa: lehdistökuvan ehdot rajaavat
+  usein käytön toimitukselliseen sisältöön, ei mainontaan; kirjaa rajaus.
+- **Suljetut lähteet** (todettu 6 paketin perusteella 10.12.2026, estävät
+  joka kerta): **älä yritä avata** setlist.fm, Bandcamp (myös Bandcamp
+  Daily), AllMusic, Songkick, lipunmyyjiä (Ticketmaster, lippu.fi, Tiketti:
+  lipputiedot hoitaa loppuunmyynti-agentti) eikä maksumuurilehtiä (Kaleva,
+  HS, SvD, DN, Aquarium Drunkard). Niiden hakutuloksen tiivistelmää saa
+  käyttää ⚠️-merkinnällä. Ei tarvitse luetella "Mitä ei saatu" -kohdassa.
+- Jos muu sivu estää (403, 406, Cloudflare, jonotus), älä yritä uudelleen
+  äläkä kierrä: siirry seuraavaan lähteeseen ja kirjaa esto "Mitä ei saatu"
+  -kohtaan. Uusia toistuvia estoja lisätään yllä olevaan listaan.

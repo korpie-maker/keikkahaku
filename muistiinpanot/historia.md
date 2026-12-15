@@ -7,6 +7,47 @@ Koko CLAUDE.md ennen tiivistystä: git-commit `7dc427c`.
 
 Ylläpito: istunnon lopussa uusi päivä lisätään ylimmäksi.
 
+## 15.12.2026
+
+- **Alustavertailu** (käyttäjän referenssit): Concerts Enthusiast (Wix,
+  tulot kaupasta ja yhteistöistä), festandtours (WordPress, lippujen
+  affiliate-linkit Awinin kautta, AdSense, maksetut nostot), Gigs and Tours
+  (See Ticketsin lipunmyyntisivu, ei sisältötoimija). Johtopäätös: oma
+  saitti riittää meidän tulomuodoillemme, uutiskirjepalvelu on erillinen ja
+  vaihdettavissa. Käyttäjä: alustaa ei ole lukittu lopullisesti.
+- **Lippujen affiliate**: Suomen kattaa vain Ticketmasterin ohjelma
+  (Impact; palkkio vahvistamatta, välittäjien luvut 2–8,5 %). Tiketillä ja
+  Lippu.fi:llä ei ohjelmaa, See Tickets brittipainotteinen. Esimerkkilasku
+  n. 24 €/kk (20 lippua × 60 € × 2 %). Bonus: affiliate-kumppani saa käyttää
+  Ticketmasterin tapahtumadataa. Käyttäjä jätti asian hyllylle.
+- **Julkisen keikkalistan vaihtoehdot**: (a) lupa keikkalista.fi:ltä,
+  (b) oma keräys venueilta, (c) lipunmyyjien data, (d) kuratoitu lista,
+  faktat venuelta. Mittaukset: 164 venueta, 40 kattaa 82 %, kiinnostavia
+  25–35; Korjaamolla, Kulttuuritalolla ja Tavara-asemalla valmis
+  tapahtumarajapinta; b:n rakentaminen 3–5 istuntoa, ylläpito 1–2 h/kk,
+  pienet baarit (vain some) puuttuisivat. Valittiin d.
+- **Informaatioarkkitehtuuri lukittiin** käyttäjän kaavion pohjalta
+  (löytäminen → kuratointi → verifiointi → Keikkatutka A / Top Picks B).
+  Claude ehdotti ensin tapahtuman ja noston yhdistämistä, mutta kaavio
+  osoitti erottelun tarpeen (rivejä paljon, kortteja vähän); ehdotus
+  peruttiin. Uutiskirjeeseen "muut poiminnat" tasolta A.
+- **Von Hertzen Brothers -testi**: taustapaketti 6,9 min, lipputilanne
+  1,5 min, koko ketju n. 10 min; kortti valmis käyttäjän kuvauksella.
+  "Miksi nyt" -rivi muutettiin vapaaehtoiseksi. Käyttäjä huomasi, että
+  vuoden viimeinen keikka on Tampereella 19.12. (Olympia, Lippu.fi) eikä
+  keikkalista.fi tunne sitä; Turun 12.12. Logomo oli listallamme. Menneitä
+  keikkoja ei etsitä historiadatasta (käyttäjä).
+- **Kiertuenosto**: käyttäjän havainto, että koko neljän keikan
+  Rarities-kiertue olisi ollut arvokkaampi uutisoida kokonaisuutena.
+  Logiikka tukee tätä (yksi kortti, useita tapahtumarivejä).
+- **Tiketin värimerkit** vahvistettu: vihreä = hyvä tilanne, oranssi =
+  hupenevat, punainen = vähissä.
+- **Ajankäyttöanalyysi** (4 mittausta): kirjoittaminen vie noin kolmanneksen,
+  joka kolmas haku oli turha (VHB 17/51), VHB-paketti 187 riviä, josta
+  korttiin tarvittiin noin viidesosa. Käyttäjän päätös: paketti tiivistetään
+  nostokortin tarpeisiin, laaja versio arkistoon; hakujen katkaisu ja
+  viralliset linkit ensin artistin omalta sivulta.
+
 ## 14.12.2026
 
 - **Uutuuslista tarkistettu**: 11.12. korjaus toimii. Uusia julkistuksia

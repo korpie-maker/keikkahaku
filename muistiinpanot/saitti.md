@@ -30,9 +30,67 @@ verkkosivut ja GitHub julkaisee ne. Sama periaate kuin nykyisessä
 keikkalistassa. Ainoa kulu on verkko-osoite. Ghostiin voidaan siirtyä
 myöhemmin, jos toiminta alkaa tuottaa.
 
+**Alusta ei ole lopullisesti lukittu** (käyttäjä 15.12.). Vertailukohdat
+15.12.: Concerts Enthusiast (Wix, tulot verkkokaupasta ja yhteistöistä),
+festandtours (WordPress, tulot lippujen affiliate-linkeistä, AdSense ja
+maksetut nostot), Gigs and Tours (See Ticketsin lipunmyyntisivu, ei
+sisältötoimija). Johtopäätös: oma saitti riittää meidän tulomuodoillemme;
+uutiskirjepalvelu on erillinen ja vaihdettavissa (ehdolla MailerLite,
+beehiiv, Kit; ilmaisrajat tarkistetaan valintahetkellä).
+
 Hylätyt vaihtoehdot: Ghost (n. 15–30 €/kk liian kallis tässä vaiheessa),
 Substack (brändi jää palvelun alle), Framer (oma osoite maksullinen,
 sisältö ei kulje automaattisesti), Astro (uusi tekniikka ilman hyötyä).
+
+## Informaatioarkkitehtuuri (lukittu 15.12.2026)
+
+Yksi sisältö, useampi julkaisumuoto. Nimet (Keikkatutka, Top Picks)
+ovat suuntaa antavia; ne päätetään brändityössä. Logiikkaan voidaan
+palata, jos tarve ilmenee.
+
+```
+01 Löytäminen      Sisäinen tutka (keikkalista.fi, festivaalilista, /ehdota)
+        ↓
+02 Kuratointi      Käyttäjä: ohita / A / B (+ 1–3 lauseen kommentti)
+        ↓
+03 Verifiointi     Kone: alkuperäislähde, linkki, viikoittainen tarkistus
+        ↓
+   Oma tapahtumatieto (tapahtumarivit)
+        ↓
+   A Keikkatutka ─────────────► saitti + uutiskirjeen "muut poiminnat"
+        ↓ (osa nousee)
+   B Top Picks (nostokortti) ──► saitti + uutiskirjeen pääosa + some
+```
+
+- **Löytäminen ja julkaisu erotettu**: sisäinen tutka saa käyttää kaikkia
+  sallittuja lähteitä; julkiseksi tulee vain alkuperäislähteestä
+  (venue, artisti, järjestäjä; myös Facebook-tapahtuma linkkinä)
+  tarkistettu tieto. Keikkalista.fi pysyy vain sisäisenä.
+- **Kuratointi on yksi kolmiportainen päätös per keikka**: ohita →
+  Keikkatutkalle (A) → Top Pick (B). B on aina myös A:ssa.
+  Käyttäjän työ: A = pelkkä merkintä, B = merkintä + kommentti.
+- **Verifiointi on koneen ja Clauden työ**: päivä, artisti ja paikka
+  tarkistetaan, linkki tallennetaan. Jos tarkistus ei onnistu, keikka
+  odottaa eikä mene julki. Tallennetut linkit tarkistetaan viikoittain
+  (peruutukset, siirrot, loppuunmyynti); muutoksista ilmoitus, menneet
+  poistuvat itsestään.
+- **Tapahtumarivi ja nostokortti ovat eri asioita**: rivi on kevyt
+  (artisti, aika, paikka, linkki, tila), kortti viittaa riviin
+  tunnuksella eikä toista sen tietoja.
+- **Festivaalit kulkevat samaa reittiä** (A: festivaali, päivät, paikka,
+  linkki; B: festivaalinosto).
+- **Uutiskirje**: pääosa Top Picks, perässä automaattinen "muut poiminnat"
+  tasolta A.
+
+Taustaa päätökselle (15.12.): julkisen kattavan kalenterin vaihtoehdot
+arvioitiin. (a) Lupa keikkalista.fi:ltä: yhden kilpailijan varassa.
+(b) Oma keräys venueilta: kiinnostavia venueita 25–35, rakentaminen 3–5
+työistuntoa, ylläpito n. 1–2 h/kk, pienet baarit (vain some) puuttuisivat.
+Korjaamolla, Kulttuuritalolla ja Tavara-asemalla on valmis
+tapahtumarajapinta. (c) Lipunmyyjien data: Ticketmasterin rajapinta
+affiliate-kumppaneille, Tiketin kanssa neuvoteltava. (d) Kuratoitu lista,
+faktat venuelta: valittiin. b ja c myöhemmin kevyesti, jos kattava
+kalenteri osoittautuu tarpeelliseksi.
 
 ## Kolme osaa
 
@@ -55,8 +113,9 @@ ja keikkalista.fi:n data eivät koskaan päädy sinne.
   (pois saitilta, säilyy repossa). Käyttäjä vaihtaa tilan itse. Skripti ei
   koskaan muuta kortteja.
 - **Tunnus** pysyy, vaikka otsikko muuttuu, joten linkit eivät rikkoudu.
-- **Tapahtuma ja nosto ovat eri asioita**: samasta festivaalista voi tulla
-  useita nostoja. Nosto viittaa tapahtumaan tunnuksella.
+- **Tapahtuma ja nosto ovat eri asioita**: tapahtumarivi (taso A) ja
+  nostokortti (taso B). Samasta festivaalista voi tulla useita nostoja.
+  Nosto viittaa tapahtumaan tunnuksella.
 - Saitilla on vain itse tarkistetut ja nostetut tapahtumat, ei koko
   keikkakalenteria (keikkalista.fi:n data on vain sisäiseen käyttöön).
 
@@ -144,7 +203,7 @@ Seurataan tätä istunnosta toiseen. Tila: ✅ tehty, 🔶 kesken, ⬜ tekemätt
 | 3 | Yleisö ja kieli | kyllä | 🔶 Clauden arvaukset esitetty 14.12., vastaus puuttuu |
 | 4 | Sävy ja ääni | kyllä | ⬜ |
 | 5 | Somekanavat (alkuun yksi) | ei | 🔶 Instagram-tunnus varattu |
-| 6 | Monetisaation suunta | ei | ⬜ |
+| 6 | Monetisaation suunta | ei | 🔶 lippuaffiliate selvitetty 15.12., hyllyllä: vain Ticketmaster (Impact) kattaa Suomen, palkkio vahvistamatta; Tiketti ja Lippu.fi ei ohjelmaa |
 
 **B. Rakennetaan yhdessä**
 
@@ -157,7 +216,7 @@ Seurataan tätä istunnosta toiseen. Tila: ✅ tehty, 🔶 kesken, ⬜ tekemätt
 | 11 | Uutiskirjeen kokoaminen (`/uutiskirje`) | ei | ⬜ ensimmäinen kirje käsin |
 | 12 | Someversio kortista | ei | ⬜ |
 | 13 | Kuvat ja visuaalinen ilme (logo, värit) | osittain | ⬜ |
-| 14 | Sisältövaranto: 10–20 julkaisukelpoista korttia | kyllä | 🔶 1 nosto (Nubiyan Twist) |
+| 14 | Sisältövaranto: 10–20 julkaisukelpoista korttia | kyllä | 🔶 2 nostoa (Nubiyan Twist, Von Hertzen Brothers) |
 
 **C. Ennen julkaisua**
 

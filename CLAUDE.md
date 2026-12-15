@@ -36,7 +36,14 @@ lipputilanne ja kevyt taustabio. Uudet julkistukset ovat olennainen osa sisält�
 Brändi: **Keikat, keikat ja festarit** (Instagram `keikatkeikatjafestarit`,
 `keikatkeikatjafestarit.fi` vapaana 14.12., ostamatta). Saitin ja uutiskirjeen
 suunnitelma ja **ensimmäisen julkaisun tehtävälista**: `muistiinpanot/saitti.md`
-(päivitä tilat istunnon lopussa).
+(päivitä tilat istunnon lopussa). Alusta ei ole lopullisesti lukittu.
+
+**Informaatioarkkitehtuuri lukittu 15.12.** (kuvaus `muistiinpanot/saitti.md`):
+löytäminen (sisäinen tutka) → kuratointi (käyttäjä: ohita / A / B) →
+verifiointi alkuperäislähteestä (kone) → taso A Keikkatutka (kuratoitu lista:
+artisti, aika, paikka, linkki) ja taso B Top Picks (nostokortti; saitti,
+uutiskirje, some). Tapahtumarivi ja nostokortti erillään; yksi nosto voi
+kattaa useita rivejä (esim. kiertue). Nimet suuntaa antavia.
 
 ## Keikkahaku
 
@@ -61,6 +68,8 @@ suunnitelma ja **ensimmäisen julkaisun tehtävälista**: `muistiinpanot/saitti.
     havaintopäivän; uusi venue, jolta tulee kerralla ≥ `UUSI_LAHDE_RAJA` (3)
     keikkaa, ei ole julkistus. Loki kertoo tunnistetut tapaukset.
   - `hae_sivu` yrittää verkko- ja 5xx-virheissä uudelleen (10, 30, 90 s).
+  - keikkalista.fi:stä voi puuttua yksittäisiä keikkoja, vaikka venue on
+    mukana (VHB Olympia 19.12., Lippu.fi): tutka ei ole kattava.
 
 ## Komennot, agentit ja taidot
 
@@ -70,12 +79,16 @@ suunnitelma ja **ensimmäisen julkaisun tehtävälista**: `muistiinpanot/saitti.
   alkanut, lipputilannetta ei tarkisteta.
 - `/loppuunmyynti`: lipputilanne uudelleen juuri ennen julkaisua.
   lippu.fi ei vastaa automaattisiin hakuihin; lippuosiot näkyvät komennolla
-  `node tyokalut/nayta_sivu.js <venuen tapahtumasivu>` (Tiketti: vihreä = myynnissä).
+  `node tyokalut/nayta_sivu.js <venuen tapahtumasivu>` (Tiketin värimerkit: vihreä = hyvä tilanne,
+  oranssi = hupenevat, punainen = vähissä; käyttäjä vahvisti 15.12.).
 - Taustapaketti (`taustat/<artisti>.md`, taito `taustapaketti`): muoto
-  hyväksytty (malli `taustat/nubiyan-twist.md`). Muutokset ja erityispiirteet
-  ovat arvokkaimpia. Kesto kirjataan, kokonaisluvut `mittaukset/taustapaketit.md`.
+  hyväksytty (malli `taustat/nubiyan-twist.md`), **tiivis 15.12. alkaen**:
+  painopiste muutoksissa, Livenä lyhyesti -osiossa ja keikan
+  erityispiirteissä; enintään 2 tuloksetonta hakua per aihe; viralliset
+  linkit ensin artistin omalta sivulta. Laaja versio:
+  `muistiinpanot/arkisto/taustapaketti-laaja.md`. Kesto kirjataan, kokonaisluvut `mittaukset/taustapaketit.md`.
 - `/nosto` (taito `nosto`): `nostot/<pvm>-<artisti>.md`; käyttäjä kirjoittaa
-  kuvauksen ja "miksi juuri nyt", muu syntyy taustalla.
+  kuvauksen ("miksi juuri nyt" vapaaehtoinen), muu syntyy taustalla.
 - Festivaalikortti (taito `festivaalikortti`): `festivaalit/<tunnus>.md`.
 - `/ehdota` (taito `ehdota`): 5–10 keikkaa makuprofiilin mukaan + festivaalit
   artistilistan osumien mukaan ("uudet yhteydet"), tulos `ehdotukset/<pvm>.md`.
@@ -139,28 +152,31 @@ nyt; matkustus- ja saavutettavuusosa myöhemmin.
 - Vaihe 0 kesken: yleisö, arvolupaus, kieli, sävy ja validoinnin mittarit.
   Clauden arvaukset esitetty 14.12. (lukija 25–50 v, oma ääni, suomi),
   käyttäjän vastaus puuttuu.
-- Valintojen merkitseminen listalta (tunnisteet, valintaruudut, taulukko)?
+- Valintojen merkitseminen listalta: kolme vaihtoehtoa (ohita / A / B),
+  toteutus korttien tietomallin yhteydessä.
 - Geneeristen keikkakuvien pooli, kun sopivaa artistikuvaa ei löydy: mistä
   kuvat ja millä säännöillä niitä käytetään (`kuvat/tunnelmakuvat.md` tyhjä).
 
 ## Jatkolista (ei järjestystä)
 
 Ensin: vaihe 0 (yleisö ja sävy); nostoja kirjoitetaan rinnakkain saitin
-kanssa (tarvitaan 10–20); `/valitut` Von Hertzen Brothersille, jos ehditään
-ennen Tavastian keikkaa pe 18.12.
+kanssa (tarvitaan 10–20, valmiina 2: Nubiyan Twist, Von Hertzen Brothers).
 Aikasidonnaiset: We Out Here < 500 lippua; Øyan hinnat nousevat joulun
 jälkeen; Pukkelpopin myynti helmikuussa.
 Uutuuslista: seurataan; päiväkohtainen vaihtelu on normaalia.
 
-- Korttien otsakeosa (osa saitin vaihetta 1)
+- Korttien tietomalli ja otsakeosa (osa saitin vaihetta 1): tapahtumarivi +
+  nostokortti, kiertuenosto (yksi kortti, useita rivejä), yhdistetty
+  nostokomento (keikka + kommentti → valmis kortti)
 - Viikkoseuranta (skripti huomaa muutokset, agentti päivittää muuttuneet)
 - Festivaalipaketti (3–5 kärkiartistia + max 10 riveinä, matkustettavuus)
 - Suomen festivaalikortit (ilman kortteja Suomen festivaalit eivät näy
   `/ehdota`-komennon festivaaliosassa)
-- Ajankäytön mittausten analyysi, kun paketteja on muutama
+- Tutkan täydentäminen (Ticketmasterin rajapinta, venuekalenterit) ja
+  kiertuejulkistusten tunnistus (sama artisti, useita kaupunkeja)
+- Lippujen affiliate hyllyllä: vain Ticketmaster (Impact) kattaa Suomen
 - Kuvapankkitiedosto (agentuurit, levy-yhtiöt; Nem Agencyn tunnus pyydettävä)
-- Myöhemmin: sisältösuunnitelma, julkistuskanavat (sähköpostitili,
-  Ticketmaster API, RSS)
+- Myöhemmin: sisältösuunnitelma, julkistuskanavat (sähköpostitili, RSS)
 
 ## Tekniset huomiot
 

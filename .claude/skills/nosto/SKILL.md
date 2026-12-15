@@ -11,6 +11,9 @@ uutiskirje tehdään samasta kortista (kirjoitetaan kerran).
 
 **Työnjako (käyttäjän päätös 10.12.2026):** käyttäjä kirjoittaa vain kaksi
 tekstiä: **tiivis kuvaus** (2–3 lausetta) ja **miksi juuri nyt** (1 lause).
+**"Miksi nyt" ei ole pakollinen** (käyttäjän päätös 15.12.2026): jos
+käyttäjä antaa vain kuvauksen, rivi jätetään kortista ja esikatselusta pois.
+Pyydä kuvausta; mainitse "miksi nyt" vapaaehtoisena lisänä.
 Kaikki muu syntyy taustalla eikä vaadi käyttäjältä mitään. Älä kirjoita
 käyttäjän tekstejä valmiiksi: anna niille vain aineksia.
 
@@ -33,8 +36,8 @@ Mallikortti: `nostot/2026-12-10-nubiyan-twist.md`.
    Juuri ennen julkaisua tilanne päivitetään `/loppuunmyynti`-komennolla.
 4. **Katso livenä**: livevideon linkki paketin "Livenä lyhyesti" -osiosta
    (kiinteä kenttä `video`).
-5. **Spotify**: artistisivun linkki paketin lähteistä tai MusicBrainzin
-   url-rels-tiedoista. Varmista, että sivun otsikko on oikea artisti
+5. **Spotify**: artistisivun linkki paketin lähteistä, artistin omalta
+   sivulta tai MusicBrainzin url-rels-tiedoista. Varmista, että sivun otsikko on oikea artisti
    (samannimiset artistit!). Vain linkki (upotus ei toimi sähköpostissa).
 6. **Kuva**: katso kuvasäännöt alta. Kortissa yksi valittu kuva (tai ei
    kuvaa) + kuvateksti valmiina + tila.

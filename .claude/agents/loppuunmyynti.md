@@ -18,11 +18,10 @@ venue, keikkalista.fi-linkki). Tee jokaiselle näin:
    `node tyokalut/nayta_sivu.js <venuen tapahtumasivu>`
    Se tulostaa näkyvän tekstin (lipputyypit, hinnat, "Loppuunmyyty"-tekstit)
    ja lippujen värimerkit. Tiketin upotetussa lippuosiossa (esim. Tavastia)
-   jokaisen lipputyypin vieressä on piste: `indicator-green` = myynnissä
-   (käyttäjän varmistama 7.12.2026). Muita värejä (esim. keltainen/punainen)
-   ei ole vielä nähty: kirjaa väri sellaisenaan ja tulkitse varoen
-   (keltainen todennäköisesti vähissä, punainen loppu). Jos sivulla on
-   "LISÄÄ KORIIN" ja hinnat, myynti on käynnissä.
+   jokaisen lipputyypin vieressä on piste (käyttäjän varmistama 15.12.2026):
+   **vihreä** = myynnissä, hyvä tilanne · **oranssi** = liput hupenevat ·
+   **punainen** = vähissä. Loppuunmyynti näkyy tekstinä ("Loppuunmyyty").
+   Jos sivulla on "LISÄÄ KORIIN" ja hinnat, myynti on käynnissä.
    Venueiden sivut: Korjaamo (korjaamo.fi), On the Rocks (rocks.fi),
    Tavastia (tavastiaklubi.fi) jne. Etsi keikka venuen ohjelmasivulta.
 3. **Lipunmyyjän sivu**: kokeile samaa apuskriptiä lipunmyyjän sivulle.

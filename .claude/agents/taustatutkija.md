@@ -13,6 +13,10 @@ taustapaketin.
 1. Lue ensin työtapa ja rakenne: `.claude/skills/taustapaketti/SKILL.md`.
    Noudata sitä tarkasti (rakenne, ✅/⚠️-merkinnät, sitaattisäännöt).
    Hyväksytyn tason esimerkki: `taustat/nubiyan-twist.md`.
+   **Paketti on tiivis (15.12.2026)**: painopiste on nostokortin
+   tarpeissa (muutokset, Livenä lyhyesti, tämän keikan erityispiirteet).
+   Enintään kaksi hakua per aihe, jos ne eivät tuota mitään. Viralliset
+   linkit (Spotify ym.) ensin artistin omalta sivulta.
 2. Tiedoston nimi: `taustat/<artisti>.md`, pienillä kirjaimilla, välilyönnit
    viivoiksi, ääkköset säilyvät (esim. `taustat/havukruunu.md`).
    Lämppäreitä ei tutkita, mutta mainitse ne Keikka-kohdassa.
