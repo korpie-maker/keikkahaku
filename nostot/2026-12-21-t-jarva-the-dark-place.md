@@ -13,8 +13,8 @@ lipputilanne: keikka mennyt (testinosto)
 lipputilanne_tarkistettu: ei tarkistettu, keikka on mennyt
 lipputilanne_lahde: oma data (keikat.csv, git-historia), ei loppuunmyyntimerkintää
 spotify: https://open.spotify.com/artist/3124xiqo2dThgkZ1f2VRQQ
-video: https://www.youtube.com/watch?v=VL0kdMJzeYU
-video_kuvaus: Grand Central Blues, musiikkivideo 18.12.2026 (yhtyeen virallinen kanava; virallista livevideota ei ole)
+video: https://www.youtube.com/watch?v=3uImXeXc1WI
+video_kuvaus: Live at Musta Kynnys 29.3.2025, koko keikka (yleisön video, kanava Puntti Siukola; virallista livevideota ei ole, käyttäjä löysi 21.12.)
 kuva_tila: ei kuvaa (käyttäjä hylkäsi Commonsin haastattelukuvan 21.12.)
 taustapaketti: taustat/t-jarva-the-dark-place.md
 valmis: ei
@@ -57,7 +57,7 @@ keikkaa edeltävänä päivänä. Kuuntele: toinen albumi *The Light*
 >
 > Taneli Jarva lauloi 1990-luvulla Sentencedissa. The Dark Place alkoi jouluna 2018 hänen ja kitaristi Sami Hassisen akustisena duona, ja nyt lavalla on kahdeksan soittajaa ja laulajaa kontrabassosta kolmen laulajan kuoroon. Kuudes Linjan keikka oli ilmoitettu julkkareiksi ja kahden setin erikoiskeikaksi, ja uuden Grand Central Blues -videon yhtye julkaisi keikkaa edeltävänä päivänä. Kuuntele: toinen albumi *The Light* (Puuma Records 2026).
 >
-> 📺 [Katso: Grand Central Blues (musiikkivideo)](https://www.youtube.com/watch?v=VL0kdMJzeYU) · 🎧 [Kuuntele Spotifyssa](https://open.spotify.com/artist/3124xiqo2dThgkZ1f2VRQQ)
+> 📺 [Katso livenä: Musta Kynnys 2025 (yleisön video)](https://www.youtube.com/watch?v=3uImXeXc1WI) · 🎧 [Kuuntele Spotifyssa](https://open.spotify.com/artist/3124xiqo2dThgkZ1f2VRQQ)
 > 🎟️ 18 € · [Kuudes Linja](https://kuudeslinja.com/)
 
 ## Ainekset (vain tarkistettuja ✅)

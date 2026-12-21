@@ -41,7 +41,10 @@ kortin kirjoittamista. Faktaosa on konkreettinen ja tiivis (Top Picks
    - ei vielä myynnissä → "Liput myyntiin <pvm klo>"
    Juuri ennen julkaisua tilanne päivitetään `/loppuunmyynti`-komennolla.
 4. **Katso livenä**: livevideon linkki paketin "Livenä lyhyesti" -osiosta
-   (kiinteä kenttä `video`).
+   (kiinteä kenttä `video`). Virallinen livevideo ensin (artisti, festivaali,
+   venue). Jos sellaista ei ole, yleisön video käy, kun laatu riittää
+   antamaan lukijalle käsityksen artistista livenä (käyttäjä 21.12.);
+   merkitse esikatseluun "(yleisön video)" ja `video_kuvaus`-kenttään kanava.
 5. **Spotify**: artistisivun linkki paketin lähteistä, artistin omalta
    sivulta tai MusicBrainzin url-rels-tiedoista. Varmista, että sivun otsikko on oikea artisti
    (samannimiset artistit!). Vain linkki (upotus ei toimi sähköpostissa).
