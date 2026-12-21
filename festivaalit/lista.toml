@@ -443,6 +443,7 @@ kaupunki = "Kiiminki (Oulu)"
 sivu = "https://koitelielaa.fi/"
 lahde = "haku"
 tila = "aktiivinen"
+kori = 2
 huom = "27.–28.8.2027. Löytyi 12.12.2026 haulla: Arppa la 28.8."
 
 [[festivaali]]
@@ -557,6 +558,7 @@ kaupunki = "Turku"
 sivu = "https://rockfest.fi/"
 lahde = "suomi"
 tila = "aktiivinen"
+kori = 2
 
 [[festivaali]]
 tunnus = "nummirock"
