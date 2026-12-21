@@ -72,7 +72,7 @@
 
 **Ajantasaisuus:** Tuonelan arviot 4/2026 ja 6/2026 ovat nykyisestä kokoonpanosta (kuoro mukana). Chaoszine 2021 on duoajalta.
 
-**Katso livenä:** Yhtyeen virallisella kanavalla ei ole livevideoita (vain musiikkivideot). Fanivideo *The Lightin* julkkareilta: ["Can't Let Go" (Live @ G Livelab 9.5.2026)](https://www.youtube.com/watch?v=7-dVVE_OPiI) (kanava "Miksa", ei virallinen; nosto tarvitsee luvan tai linkataan vain). Virallinen vaihtoehto: [musiikkivideo "Grand Central Blues" (18.12.2026)](https://www.youtube.com/watch?v=VL0kdMJzeYU).
+**Katso livenä:** Yhtyeen virallisella kanavalla ei ole livevideoita (vain musiikkivideot). Yleisön kanavilta: ["T.Jarva & Dark Place live at Musta Kynnys 29.3.2025"](https://www.youtube.com/watch?v=3uImXeXc1WI) (kanava Puntti Siukola, koko keikka; käyttäjä löysi 21.12.). Fanivideo *The Lightin* julkkareilta: ["Can't Let Go" (Live @ G Livelab 9.5.2026)](https://www.youtube.com/watch?v=7-dVVE_OPiI) (kanava "Miksa", ei virallinen; nosto tarvitsee luvan tai linkataan vain). Virallinen vaihtoehto: [musiikkivideo "Grand Central Blues" (18.12.2026)](https://www.youtube.com/watch?v=VL0kdMJzeYU).
 
 ## Live-esiintyjänä
 
