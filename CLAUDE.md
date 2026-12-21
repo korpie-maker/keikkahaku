@@ -150,7 +150,12 @@ ilman tekoälyä, raportti `festivaalit/seuranta.md`. Muu Eurooppa ja kori 1
 joka viikko, kori 2 joka toinen viikko. Käyttäjä valitsee raportista,
 Claude päivittää vain ne kortit. Down by the Laituri estää automaattihaun.
 
-**Festarinoston elinkaari** (MVP, lukittu 21.12.): festivaalirivi (A) →
+**Saitin rakenne** (21.12., `muistiinpanot/saitti.md`): Keikat, Suomen
+festarit (festaritutka = kori 1 + 2), Euroopan festariopas (tarkasti
+valikoitu, pysyvä esittelysivu + "Tänä vuonna", ei vuosinostoja; vain
+käyttäjän valitsemat seuratuista), Uutiskirje.
+
+**Festarinoston elinkaari, Suomi** (MVP, lukittu 21.12.): festivaalirivi (A) →
 nosto (B) → merkittävistä muutoksista kortin päivitys + rivi uutiskirjeeseen
 → aikarajat (early birdit) uutiskirjeeseen → uusi nosto vain uudesta
 näkökulmasta → festivaalin jälkeen arkistoon, seuraavalle vuodelle uusi

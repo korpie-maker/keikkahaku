@@ -55,6 +55,13 @@ Ylläpito: istunnon lopussa uusi päivä lisätään ylimmäksi.
   kerralla; lisättiin suoja (yli 12 % muistista kerralla = lähde laajeni) ja
   uuden kaupungin 7 päivän tasaus (lähteen määrät vaihtelevat ajosta
   toiseen, ensimmäinen toteutus merkitsi toisen ajon keikkoja uusiksi).
+- **Saitin rakenne**: käyttäjän sivukartta (Keikat, Suomen festarit,
+  Euroopan festariopas, Uutiskirje) ja osioiden vertailutaulukko. Claude
+  arvioi rakenteen toteutettavaksi kolmella sisältötyypillä ja kuudella
+  sivupohjalla. Tarkennukset hyväksyttiin: raja maan mukaan; festariopas
+  on eri asia kuin seuranta; oppaassa pysyvä esittelysivu ilman
+  vuosinostoja (aiempi vuosikorttimalli koskee vain Suomen festareita);
+  festaritutka = kori 1 + 2.
 - **Rajaukset**: käyttäjä poisti pubit, irish-pubit, bar-nimiset, hostellit
   ja nimeämänsä venuet (Katubaari Axu, Ilona, Oodi, Ruby & Fellas, Tanner,
   Kanneltalo, Manala, Ihku); Bar Loose, Post Bar, Bar Ö, Henry's Music Bar

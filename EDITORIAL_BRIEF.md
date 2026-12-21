@@ -884,7 +884,10 @@ Ensimmäisen vaiheen rajaukset. Nämä ohittavat yllä olevat pitkän aikavälin
 | Keikat | Helsinki, Espoo, Vantaa, Tampere, Turku, Jyväskylä, Kuopio, Lahti, Joensuu ja Pori (laajennettu 21.12.2026). Muut paikkakunnat vain poikkeuksina, jotka perustaja tuo itse. Muiden Pohjoismaiden kaupungit eivät ole mukana. |
 | Keikkahaun rytmi | Maanantai- ja torstaiaamu |
 | Festivaalit | Suomi ja Eurooppa, festivaalilista `festivaalit/lista.toml`. Suomen festivaalit koreissa: kori 1 seurataan viikoittain, kori 2 joka toinen viikko (rytmiä voidaan muuttaa). Muu Eurooppa viikoittain. |
-| Festarinoston elinkaari | Festivaalirivi (taso A) → festarinosto (taso B) → merkittävistä muutoksista julkaistun kortin päivitys ja lyhyt rivi uutiskirjeeseen, ei uutta nostoa → aikarajat (early birdit, hinnannousut) kootaan uutiskirjeeseen → uusi nosto vain uudesta näkökulmasta → festivaalin jälkeen kortti arkistoon, seuraavalle vuodelle uusi kortti. |
+| Saitin rakenne | Kolme osiota: Keikat, Suomen festarit, Euroopan festariopas (+ Uutiskirje). Kuvaus `muistiinpanot/saitti.md`. |
+| Euroopan festariopas | Tarkasti valikoitu, toimituksellinen järjestys, ei Top Picks -tasoa. Pysyvä esittelysivu + "Tänä vuonna" -osio; ei vuosikohtaisia nostoja. Ajankohtaiset uutiskirjeeseen. |
+| Festaritutka | Suomen kori 1 + kori 2 tapahtumapäivän mukaan; Top Picks niiden joukosta. |
+| Festarinoston elinkaari (Suomi) | Festivaalirivi (taso A) → festarinosto (taso B) → merkittävistä muutoksista julkaistun kortin päivitys ja lyhyt rivi uutiskirjeeseen, ei uutta nostoa → aikarajat (early birdit, hinnannousut) kootaan uutiskirjeeseen → uusi nosto vain uudesta näkökulmasta → festivaalin jälkeen kortti arkistoon, seuraavalle vuodelle uusi kortti. |
 | Volyymi viikossa | 3–5 Top Picksiä ja 10–20 Keikkatutkan riviä |
 | Uutiskirje | Kerran viikossa: Top Picks, uudet julkistukset ("uutta tutkalla") ja muut poiminnat Keikkatutkasta |
 | Kieli | Suomi |
