@@ -119,12 +119,49 @@ ja keikkalista.fi:n data eivät koskaan päädy sinne.
 - Saitilla on vain itse tarkistetut ja nostetut tapahtumat, ei koko
   keikkakalenteria (keikkalista.fi:n data on vain sisäiseen käyttöön).
 
-## Sivut alussa
+## Saitin rakenne (MVP, käyttäjän sivukartta ja päätökset 21.12.2026)
 
-Etusivu (uusimmat löydöt, tilauslomake, tulevat suosituksemme,
-festivaalit), keikat, festivaalit, kortin oma sivu, uutiskirjearkisto,
-tietoa, 404-sivu. Kaupunkeja ei kiinnitetä koodiin. Suodattimet lisätään,
-kun sisältöä on tarpeeksi.
+```
+Etusivu (KK&F)
+├── Keikat:               Top Picks · Keikkatutka · nostosivut
+├── Suomen festarit:      Top Picks · Festaritutka · nostosivut
+├── Euroopan festariopas: Uudet löydöt · Kaikki festarit · pysyvät esittelyt
+└── Uutiskirje:           Tilaa · Arkisto
+Footer: Tietoa · Yhteystiedot · Instagram · Tietosuoja
+```
+
+| | Keikat | Suomen festarit | Euroopan festariopas |
+|---|---|---|---|
+| Käyttäjän tarve | Mitä kiinnostavaa on tulossa? | Mille festareille menisin? | Mitä haluaisin joskus kokea? |
+| Sisältölogiikka | Ajankohtainen | Kausittainen | Kumuloituva |
+| Kuratointi | Kaksitasoinen | Kaksitasoinen | Tarkasti valikoitu (ei Top Picks -tasoa) |
+| Järjestys | Tapahtumapäivä | Tapahtumapäivä | Toimituksellinen |
+| Elinkaari | Kuukausia | Festarikausi | Vuosia |
+| Julkaisuperuste | Kiinnostava keikka | Kiinnostava tapahtuma tai ohjelmisto | Esittelemisen arvoinen festivaali |
+| Kattavuus | Melko laaja | Melko laaja | Ei kattavuustavoitetta |
+
+Tarkennukset (hyväksytty 21.12.):
+
+1. **Raja maan mukaan**: Suomen festarit = kotimaa, festariopas = muu Eurooppa.
+2. **Festariopas ≠ seuranta**: seurattavat 37 festivaalia ovat sisäinen
+   tutka; oppaaseen pääsevät vain käyttäjän valitsemat (lista.toml:
+   merkintä "oppaassa" + toimituksellinen järjestysnumero, toteutetaan
+   tietomallin yhteydessä).
+3. **Oppaan elinkaari**: pysyvä esittelysivu on itse suositus; sen sisällä
+   lyhyt "Tänä vuonna" -osio (päivät, lineupin tila, liput), jota
+   päivitetään viikkoseurannan pohjalta. Ei vuosikohtaisia nostokortteja.
+   Euroopan ajankohtaiset (julkistukset, early birdit) uutiskirjeeseen.
+   Suomen festareilla elinkaari ennallaan (rivi → nosto → päivitykset →
+   arkisto, seuraavalle vuodelle uusi kortti).
+4. **Festaritutka = kori 1 + kori 2** (50 festivaalia) tapahtumapäivän
+   mukaan; Top Picks niiden joukosta. Korijako on sisäinen (seurantarytmi).
+
+Toteutus: kolme sisältötyyppiä (tapahtumarivi, nosto, festivaalisivu) ja
+kuusi sivupohjaa (etusivu, listasivu kaikille listoille, nostosivu,
+festivaalisivu, uutiskirjearkisto, tekstisivu). Ei hakua, käyttäjätilejä,
+kommentointia eikä osiokohtaisia erikoisasetteluja. Keikkatutkassa
+kaupunkiotsikot ja hyppylinkit. Etusivu näyttää ensin osion, jossa on
+eniten tuoretta sisältöä (talvella festivaalit, loppukesästä keikat).
 
 Kaksi järjestystä: **uusimmat löydöt** julkaisupäivän mukaan ja **tulevat**
 tapahtumapäivän mukaan. Saitti rakennetaan uudelleen joka aamu, jolloin
