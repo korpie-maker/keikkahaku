@@ -19,6 +19,11 @@ käyttäjän tekstejä valmiiksi: anna niille vain aineksia.
 
 Mallikortti: `nostot/2026-12-10-nubiyan-twist.md`.
 
+**Ääni**: lue `muistiinpanot/aani.md` ennen aineksia. Ainekset ovat
+konkreettisia kiinnekohtia (miltä kuulostaa, mistä aloittaa kuuntelu, mikä
+keikassa on erityistä), eivät laatumääreitä eivätkä käyttäjän puolesta
+keksittyjä mielipiteitä.
+
 ## Vaiheet
 
 1. **Lähtötiedot**: taustapaketti `taustat/<artisti>.md` (jos puuttuu, aja
