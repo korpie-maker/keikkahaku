@@ -59,7 +59,7 @@
 
 ## Livenä lyhyesti
 
-**Tuomio:** Intiimi, tyylikäs ja tumma akustinen ilta, jossa Jarvan baritoni ja kuoro kantavat raskaita aiheita (kuolema, addiktio, ero), mutta välispiikit ovat lämpimiä ja hauskoja. ✅ (4 luettua arviota 2021–2026)
+**Tuomio:** Intiimi, tyylikäs ja tumma akustinen ilta, jossa Jarvan baritoni ja kuoro kantavat raskaita aiheita (kuolema, addiktio, ero), mutta välispiikit ovat lämpimiä ja hauskoja. ✅ (5 luettua arviota 2021–2026)
 
 **Mikä erottuu livenä:**
 1. **Intiimi, ystävien ilta -tunnelma ja tiivis yleisö.** "making the whole crowd feel like long-time friends" (Tuonela 4/2026); yleisö laulaa mukana. *4/4 arviota* (Tuonela 2024, 4/2026, 6/2026; Chaoszine 2021).
@@ -68,13 +68,19 @@
 
 **Kenelle:** Nick Caven, Mark Laneganin, Townes Van Zandtin ja 90-luvun suomimetallin ystäville, jotka kaipaavat istuvaa, tunnelmallista keikkaa.
 
-**Varaus:** Yhtyeen oma tiedote: ei sovi, jos odottaa "dancing and pep talks" (Chaoszine 11/2025). **Lähteiden kapeus:** kolme neljästä arviosta on saman kirjoittajan (Licia Mapelli, Tuonela ja Chaoszine), joka on nähnyt yhtyeen monesti ja on selvästi fani. Riippumatonta toista ääntä ei löytynyt.
+**Varaus:** Yhtyeen oma tiedote: ei sovi, jos odottaa "dancing and pep talks" (Chaoszine 11/2025). **Lähteiden kapeus:** kolme neljästä arviosta on saman kirjoittajan (Licia Mapelli, Tuonela ja Chaoszine), joka on nähnyt yhtyeen monesti ja on selvästi fani. Riippumaton toinen ääni: Soundi 6/2026 (Aki Nuopponen, käyttäjä löysi 21.12.), linja sama.
 
 **Ajantasaisuus:** Tuonelan arviot 4/2026 ja 6/2026 ovat nykyisestä kokoonpanosta (kuoro mukana). Chaoszine 2021 on duoajalta.
 
 **Katso livenä:** Yhtyeen virallisella kanavalla ei ole livevideoita (vain musiikkivideot). Fanivideo *The Lightin* julkkareilta: ["Can't Let Go" (Live @ G Livelab 9.5.2026)](https://www.youtube.com/watch?v=7-dVVE_OPiI) (kanava "Miksa", ei virallinen; nosto tarvitsee luvan tai linkataan vain). Virallinen vaihtoehto: [musiikkivideo "Grand Central Blues" (18.12.2026)](https://www.youtube.com/watch?v=VL0kdMJzeYU).
 
 ## Live-esiintyjänä
+
+**Soundi, G Livelab, Tampere 30.5.2026** ✅ (Aki Nuopponen, 8.6.2026, luettu; [raportti](https://www.soundi.fi/keikat/vangitseva-esitys-t-jarva-the-dark-place-tampereella-raportti-ja-kuvat/); löytyi käyttäjältä, taustatutkija ei löytänyt)
+- Alkoi duona (Townes Van Zandt -covereita), sitten rummut, pystybasso ja Riina Rinkinen; muutamassa kappaleessa Pekko Käppi sahalla. Noin 20 kappaletta. Ei koko kuoroa.
+- "Jarvan syvä ääni ja kaksikon soitto piti kiinni pienten nyanssien merkityksistä"; "Kaiken keskiössä olivat BIISIT ja SANAT." Kokonaisuus "hienovarainen, mutta vangitseva".
+- Välispiikeissä itseironiaa ja mustaa huumoria; yleisössä vanhoja Sentenced- ja The Black League -faneja. Ei kritiikkiä.
+- Kuvat Jaana Martinkauppi, ei lisenssitietoa (ei käyttöön ilman lupaa).
 
 **Tuonela, G Livelab, Helsinki 9.5.2026** ✅ (Licia Mapelli, 1.6.2026, luettu; *The Light* -julkkarit)
 - Kaksi settiä + 20 min tauko; duo aloitti Townes Van Zandtin covereilla, sitten koko yhtye. Vieraana Poison Whiskyn rumpali Christian Schäfer (perkussiot). Pöydät myytiin loppuun.
