@@ -7,6 +7,28 @@ Koko CLAUDE.md ennen tiivistystä: git-commit `7dc427c`.
 
 Ylläpito: istunnon lopussa uusi päivä lisätään ylimmäksi.
 
+## 21.12.2026 (ilta): ensimmäinen testinosto
+
+- **Testinosto T.Jarva & The Dark Place** (Kuudes Linja 19.12., keikka jo
+  mennyt): taustapaketti `taustat/t-jarva-the-dark-place.md`, kortti
+  `nostot/2026-12-21-t-jarva-the-dark-place.md`, valmis. Käyttäjä muokkasi
+  myös Clauden faktaosaa: poisti epävarman julkkari-lauseen (mitä
+  julkaistiin, jäi auki) ja kuuntelusuosituksen. Suunta jatkoon: lyhyempi
+  faktaosa ilman epävarmoja kohtia.
+- **Kuva hylättiin**: Commonsin ainoa kuva oli haastattelukuva, ei live.
+  Kortti ilman kuvaa.
+- **Taustatutkijan aukot**: käyttäjä löysi helposti Soundin keikka-arvion
+  ja yleisön livevideon, joita agentti ei löytänyt (agentin neljästä
+  arviosta kolme oli saman englanninkielisen fanikirjoittajan). Ohjeisiin:
+  kotimaisilla artisteilla kotimaiset mediat ensin (Soundi, Rumba,
+  Kaaoszine), ulkomaiset vasta, jos nämä eivät osu; livevideoita haetaan
+  myös yleisön kanavilta.
+- **Livevideolinjaus** (käyttäjä): virallinen live ensin; yleisön video
+  käy, jos laatu riittää antamaan lukijalle käsityksen artistista livenä.
+  Kirjattu `/nosto`-taitoon.
+- Taustapaketin kesto 9 min; hitain vaihe oli mennyt keikka (tapahtumasivut
+  poistuneet, tiedot oman datan git-historiasta).
+
 ## 21.12.2026
 
 - **Vaihe 0 valmis: `EDITORIAL_BRIEF.md` v0.1.** Käyttäjä määritteli

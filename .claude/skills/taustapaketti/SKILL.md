@@ -50,6 +50,11 @@ mitään (esim. tuoreet arviot, kiertuepäivät). Kirjaa puute "Mitä ei saatu"
    verkosta "<artisti> live review", "how good is <artisti> live" ja suomeksi
    "<artisti> keikka-arvio". Painota tuoreita arvioita (nykyinen kiertue ja
    kokoonpano). Lue arviot itse, älä luota hakutulosten tiivistelmiin.
+   **Suomalaiset artistit (käyttäjän linjaus 21.12.)**: hae **ensin**
+   kotimaisista musiikkimedioista ("<artisti> keikkaraportti",
+   `site:soundi.fi`, `site:rumba.fi`, `site:kaaoszine.fi`); ulkomaisia
+   medioita vasta, jos kotimaiset eivät osu. Jos useampi arvio on saman
+   kirjoittajan, etsi vielä yksi riippumaton ääni.
 5. **Settilistat**: älä avaa setlist.fm:ää (estää aina). Kokoa settitiedot
    live-arvioista; setlist.fm:n hakutuloksen tiivistelmän saa käyttää ⚠️-merkinnällä.
 6. **Kuvat** (vain linkit, ei latauksia): etsi **käytettäviä** kuvia, joiden
@@ -97,7 +102,10 @@ mitään (esim. tuoreet arviot, kiertuepäivät). Kirjaa puute "Mitä ei saatu"
      ovat nykyisestä kokoonpanosta. Vanhan kokoonpanon arvioiden teemoja
      (esim. entisen solistin ääni) ei esitetä nykyhetken tietona.
    - **Katso livenä**: 1 linkki tuoreeseen livevideoon (artistin tai
-     festivaalin virallinen kanava), vuosi mukaan.
+     festivaalin virallinen kanava), vuosi mukaan. Hae YouTubesta myös
+     "<artisti> live" ja "<artisti> live <venue/kaupunki>"; pienillä
+     kotimaisilla artisteilla livevideot ovat usein yleisön kanavilla.
+     Listaa 1–2 tuoreinta kanavan nimen kanssa, vaikka virallista ei olisi.
    Synteesi tehdään itse luetuista arvioista (✅). Hakukoneen tai tekoälyn
    valmis yhteenveto kelpaa vain vihjeeksi lähteistä, ei lähteeksi.
 7. **Live-esiintyjänä**: luetut arviot lyhyesti, enintään 2–3 riviä per
