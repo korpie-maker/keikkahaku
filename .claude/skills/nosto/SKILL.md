@@ -1,6 +1,6 @@
 ---
 name: nosto
-description: Tekee valitusta keikasta nostokortin (nostot/<pvm>-<artisti>.md) saitille ja uutiskirjeeseen. Kiinteät kentät (keikka, liput, Spotify, kuva) syntyvät automaattisesti; käyttäjä kirjoittaa vain tiiviin kuvauksen ja "miksi juuri nyt". Käytä, kun käyttäjä kirjoittaa /nosto tai pyytää nostokorttia.
+description: Tekee valitusta keikasta nostokortin (nostot/<pvm>-<artisti>.md) saitille ja uutiskirjeeseen. Kiinteät kentät (keikka, liput, Spotify, kuva) syntyvät automaattisesti; käyttäjä antaa vain 1–3 lauseen kommentin, Claude kirjoittaa erillisen faktaosan. Käytä, kun käyttäjä kirjoittaa /nosto tai pyytää nostokorttia.
 disable-model-invocation: true
 ---
 
@@ -9,20 +9,21 @@ disable-model-invocation: true
 Nostokortti on yhden top pick -keikan julkaisuvalmis tiedosto. Saitti ja
 uutiskirje tehdään samasta kortista (kirjoitetaan kerran).
 
-**Työnjako (käyttäjän päätös 10.12.2026):** käyttäjä kirjoittaa vain kaksi
-tekstiä: **tiivis kuvaus** (2–3 lausetta) ja **miksi juuri nyt** (1 lause).
-**"Miksi nyt" ei ole pakollinen** (käyttäjän päätös 15.12.2026): jos
-käyttäjä antaa vain kuvauksen, rivi jätetään kortista ja esikatselusta pois.
-Pyydä kuvausta; mainitse "miksi nyt" vapaaehtoisena lisänä.
-Kaikki muu syntyy taustalla eikä vaadi käyttäjältä mitään. Älä kirjoita
-käyttäjän tekstejä valmiiksi: anna niille vain aineksia.
+**Työnjako (EDITORIAL_BRIEF.md, MVP 21.12.2026):** käyttäjä kirjoittaa tai
+sanelee **1–3 lauseen kommentin** omasta kiinnostuksestaan. Claude tekee
+taustatyön, varmentaa faktat ja muodostaa kortin. Kortissa pidetään
+**erillään** käyttäjän kommentti ja Clauden **faktaosa** (mistä on kyse,
+mikä kiinnostaa, kuuntelusuositus), jotta näkyy, kumpi on kumpaa.
+Clauden muokkaukset kommenttiin (selkeytys, kirjoitusvirheet) näytetään
+esikatselussa. Säännöt: EDITORIAL_BRIEF.md luku 9.6 (ei keksittyjä
+kokemuksia eikä mielipiteitä; epäselvästä kommentista kysytään).
+"Miksi nyt" ei ole erillinen pakollinen kenttä.
 
 Mallikortti: `nostot/2026-12-10-nubiyan-twist.md`.
 
-**Ääni**: lue `muistiinpanot/konsepti.md` (luvut 8–9) ennen aineksia. Ainekset ovat
-konkreettisia kiinnekohtia (miltä kuulostaa, mistä aloittaa kuuntelu, mikä
-keikassa on erityistä), eivät laatumääreitä eivätkä käyttäjän puolesta
-keksittyjä mielipiteitä.
+**Ääni**: lue `EDITORIAL_BRIEF.md` (luvut 8–9 ja MVP-päätökset) ennen
+kortin kirjoittamista. Faktaosa on konkreettinen ja tiivis (Top Picks
+-rekisteri ilman minä-muotoa), ei laatumääreitä eikä luvun 8.11 fraaseja.
 
 ## Vaiheet
 
@@ -46,16 +47,19 @@ keksittyjä mielipiteitä.
    (samannimiset artistit!). Vain linkki (upotus ei toimi sähköpostissa).
 6. **Kuva**: katso kuvasäännöt alta. Kortissa yksi valittu kuva (tai ei
    kuvaa) + kuvateksti valmiina + tila.
-7. **Ainekset käyttäjän teksteille**: paketin "Livenä lyhyesti" -tuomio ja
-   vahvimmat kohdat (eniten arvioissa mainitut) ensin, sitten 3–6 lyhyttä ✅-faktaa paketista,
-   jotka sopivat kuvaukseen tai "miksi nyt" -perusteluun (muutokset,
-   ensimmäinen keikka, uusi levy, juhlakiertue, viimeinen keikka...).
-   Käytä valintaperustetta `data/valinnat.csv`:stä vihjeenä siitä, mikä
-   käyttäjää kiinnostaa. ⚠️-tietoja ei aineksiin.
-8. Kirjoita kortti tiedostoon `nostot/<tämä päivä>-<artisti>.md` mallin
-   mukaan, commit + push työhaaraan, ja näytä käyttäjälle esikatselu +
-   pyydä kaksi tekstiä. Kun käyttäjä antaa ne, lisää ne korttiin
-   sellaisenaan (korjaa vain kirjoitusvirheet) ja aseta `valmis: kyllä`.
+7. **Kommentti**: pyydä käyttäjältä 1–3 lauseen kommentti (jos sitä ei ole
+   jo annettu). Tueksi näytä lyhyesti paketin "Livenä lyhyesti" -tuomio ja
+   2–4 ✅-faktaa. Valintaperuste `data/valinnat.csv`:ssä on vihje
+   kiinnostuksesta, ei kommentti. ⚠️-tietoja ei käytetä.
+8. **Faktaosa**: Claude kirjoittaa 1–3 lausetta: mistä on kyse, mikä
+   keikassa on kiinnostavaa (✅-faktat), ja kuuntelusuositus (levy tai
+   kappale), jos paketissa on peruste. Ei minä-muotoa, ei mielipiteitä.
+9. Kirjoita kortti tiedostoon `nostot/<tämä päivä>-<artisti>.md`: osiot
+   **Kommentti** (käyttäjän teksti, Clauden muokkaukset merkittynä
+   esikatseluun) ja **Faktaosa**, sitten esikatselu. Commit + push
+   työhaaraan, näytä esikatselu. Kun käyttäjä hyväksyy, aseta
+   `valmis: kyllä`. Hyväksytyt kortit ovat ehdokkaita
+   EDITORIAL_BRIEF.md:n lukuun 10 (referenssit), käyttäjä päättää.
 
 ## Kuvasäännöt
 
