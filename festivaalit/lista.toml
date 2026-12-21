@@ -6,6 +6,12 @@
 # lahde:  kayttaja = käyttäjän oma valinta, ehdotus = Clauden ehdotus
 #         (käyttäjä hyväksyy), suomi = suomalainen festivaali (kaikki mukaan),
 #         haku = löytyi artistihaulla (artistit, joita käyttäjän festivaaleilla on)
+#         festarihaku = festarihaku.fi:n listalta, käyttäjä luokitteli 21.12.2026
+# kori:   (Suomen festivaalit, käyttäjän luokittelu 21.12.2026)
+#         1 = kiinnostavimmat: viikkoseuranta + festivaalirivi
+#         2 = kakkoskori: listalla, ei viikkoseurantaa
+#         puuttuu = luokittelematta
+#         Unohdetut (kori 3) eivät ole listalla.
 # tila:   aktiivinen = seurataan; tarkistettava = olemassaolo/sivu varmistamatta
 
 # --- Käyttäjän valinnat (Eurooppa) ---
@@ -372,6 +378,7 @@ kaupunki = "Helsinki"
 sivu = "https://www.flowfestival.com/"
 lahde = "kayttaja"
 tila = "aktiivinen"
+kori = 1
 
 [[festivaali]]
 tunnus = "solstice"
@@ -401,6 +408,7 @@ kaupunki = "Tampere (Pyynikki)"
 sivu = "https://festivaalifestivaali.fi/"
 lahde = "kayttaja"
 tila = "aktiivinen"
+kori = 1
 huom = "20.–21.8.2027. Kotimainen lineup julki 12.12.2026: Aaro630, Arppa 8-pack, Emma & Matilda, F, Helmi Marleena, Litku Klemetti, OLGA, Pariisin Kevät, Pehmoaino, Saimaa."
 
 [[festivaali]]
@@ -441,6 +449,7 @@ kaupunki = "Helsinki"
 sivu = "https://tuska.fi/"
 lahde = "suomi"
 tila = "aktiivinen"
+kori = 1
 
 [[festivaali]]
 tunnus = "ruisrock"
@@ -450,6 +459,7 @@ kaupunki = "Turku"
 sivu = "https://ruisrock.fi/"
 lahde = "suomi"
 tila = "aktiivinen"
+kori = 1
 
 [[festivaali]]
 tunnus = "provinssi"
@@ -459,6 +469,7 @@ kaupunki = "Seinäjoki"
 sivu = "https://www.provinssi.fi/"
 lahde = "suomi"
 tila = "aktiivinen"
+kori = 1
 
 [[festivaali]]
 tunnus = "ilosaarirock"
@@ -468,6 +479,7 @@ kaupunki = "Joensuu"
 sivu = "https://ilosaarirock.fi/"
 lahde = "suomi"
 tila = "aktiivinen"
+kori = 1
 
 [[festivaali]]
 tunnus = "qstock"
@@ -477,6 +489,7 @@ kaupunki = "Oulu"
 sivu = "https://qstock.fi/"
 lahde = "suomi"
 tila = "aktiivinen"
+kori = 2
 
 [[festivaali]]
 tunnus = "blockfest"
@@ -486,6 +499,7 @@ kaupunki = "Tampere"
 sivu = "https://www.blockfest.fi/"
 lahde = "suomi"
 tila = "aktiivinen"
+kori = 1
 huom = "Sivulla vielä 2026, 2027 päiviä ei julkaistu 10.12.2026."
 
 [[festivaali]]
@@ -496,6 +510,7 @@ kaupunki = "Pori"
 sivu = "https://porijazz.fi/"
 lahde = "suomi"
 tila = "aktiivinen"
+kori = 1
 
 [[festivaali]]
 tunnus = "tampere-jazz-happening"
@@ -505,6 +520,7 @@ kaupunki = "Tampere"
 sivu = "https://www.tamperejazz.fi/"
 lahde = "suomi"
 tila = "aktiivinen"
+kori = 2
 huom = "Syksyllä (marraskuu)."
 
 [[festivaali]]
@@ -525,6 +541,7 @@ kaupunki = "Tampere"
 sivu = "https://lostinmusic.fi/fi/"
 lahde = "suomi"
 tila = "aktiivinen"
+kori = 1
 huom = "Klubi-/showcase-festivaali, syksyllä."
 
 [[festivaali]]
@@ -544,6 +561,7 @@ kaupunki = "Kauhajoki"
 sivu = "https://nummirock.fi/"
 lahde = "suomi"
 tila = "aktiivinen"
+kori = 2
 
 [[festivaali]]
 tunnus = "jalometalli"
@@ -562,6 +580,7 @@ kaupunki = "Turku"
 sivu = "https://www.kesarauha.fi/"
 lahde = "suomi"
 tila = "aktiivinen"
+kori = 1
 
 [[festivaali]]
 tunnus = "tammerfest"
@@ -571,6 +590,7 @@ kaupunki = "Tampere"
 sivu = "https://tammerfest.fi/"
 lahde = "suomi"
 tila = "aktiivinen"
+kori = 2
 
 [[festivaali]]
 tunnus = "suomipop"
@@ -580,6 +600,7 @@ kaupunki = "Jyväskylä"
 sivu = "https://suomipopfestivaali.fi/"
 lahde = "suomi"
 tila = "aktiivinen"
+kori = 2
 
 [[festivaali]]
 tunnus = "kaustinen"
@@ -589,6 +610,7 @@ kaupunki = "Kaustinen"
 sivu = "https://kaustinen.net/"
 lahde = "suomi"
 tila = "aktiivinen"
+kori = 2
 
 [[festivaali]]
 tunnus = "hellsinki-metal"
@@ -598,3 +620,281 @@ kaupunki = "Helsinki"
 sivu = "https://hellsinkimetalfestival.fi/"
 lahde = "suomi"
 tila = "aktiivinen"
+kori = 2
+
+# --- Suomi: lisätty festarihaun luokittelusta 21.12.2026 ---
+
+[[festivaali]]
+tunnus = "maailma-kylassa"
+nimi = "Maailma kylässä"
+maa = "Suomi"
+kaupunki = "Helsinki"
+sivu = "https://maailmakylassa.fi"
+lahde = "festarihaku"
+tila = "aktiivinen"
+kori = 1
+huom = "festarihaun päivät 2027: 29.5.2027–30.5.2027 (tarkistamatta)"
+
+[[festivaali]]
+tunnus = "teurastamo-festivaali"
+nimi = "Teurastamo Festivaali"
+maa = "Suomi"
+kaupunki = "Helsinki"
+sivu = "https://teurastamofestivaali.fi"
+lahde = "festarihaku"
+tila = "aktiivinen"
+kori = 1
+huom = "festarihaun päivät 2027: 12.6.2027 (tarkistamatta)"
+
+[[festivaali]]
+tunnus = "ilovaari"
+nimi = "Ilovaari"
+maa = "Suomi"
+kaupunki = "Joensuu"
+sivu = "http://ilovaari.fi"
+lahde = "festarihaku"
+tila = "aktiivinen"
+kori = 1
+huom = "festarihaun päivät 2027: 2.7.2027–3.7.2027 (tarkistamatta)"
+
+[[festivaali]]
+tunnus = "helsingin-juhlaviikot"
+nimi = "Helsingin Juhlaviikot"
+maa = "Suomi"
+kaupunki = "Helsinki"
+sivu = "https://helsinkifestival.fi"
+lahde = "festarihaku"
+tila = "aktiivinen"
+kori = 1
+huom = "festarihaun päivät 2027: 19.8.2027–4.9.2027 (tarkistamatta)"
+
+[[festivaali]]
+tunnus = "turku-jazz-festival"
+nimi = "Turku Jazz Festival"
+maa = "Suomi"
+kaupunki = "Turku"
+sivu = "https://www.turkujazz.fi"
+lahde = "festarihaku"
+tila = "aktiivinen"
+kori = 2
+huom = "festarihaun päivät 2027: 5.3.2027–14.3.2027 (tarkistamatta)"
+
+[[festivaali]]
+tunnus = "april-jazz"
+nimi = "April Jazz"
+maa = "Suomi"
+kaupunki = "Espoo"
+sivu = "https://apriljazz.fi"
+lahde = "festarihaku"
+tila = "aktiivinen"
+kori = 2
+huom = "festarihaun päivät 2027: 16.4.2027–24.4.2027 (tarkistamatta)"
+
+[[festivaali]]
+tunnus = "rauma-blues"
+nimi = "Rauma Blues"
+maa = "Suomi"
+kaupunki = "Rauma"
+sivu = "https://raumablues.fi"
+lahde = "festarihaku"
+tila = "aktiivinen"
+kori = 2
+huom = "festarihaun päivät 2027: 10.6.2027–12.6.2027 (tarkistamatta)"
+
+[[festivaali]]
+tunnus = "puistoblues"
+nimi = "Puistoblues"
+maa = "Suomi"
+kaupunki = "Järvenpää"
+sivu = "https://puistoblues.fi"
+lahde = "festarihaku"
+tila = "aktiivinen"
+kori = 2
+huom = "festarihaun päivät 2027: 1.7.2027–10.7.2027 (tarkistamatta)"
+
+[[festivaali]]
+tunnus = "haapavesi-folk"
+nimi = "Haapavesi Folk"
+maa = "Suomi"
+kaupunki = "Haapavesi"
+sivu = "https://www.haapavesifolk.com"
+lahde = "festarihaku"
+tila = "aktiivinen"
+kori = 2
+huom = "festarihaun päivät 2027: 1.7.2027–3.7.2027 (tarkistamatta)"
+
+[[festivaali]]
+tunnus = "kosmos-festival"
+nimi = "Kosmos Festival"
+maa = "Suomi"
+kaupunki = "Mikkeli"
+sivu = "https://kosmosfestival.fi"
+lahde = "festarihaku"
+tila = "aktiivinen"
+kori = 2
+huom = "festarihaun päivät 2027: 8.7.2027–11.7.2027 (tarkistamatta)"
+
+[[festivaali]]
+tunnus = "kihaus-folk"
+nimi = "Kihaus Folk"
+maa = "Suomi"
+kaupunki = "Rääkkylä"
+sivu = "https://www.kihaus.fi"
+lahde = "festarihaku"
+tila = "aktiivinen"
+kori = 2
+huom = "festarihaun päivät 2027: 8.7.2027–11.7.2027 (tarkistamatta)"
+
+[[festivaali]]
+tunnus = "baltic-jazz"
+nimi = "Baltic Jazz"
+maa = "Suomi"
+kaupunki = "Kemiönsaari"
+sivu = "https://balticjazz.fi"
+lahde = "festarihaku"
+tila = "aktiivinen"
+kori = 2
+huom = "festarihaun päivät 2027: 9.7.2027–11.7.2027 (tarkistamatta)"
+
+[[festivaali]]
+tunnus = "aitoon-kirkastusjuhlat"
+nimi = "Aitoon Kirkastusjuhlat"
+maa = "Suomi"
+kaupunki = "Pälkäne"
+sivu = "https://www.kirkkarit.com"
+lahde = "festarihaku"
+tila = "aktiivinen"
+kori = 2
+huom = "festarihaun päivät 2027: 10.7.2027–12.7.2027 (tarkistamatta)"
+
+[[festivaali]]
+tunnus = "john-smith-rock-festival"
+nimi = "John Smith Rock Festival"
+maa = "Suomi"
+kaupunki = "Laukaa"
+sivu = "https://johnsmith.fi"
+lahde = "festarihaku"
+tila = "aktiivinen"
+kori = 2
+huom = "festarihaun päivät 2027: 22.7.2027–24.7.2027 (tarkistamatta)"
+
+[[festivaali]]
+tunnus = "mellakka-festival"
+nimi = "Mellakka Festival"
+maa = "Suomi"
+kaupunki = "Hämeenlinna"
+sivu = "https://mellakkafestival.fi"
+lahde = "festarihaku"
+tila = "aktiivinen"
+kori = 2
+huom = "festarihaun päivät 2027: 23.7.2027–24.7.2027 (tarkistamatta)"
+
+[[festivaali]]
+tunnus = "meidan-festivaali"
+nimi = "Meidän Festivaali"
+maa = "Suomi"
+kaupunki = "Järvenpää"
+sivu = "https://meidanfestivaali.fi"
+lahde = "festarihaku"
+tila = "aktiivinen"
+kori = 2
+huom = "festarihaun päivät 2027: 24.7.2027–29.7.2027 (tarkistamatta)"
+
+[[festivaali]]
+tunnus = "turku-sea-jazz"
+nimi = "Turku Sea Jazz"
+maa = "Suomi"
+kaupunki = "Turku"
+sivu = "https://turkuseajazz.fi"
+lahde = "festarihaku"
+tila = "aktiivinen"
+kori = 2
+huom = "festarihaun päivät 2027: 28.7.2027–31.7.2027 (tarkistamatta)"
+
+[[festivaali]]
+tunnus = "kaaos-festival"
+nimi = "Kaaos Festival"
+maa = "Suomi"
+kaupunki = "Vaasa"
+sivu = "https://kaaosfestival.fi"
+lahde = "festarihaku"
+tila = "aktiivinen"
+kori = 2
+huom = "festarihaun päivät 2027: 30.7.2027–31.7.2027 (tarkistamatta)"
+
+[[festivaali]]
+tunnus = "kaivopuisto-blues"
+nimi = "Kaivopuisto Blues"
+maa = "Suomi"
+kaupunki = "Helsinki"
+sivu = "https://www.kaivopuistoblues.fi"
+lahde = "festarihaku"
+tila = "aktiivinen"
+kori = 2
+huom = "festarihaun päivät 2027: 30.7.2027–31.7.2027 (tarkistamatta)"
+
+[[festivaali]]
+tunnus = "puntala-rock"
+nimi = "Puntala-rock"
+maa = "Suomi"
+kaupunki = "Lempäälä"
+sivu = "https://www.puntala-rock.net"
+lahde = "festarihaku"
+tila = "aktiivinen"
+kori = 2
+huom = "festarihaun päivät 2027: 30.7.2027–31.7.2027 (tarkistamatta)"
+
+[[festivaali]]
+tunnus = "villatehtaan-viikonloppu"
+nimi = "Villatehtaan Viikonloppu"
+maa = "Suomi"
+kaupunki = "Hyvinkää"
+sivu = "https://villatehtaanviikonloppu.fi"
+lahde = "festarihaku"
+tila = "aktiivinen"
+kori = 2
+huom = "festarihaun päivät 2027: 13.8.2027–14.8.2027 (tarkistamatta)"
+
+[[festivaali]]
+tunnus = "weekend-festival"
+nimi = "Weekend Festival"
+maa = "Suomi"
+kaupunki = "Espoo"
+sivu = "https://www.wknd.fi"
+lahde = "festarihaku"
+tila = "aktiivinen"
+kori = 2
+huom = "festarihaun päivät 2027: 20.8.2027–21.8.2027 (tarkistamatta)"
+
+[[festivaali]]
+tunnus = "glow-festival"
+nimi = "Glow Festival"
+maa = "Suomi"
+kaupunki = "Tampere"
+sivu = "https://glowfestival.fi"
+lahde = "festarihaku"
+tila = "aktiivinen"
+kori = 2
+huom = "festarihaun päivät 2027: 28.8.2027 (tarkistamatta)"
+
+[[festivaali]]
+tunnus = "unholy-winter-fest"
+nimi = "Unholy Winter Fest"
+maa = "Suomi"
+kaupunki = "Joensuu"
+sivu = "https://unholywinterfest.fi"
+lahde = "festarihaku"
+tila = "aktiivinen"
+kori = 2
+huom = "festarihaun päivät 2027: 27.11.2027 (tarkistamatta)"
+
+[[festivaali]]
+tunnus = "umo-helsinki-jazz-festival"
+nimi = "UMO Helsinki Jazz Festival"
+maa = "Suomi"
+kaupunki = "Helsinki"
+sivu = "https://umohelsinki.fi/"
+lahde = "festarihaku"
+tila = "aktiivinen"
+kori = 2
+huom = "2027 päivät selvittämättä (festarihaussa vain 2026)"
