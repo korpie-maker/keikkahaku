@@ -6,8 +6,8 @@ tekstin ja vertaa edelliseen kertaan. Tulos on raportti
 tuli lisää. Skripti ei käytä tekoälyä; Claude päivittää kortit vain niille
 festivaaleille, jotka käyttäjä raportista valitsee.
 
-Seurataan: muun Euroopan festivaalit ja Suomen kori 1
-(`festivaalit/lista.toml`). Festivaalille voi antaa listassa kentän
+Seurataan: muun Euroopan festivaalit ja Suomen kori 1 joka viikko, Suomen
+kori 2 joka toinen viikko (`festivaalit/lista.toml`). Festivaalille voi antaa listassa kentän
 `seuranta = ["url", ...]`, jolloin seurataan niitä sivuja etusivun sijaan
 (esim. lineup- ja lippusivu).
 
@@ -135,11 +135,11 @@ def hae_selaimella(url: str, valimuisti: str | None) -> str:
     return teksti
 
 
-def seurattavat() -> list[dict]:
+def seurattavat(kori2: bool) -> list[dict]:
     lista = tomllib.load(open(LISTA, "rb"))["festivaali"]
     return [f for f in lista
             if f.get("tila") == "aktiivinen" and (f.get("sivu") or f.get("seuranta"))
-            and (f["maa"] != "Suomi" or f.get("kori") == 1)]
+            and (f["maa"] != "Suomi" or f.get("kori") == 1 or (kori2 and f.get("kori") == 2))]
 
 
 def lyhenna(rivi: str, n: int = 140) -> str:
@@ -149,12 +149,16 @@ def lyhenna(rivi: str, n: int = 140) -> str:
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--valimuisti")
+    ap.add_argument("--kori2", action="store_true",
+                    help="ota Suomen kori 2 mukaan (oletus: parillisilla viikoilla)")
     args = ap.parse_args()
     os.makedirs(KUVAT, exist_ok=True)
     tanaan = datetime.date.today()
+    # Kakkoskori joka toinen viikko (käyttäjä 21.12.2026; rytmiä voi muuttaa)
+    kori2 = args.kori2 or tanaan.isocalendar().week % 2 == 0
 
     muuttuneet, ennallaan, uudet, ohuet, virheet = [], [], [], [], []
-    for f in seurattavat():
+    for f in seurattavat(kori2):
         tunnus = f["tunnus"]
         urlit = f.get("seuranta") or [f["sivu"]]
         nyt, virhe = [], None
@@ -198,11 +202,14 @@ def main():
          "kiinnostavat, niin Claude päivittää niiden kortit.", "",
          f"Seurattu {len(muuttuneet) + len(pienet) + len(ennallaan) + len(uudet) + len(virheet)}: "
          f"muuttui {len(muuttuneet)}, pieniä muutoksia {len(pienet)}, ennallaan {len(ennallaan)}, "
-         f"ensimmäinen kerta {len(uudet)}, virhe {len(virheet)}.", ""]
+         f"ensimmäinen kerta {len(uudet)}, virhe {len(virheet)}. "
+         + ("Suomen kakkoskori mukana (joka toinen viikko)." if kori2
+            else "Suomen kakkoskori ei mukana tällä viikolla."), ""]
     if muuttuneet:
         o += ["## Muuttuneet", ""]
         for f, lis, pois, tarkeat in muuttuneet:
-            o.append(f"### {f['nimi']} ({f.get('kaupunki', '')}, {f['maa']})")
+            o.append(f"### {f['nimi']} ({f.get('kaupunki', '')}, {f['maa']})"
+                     + (" · kakkoskori" if f.get("kori") == 2 else ""))
             o.append(f"+{len(lis)} / −{len(pois)} riviä · "
                      f"[sivu]({(f.get('seuranta') or [f['sivu']])[0]})")
             nayta = tarkeat[:8] + [r for r in lis if r not in tarkeat][:max(0, 8 - len(tarkeat))]

@@ -1,11 +1,11 @@
-# Ajaa keikkahaun joka aamu, tallentaa tuloksen repoon ja julkaisee
+# Ajaa keikkahaun ma ja to aamuisin, tallentaa tuloksen repoon ja julkaisee
 # lista.html:n GitHub Pages -sivuna.
 # Ajon voi käynnistää myös käsin: GitHub -> Actions -> Keikkahaku -> Run workflow.
 name: Keikkahaku
 
 on:
   schedule:
-    - cron: "17 4 * * *"   # joka päivä klo 4.17 UTC (6.17 / 7.17 Suomen aikaa)
+    - cron: "17 4 * * 1,4"   # maanantaisin ja torstaisin klo 4.17 UTC (6.17 / 7.17 Suomen aikaa)
   workflow_dispatch:
 
 permissions:
@@ -34,7 +34,7 @@ jobs:
         run: |
           git config user.name "keikkahaku-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/nahdyt.json lista.html keikat.csv
+          git add data/nahdyt.json data/kaupungit.json lista.html keikat.csv
           if git diff --cached --quiet; then
             echo "Ei muutoksia."
           else

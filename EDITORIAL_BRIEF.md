@@ -881,8 +881,10 @@ Ensimmäisen vaiheen rajaukset. Nämä ohittavat yllä olevat pitkän aikavälin
 | Asia | MVP-päätös |
 | --- | --- |
 | Nimi | Keikat, keikat ja festarit (osoite `keikatkeikatjafestarit.fi`) |
-| Keikat | Helsinki, Tampere ja Turku. Muut paikkakunnat ja Euroopan keikat vain poikkeuksina, jotka perustaja tuo itse. |
-| Festivaalit | Suomi ja Eurooppa, festivaalilista `festivaalit/lista.toml` |
+| Keikat | Helsinki, Espoo, Vantaa, Tampere, Turku, Jyväskylä, Kuopio, Lahti, Joensuu ja Pori (laajennettu 21.12.2026). Muut paikkakunnat vain poikkeuksina, jotka perustaja tuo itse. Muiden Pohjoismaiden kaupungit eivät ole mukana. |
+| Keikkahaun rytmi | Maanantai- ja torstaiaamu |
+| Festivaalit | Suomi ja Eurooppa, festivaalilista `festivaalit/lista.toml`. Suomen festivaalit koreissa: kori 1 seurataan viikoittain, kori 2 joka toinen viikko (rytmiä voidaan muuttaa). Muu Eurooppa viikoittain. |
+| Festarinoston elinkaari | Festivaalirivi (taso A) → festarinosto (taso B) → merkittävistä muutoksista julkaistun kortin päivitys ja lyhyt rivi uutiskirjeeseen, ei uutta nostoa → aikarajat (early birdit, hinnannousut) kootaan uutiskirjeeseen → uusi nosto vain uudesta näkökulmasta → festivaalin jälkeen kortti arkistoon, seuraavalle vuodelle uusi kortti. |
 | Volyymi viikossa | 3–5 Top Picksiä ja 10–20 Keikkatutkan riviä |
 | Uutiskirje | Kerran viikossa: Top Picks, uudet julkistukset ("uutta tutkalla") ja muut poiminnat Keikkatutkasta |
 | Kieli | Suomi |
@@ -892,6 +894,8 @@ Ensimmäisen vaiheen rajaukset. Nämä ohittavat yllä olevat pitkän aikavälin
 **Pidetään alustavina:** sloganit ja arvolupauksen sanamuodot, kohdeyleisö ja positiointi (validoidaan käytännössä), tone of voice (kalibroidaan ensimmäisillä oikeilla sisällöillä), esimerkit (korvataan hyväksytyillä sisällöillä).
 
 **Avoimet:**
+
+- Uutiskirjeen festariosion laajuus: ei lukita vielä. Festivaaleilla tapahtuu paljon talvella ja keväällä; keikkatarjonta on tasaisempi kesään asti ja hiljenee kesällä.
 
 - Kerrotaanko lukijalle tekoälyn käytöstä taustatyössä? Päätetään myöhemmin, viimeistään ennen julkaisua.
 - Lähdepalveluiden (keikkalista.fi) käyttöehdot tarkistettava myös sisäisen tiedonkeruun osalta (luku 5.4).
