@@ -7,6 +7,60 @@ Koko CLAUDE.md ennen tiivistystä: git-commit `7dc427c`.
 
 Ylläpito: istunnon lopussa uusi päivä lisätään ylimmäksi.
 
+## 21.12.2026
+
+- **Vaihe 0 valmis: `EDITORIAL_BRIEF.md` v0.1.** Käyttäjä määritteli
+  yleisön (musiikillisesti uteliaat, ei ikähaarukoita eikä persoonia:
+  näennäistä tarkkuutta ilman dataa), persoonallisuuden ("riippumattoman
+  levykaupan sielu ja pienen eurooppalaisen festarin henki") ja äänen.
+  Claude kokosi ensin oman konseptiluonnoksen, jonka käyttäjän kattavampi
+  brief korvasi. Clauden kriittinen arvio briefistä: maantiede ristiriidassa
+  tutkan kanssa, nimen kirjoitusasu, noston työnjako muuttuu, volyymi,
+  julkistukset ja mittarit puuttuivat. Käyttäjän päätökset kirjattiin
+  briefin loppuun MVP-päätöksiksi (nimi "Keikat, keikat ja festarit", suomi,
+  3–5 Top Picksiä + 10–20 tutkariviä viikossa, mittarit tilaajat /
+  avausprosentti / klikit). Tekoälyn käytön kertominen lukijalle jätettiin
+  myöhemmäksi.
+- **`/nosto` uuteen työnkulkuun**: käyttäjä antaa 1–3 lauseen kommentin,
+  Claude kirjoittaa erillisen faktaosan; kommentin ja faktaosan erottelu
+  oli Clauden ehdotus, jotta näkyy, kumpi on kumpaa. Kaksi aiempaa nostoa
+  ovat kalibrointiaineistoa, eivät referenssejä (kirjoitettu ennen briefiä).
+- **Suomen festivaalit**: festarihaku.fi:n 104 vuoden 2027 festivaalia +
+  omat listalta puuttuneet luokiteltiin klikattavalla sivulla kolmeen koriin
+  (1 kiinnostavimmat 17, 2 kakkoskori 33, 3 unohdetaan). Jalometalli pois.
+  Havainto festarihausta: Children of Bodom Tuskan 2027 listalla. Claude
+  päätteli muistinsa varassa, että tieto on virheellinen, koska yhtye on
+  lopettanut; käyttäjä korjasi, että yhtye on aktivoitunut uudelleen hiukan
+  uudella kokoonpanolla, mikä tekee siitä äärimmäisen kiinnostavan
+  esiintyjän. Havainto oli oikea, johtopäätös väärä: ristiriita tarkistetaan
+  lähteestä, ei päätellä muistista.
+- **Festivaalien viikkoseuranta (malli A)**: vaihtoehdot A skripti +
+  Claude pyynnöstä, B täysautomaattinen, C Claude tarkistaa kaikki käsin.
+  A valittiin, koska muutosten havaitseminen ei kuluta tokeneita ja Claude
+  päivittää vain käyttäjän valitsemat kortit (kortin päivitys arviolta
+  kymmeniä tuhansia tokeneita, ei mitattu). Lineup- ja lippusivut poimittiin
+  korttien lähteistä (28 festivaalia), Primavera luetaan selaimella. Testi:
+  uusintahaussa 2/54 pientä väärää muutosta; simuloitu Øya-julkistus
+  nousi raportin kärkeen; ensimmäinen oikea löytö INmusicin 2027 päivät.
+  Kori 2 joka toinen viikko (käyttäjä: rytmiä voi muuttaa).
+- **Festarinoston elinkaari lukittiin MVP:hen** (ks. CLAUDE.md). Seuraavan
+  vuoden uusi kortti valittiin, jotta vanha suositus ja julkaistut linkit
+  säilyvät. Festariosion laajuutta ei lukittu: talvella ja keväällä
+  festivaaleilla tapahtuu paljon, keikkatarjonta tasaisempi kesään asti.
+- **Keikkahaku**: ajo ma ja to (oli päivittäin). Peruste: vähemmän kuormaa
+  lähteelle ja vähemmän botin commit-ristiriitoja; menetys vain julkistuksen
+  tarkka päivä. Lisättiin Espoo, Vantaa, Jyväskylä, Kuopio, Lahti, Joensuu,
+  Pori (muut Pohjoismaat myöhemmin). Kahden viikon listalla 171 keikkaa
+  (joulun aika). Löydettiin 19.12. virhe: 430 vanhaa keikkaa "uusina"
+  kerralla; lisättiin suoja (yli 12 % muistista kerralla = lähde laajeni) ja
+  uuden kaupungin 7 päivän tasaus (lähteen määrät vaihtelevat ajosta
+  toiseen, ensimmäinen toteutus merkitsi toisen ajon keikkoja uusiksi).
+- **Rajaukset**: käyttäjä poisti pubit, irish-pubit, bar-nimiset, hostellit
+  ja nimeämänsä venuet (Katubaari Axu, Ilona, Oodi, Ruby & Fellas, Tanner,
+  Kanneltalo, Manala, Ihku); Bar Loose, Post Bar, Bar Ö, Henry's Music Bar
+  ja Linnabar pidetään. Bar-sääntö osuu vain bar-loppuiseen sanaan
+  (ei Barker-teatteriin).
+
 ## 15.12.2026
 
 - **Alustavertailu** (käyttäjän referenssit): Concerts Enthusiast (Wix,
