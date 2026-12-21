@@ -200,8 +200,8 @@ Seurataan tätä istunnosta toiseen. Tila: ✅ tehty, 🔶 kesken, ⬜ tekemätt
 |---|---|---|---|
 | 1 | Brändin nimi ja osoite | kyllä | ✅ Keikat, keikat ja festarit (osoite ostamatta) |
 | 2 | Alusta | kyllä | ✅ oma saitti, GitHub Pages (14.12.) |
-| 3 | Yleisö ja kieli | kyllä | 🔶 Clauden arvaukset esitetty 14.12., vastaus puuttuu |
-| 4 | Sävy ja ääni | kyllä | ⬜ |
+| 3 | Yleisö ja kieli | kyllä | ✅ 21.12. (`EDITORIAL_BRIEF.md`): kieli suomi, MVP-keikat Helsinki, Tampere, Turku |
+| 4 | Sävy ja ääni | kyllä | ✅ persoonallisuus, äänen periaatteet ja rekisterit 21.12. (`EDITORIAL_BRIEF.md`) |
 | 5 | Somekanavat (alkuun yksi) | ei | 🔶 Instagram-tunnus varattu |
 | 6 | Monetisaation suunta | ei | 🔶 lippuaffiliate selvitetty 15.12., hyllyllä: vain Ticketmaster (Impact) kattaa Suomen, palkkio vahvistamatta; Tiketti ja Lippu.fi ei ohjelmaa |
 

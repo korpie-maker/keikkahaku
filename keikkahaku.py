@@ -22,7 +22,12 @@ from pathlib import Path
 
 # --- Asetukset -------------------------------------------------------------
 
-KAUPUNGIT = ["helsinki", "tampere", "turku"]
+KAUPUNGIT = ["helsinki", "tampere", "turku",          # alkuperäiset (10.12.2026)
+             "espoo", "vantaa", "jyvaskyla", "kuopio",  # lisätty 21.12.2026
+             "lahti", "joensuu", "pori"]
+SUURI_ERA_OSUUS = 0.12         # yhden ajon uudet yli tämän osuuden muistista = lähde laajeni
+KAUPUNKI_TASAUS_PV = 7         # uuden kaupungin keikat eivät ole julkistuksia näin monena päivänä
+                               # ensimmäisestä hausta (lähteen määrät vaihtelevat ajosta toiseen)
 PAIVIA_ETEENPAIN = 14          # kuinka monen päivän keikat näytetään listassa
 UUSI_PAIVAA = 7                # näin monen päivän sisällä ilmestyneet ovat "uusia"
 UUSI_LAHDE_RAJA = 3            # näin monta keikkaa ennen näkemättömältä venuelta kerralla = uusi lähde, ei julkistuksia
@@ -30,6 +35,7 @@ UUSI_LAHDE_RAJA = 3            # näin monta keikkaa ennen näkemättömältä v
 KANSIO = Path(__file__).parent
 RAJAUSTIEDOSTO = KANSIO / "rajaukset.toml"
 MUISTI = KANSIO / "data" / "nahdyt.json"
+KAUPUNKIMUISTI = KANSIO / "data" / "kaupungit.json"
 HTML_TIEDOSTO = KANSIO / "lista.html"
 CSV_TIEDOSTO = KANSIO / "keikat.csv"
 
@@ -222,7 +228,7 @@ def hae_kaupunki(kaupunki: str) -> list[dict]:
             }
             if lisa.get("artist") and not keikka.get("performer"):
                 keikka["performer"] = {"name": lisa["artist"]}
-            tulos.append(muunna(keikka, lisa))
+            tulos.append(muunna(keikka, lisa) | {"hakukaupunki": kaupunki})
         time.sleep(TAUKO_SEKUNTIA)
     print(f"  {kaupunki}: {sivu - 1} sivua, {len(tulos)} keikkaa")
     return tulos
@@ -285,6 +291,9 @@ def paivita_muisti(keikat: list[dict], tanaan: date) -> None:
       "foo-fighters-helsingin-olympiastadion"). Tunnistetaan: samana päivänä
       on muistissa sama artisti samassa venuessa tai lähes sama osoite.
       Uusi osoite perii vanhan havaintopäivän.
+    - Haku laajenee uuteen kaupunkiin (KAUPUNGIT): kaupungin keikat
+      merkitään jo nähdyiksi KAUPUNKI_TASAUS_PV päivän ajan ensimmäisestä
+      hausta, koska lähteen keikkamäärät vaihtelevat ajosta toiseen.
     - keikkalista.fi alkaa seurata uutta venueta, jolloin sen koko kalenteri
       ilmestyy kerralla (esim. M/S Victoria 22 keikkaa). Tunnistetaan: venueta
       ei ole nähty ennen ja siltä tulee kerralla vähintään UUSI_LAHDE_RAJA
@@ -297,6 +306,18 @@ def paivita_muisti(keikat: list[dict], tanaan: date) -> None:
     # keikat, jotka olivat jo muistissa.
     tutut_venuet = {t["venue"] for t in muisti.values() if t.get("venue")}
     tutut_venuet |= {venueavain(k["venue"]) for k in keikat if k["linkki"] in muisti}
+
+    # Kaupungin ensimmäinen hakupäivä (data/kaupungit.json). Alkuperäiset
+    # kolme kaupunkia ovat mukana alusta (10.12.2026).
+    kaupungit = (json.loads(KAUPUNKIMUISTI.read_text(encoding="utf-8")) if KAUPUNKIMUISTI.exists()
+                 else {c: "2026-12-10" for c in ("helsinki", "tampere", "turku")})
+    for c in KAUPUNGIT:
+        if c not in kaupungit:
+            kaupungit[c] = tanaan.isoformat()
+            print(f"  Uusi kaupunki haussa: {c} (keikat eivät ole julkistuksia {KAUPUNKI_TASAUS_PV} päivään).")
+    KAUPUNKIMUISTI.write_text(json.dumps(kaupungit, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    uudet_kaupungit = {c for c, pv in kaupungit.items()
+                       if (tanaan - date.fromisoformat(pv)).days < KAUPUNKI_TASAUS_PV}
 
     uudet = [k for k in keikat if k["linkki"] not in muisti]
     # Tunnettujen keikkojen venuet talteen ennen vertailua
@@ -316,20 +337,31 @@ def paivita_muisti(keikat: list[dict], tanaan: date) -> None:
         if v not in tutut_venuet and n >= UUSI_LAHDE_RAJA
     }
 
+    # Jos yhdellä ajolla tulee tunnetuista kaupungeista ja venueista
+    # epätavallisen paljon uusia keikkoja, lähde on laajentunut tai sivutus
+    # muuttunut (19.12.2026: 430 "uutta" kerralla). Niitä ei merkitä julkistuksiksi.
+    ehdokkaat = [k for k in uudet if k["hakukaupunki"] not in uudet_kaupungit
+                 and venueavain(k["venue"]) not in uudet_lahteet]
+    lahde_laajeni = bool(muisti) and len(ehdokkaat) > SUURI_ERA_OSUUS * len(muisti)
+    if lahde_laajeni:
+        print(f"  Poikkeuksellisen paljon uusia keikkoja ({len(ehdokkaat)}): "
+              "lähde laajeni, ei merkitty julkistuksiksi.")
+
     vaihtuneet = 0
     for k in uudet:
         paiva = k["paiva"].isoformat()
-        nahty = "" if ensimmainen_ajo else tanaan.isoformat()
+        nahty = "" if ensimmainen_ajo or lahde_laajeni else tanaan.isoformat()
         vanha = _vastaava_linkki(k, paivittain.get(paiva, []))
         if vanha:
             nahty = muisti[vanha]["nahty"]
             vaihtuneet += 1
-        elif venueavain(k["venue"]) in uudet_lahteet:
+        elif venueavain(k["venue"]) in uudet_lahteet or k["hakukaupunki"] in uudet_kaupungit:
             nahty = ""
         muisti[k["linkki"]] = {"nahty": nahty, "paiva": paiva}
 
     for k in keikat:
         muisti[k["linkki"]]["venue"] = venueavain(k["venue"])
+
         k["nahty"] = muisti[k["linkki"]]["nahty"]
 
     if vaihtuneet:
@@ -377,6 +409,9 @@ def poiston_syy(k: dict, r: dict) -> str | None:
     nimi = f"{k['tapahtuma']} {k['artisti']}"
     if _sisaltaa(k["venue"], r.get("poistettavat_venuet", [])):
         return "venue"
+    if (any(re.search(m, k["venue"], re.I) for m in r.get("baarit", []))
+            and not _sisaltaa(k["venue"], r.get("baarit_poikkeukset", []))):
+        return "baari"
     if _sisaltaa(k["venue"], r.get("laivat", [])):
         return "laiva"
     if _sisaltaa(k["venue"], r.get("hotellit", [])):
@@ -548,7 +583,9 @@ def _paivittain(rivit: list[dict], tanaan: date, loppu: date | None = None) -> s
 
 def kirjoita_html(uudet: list[dict], lista: list[dict], rajaukset: dict, tanaan: date, loppu: date) -> None:
     kaupungit = list(dict.fromkeys(r["kaupunki"] for r in lista + uudet))
-    kaupungit.sort(key=lambda c: [k.lower() for k in KAUPUNGIT].index(c.lower()) if c.lower() in KAUPUNGIT else 99)
+    def ascii(c: str) -> str:
+        return c.lower().replace("ä", "a").replace("ö", "o")
+    kaupungit.sort(key=lambda c: KAUPUNGIT.index(ascii(c)) if ascii(c) in KAUPUNGIT else 99)
 
     osat = [
         f"<h1>Keikkalista</h1><div class='info'>Päivitetty {paivateksti(tanaan)}{tanaan.year} · "

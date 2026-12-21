@@ -1,0 +1,51 @@
+# Festivaalien viikkoseuranta: vertaa seurattujen festivaalien sivuja
+# edelliseen viikkoon ja kirjoittaa raportin festivaalit/seuranta.md.
+# Ajon voi käynnistää myös käsin: GitHub -> Actions -> Festariseuranta -> Run workflow.
+name: Festariseuranta
+
+on:
+  schedule:
+    - cron: "41 5 * * 1"   # maanantaisin klo 5.41 UTC (7.41 / 8.41 Suomen aikaa)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: festariseuranta
+
+jobs:
+  seuraa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Asenna selain (sivuille, jotka rakentuvat vasta selaimessa)
+        run: |
+          npm install --no-save --no-package-lock playwright@1.49.1
+          npx playwright install --with-deps chromium
+
+      - name: Seuraa festivaaleja
+        run: python tyokalut/festariseuranta.py
+
+      - name: Tallenna tulokset repoon
+        run: |
+          git config user.name "keikkahaku-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/festariseuranta festivaalit/seuranta.md
+          if git diff --cached --quiet; then
+            echo "Ei muutoksia."
+          else
+            git commit -m "Festivaaliseuranta $(date +%Y-%m-%d)"
+            git pull --rebase
+            git push
+          fi
