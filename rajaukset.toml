@@ -18,6 +18,9 @@ poistettavat_venuet = [
 # "bar\b" ei osu esim. Barker-teatteriin.
 baarit = ['\bpub\b', 'irish', 'bar\b']
 
+# Keikkapaikat, jotka pidetään, vaikka baarisääntö osuisi (käyttäjä 21.12.2026)
+baarit_poikkeukset = ["Bar Loose", "Post Bar", "Bar Ö", "Henry's Music Bar", "Linnabar"]
+
 # Laivakeikat (vertailu venuen nimeen)
 laivat = ["M/S ", "Viking", "Silja", "Tallink", "Eckerö", "Baltic Princess"]
 

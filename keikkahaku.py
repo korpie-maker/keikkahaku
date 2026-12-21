@@ -409,7 +409,8 @@ def poiston_syy(k: dict, r: dict) -> str | None:
     nimi = f"{k['tapahtuma']} {k['artisti']}"
     if _sisaltaa(k["venue"], r.get("poistettavat_venuet", [])):
         return "venue"
-    if any(re.search(m, k["venue"], re.I) for m in r.get("baarit", [])):
+    if (any(re.search(m, k["venue"], re.I) for m in r.get("baarit", []))
+            and not _sisaltaa(k["venue"], r.get("baarit_poikkeukset", []))):
         return "baari"
     if _sisaltaa(k["venue"], r.get("laivat", [])):
         return "laiva"
