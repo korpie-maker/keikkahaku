@@ -12,6 +12,8 @@
 #         2 = kakkoskori: listalla, ei viikkoseurantaa
 #         puuttuu = luokittelematta
 #         Unohdetut (kori 3) eivät ole listalla.
+# seuranta: sivut, joita viikkoseuranta vertaa (oletus: sivu); poimittu korttien lähteistä 21.12.2026
+# selain: true = sivu rakentuu vasta selaimessa, seuranta käyttää Playwrightia
 # tila:   aktiivinen = seurataan; tarkistettava = olemassaolo/sivu varmistamatta
 
 # --- Käyttäjän valinnat (Eurooppa) ---
@@ -24,6 +26,7 @@ kaupunki = "Madrid"
 sivu = "https://madcoolfestival.es/"
 lahde = "kayttaja"
 tila = "aktiivinen"
+seuranta = ["https://madcoolfestival.es/", "https://madcoolfestival.es/line-up"]
 
 [[festivaali]]
 tunnus = "oya"
@@ -33,6 +36,7 @@ kaupunki = "Oslo"
 sivu = "https://www.oyafestivalen.no/"
 lahde = "kayttaja"
 tila = "aktiivinen"
+seuranta = ["https://www.oyafestivalen.no/", "https://www.oyafestivalen.no/artister", "https://shop.oyafestivalen.no/no/oyafestivalen-2027", "https://oyafestivalen.no/billettinfo"]
 
 [[festivaali]]
 tunnus = "la-prima-estate"
@@ -42,6 +46,7 @@ kaupunki = "Lido di Camaiore"
 sivu = "https://laprimaestate.it/"
 lahde = "kayttaja"
 tila = "aktiivinen"
+seuranta = ["https://laprimaestate.it/", "https://laprimaestate.it/line-up/", "https://laprimaestate.it/tickets/"]
 huom = "Oma iskulause: 'Più che un Festival. Una vacanza.' (enemmän loma kuin festivaali)."
 
 [[festivaali]]
@@ -52,6 +57,8 @@ kaupunki = "Barcelona"
 sivu = "https://www.primaverasound.com/en"
 lahde = "kayttaja"
 tila = "aktiivinen"
+selain = true
+seuranta = ["https://www.primaverasound.com/en", "https://www.primaverasound.com/en/barcelona/lineup", "https://www.primaverasound.com/en/barcelona/tickets-info-barcelona"]
 
 [[festivaali]]
 tunnus = "primavera-porto"
@@ -61,6 +68,8 @@ kaupunki = "Porto"
 sivu = "https://www.primaverasound.com/en"
 lahde = "kayttaja"
 tila = "aktiivinen"
+selain = true
+seuranta = ["https://www.primaverasound.com/en", "https://www.primaverasound.com/en/porto", "https://www.primaverasound.com/en/porto/lineup"]
 
 [[festivaali]]
 tunnus = "rock-werchter"
@@ -70,6 +79,7 @@ kaupunki = "Werchter"
 sivu = "https://www.rockwerchter.be/"
 lahde = "kayttaja"
 tila = "aktiivinen"
+seuranta = ["https://www.rockwerchter.be/", "https://www.rockwerchter.be/nl/line-up", "https://www.rockwerchter.be/nl/info/tickets"]
 
 [[festivaali]]
 tunnus = "lollapalooza-berlin"
@@ -79,6 +89,7 @@ kaupunki = "Berliini"
 sivu = "https://www.lollapaloozade.com/"
 lahde = "kayttaja"
 tila = "aktiivinen"
+seuranta = ["https://www.lollapaloozade.com/", "https://www.lollapaloozade.com/lineup", "https://www.lollapaloozade.com/tickets"]
 
 [[festivaali]]
 tunnus = "sziget"
@@ -88,6 +99,7 @@ kaupunki = "Budapest"
 sivu = "https://szigetfestival.com/en/"
 lahde = "kayttaja"
 tila = "aktiivinen"
+seuranta = ["https://szigetfestival.com/en/", "https://szigetfestival.com/en/programs-lineup", "https://szigetfestival.com/en/tickets"]
 
 [[festivaali]]
 tunnus = "best-kept-secret"
@@ -97,6 +109,7 @@ kaupunki = "Hilvarenbeek"
 sivu = "https://www.bestkeptsecret.nl/"
 lahde = "kayttaja"
 tila = "aktiivinen"
+seuranta = ["https://www.bestkeptsecret.nl/", "https://www.bestkeptsecret.nl/program", "https://www.bestkeptsecret.nl/tickets"]
 
 [[festivaali]]
 tunnus = "nos-alive"
@@ -106,6 +119,7 @@ kaupunki = "Lissabon"
 sivu = "https://nosalive.com/"
 lahde = "kayttaja"
 tila = "aktiivinen"
+seuranta = ["https://nosalive.com/", "https://nosalive.com/bilheteira/"]
 
 [[festivaali]]
 tunnus = "down-the-rabbit-hole"
@@ -115,6 +129,7 @@ kaupunki = "Beuningen"
 sivu = "https://downtherabbithole.nl/"
 lahde = "kayttaja"
 tila = "aktiivinen"
+seuranta = ["https://downtherabbithole.nl/", "https://downtherabbithole.nl/programma", "https://downtherabbithole.nl/tickets"]
 huom = "Hollantilainen. Ei sama kuin skotlantilainen Doune the Rabbit Hole."
 
 [[festivaali]]
@@ -125,6 +140,7 @@ kaupunki = "Aarhus"
 sivu = "https://www.northside.dk/"
 lahde = "kayttaja"
 tila = "aktiivinen"
+seuranta = ["https://www.northside.dk/", "https://www.northside.dk/en/artists", "https://shop.northside.dk/"]
 
 
 # --- Käyttäjän hyväksymät lisäykset (10.12.2026) ---
@@ -155,6 +171,7 @@ kaupunki = "Rotterdam"
 sivu = "https://www.northseajazz.com/"
 lahde = "kayttaja"
 tila = "aktiivinen"
+seuranta = ["https://www.northseajazz.com/", "https://www.northseajazz.com/nl/programma-2027"]
 
 [[festivaali]]
 tunnus = "way-out-west"
@@ -164,6 +181,7 @@ kaupunki = "Göteborg"
 sivu = "https://www.wayoutwest.se/"
 lahde = "kayttaja"
 tila = "aktiivinen"
+seuranta = ["https://www.wayoutwest.se/", "https://www.wayoutwest.se/line-up/", "https://www.wayoutwest.se/tickets/", "https://www.wayoutwest.se/ticket-categories/"]
 
 [[festivaali]]
 tunnus = "opener"
@@ -173,6 +191,7 @@ kaupunki = "Gdynia"
 sivu = "https://opener.pl/"
 lahde = "kayttaja"
 tila = "aktiivinen"
+seuranta = ["https://opener.pl/", "https://opener.pl/program-2026", "https://opener.pl/bilety", "https://opener.pl/en/tickets"]
 
 [[festivaali]]
 tunnus = "pohoda"
@@ -182,6 +201,7 @@ kaupunki = "Trenčín"
 sivu = "https://www.pohodafestival.sk/"
 lahde = "kayttaja"
 tila = "aktiivinen"
+seuranta = ["https://www.pohodafestival.sk/", "https://www.pohodafestival.sk/en/artists/2027/music"]
 
 [[festivaali]]
 tunnus = "roskilde"
@@ -212,6 +232,7 @@ kaupunki = "Katowice"
 sivu = "https://off-festival.pl/"
 lahde = "kayttaja"
 tila = "aktiivinen"
+seuranta = ["https://off-festival.pl/", "https://off-festival.pl/line-up/"]
 
 [[festivaali]]
 tunnus = "bilbao-bbk-live"
@@ -221,6 +242,7 @@ kaupunki = "Bilbao"
 sivu = "https://bilbaobbklive.com/"
 lahde = "kayttaja"
 tila = "aktiivinen"
+seuranta = ["https://bilbaobbklive.com/", "https://bilbaobbklive.com/tickets/"]
 
 
 # --- Käyttäjän lisäykset 10.12.2026 (2) ---
@@ -233,6 +255,7 @@ kaupunki = "Pariisi"
 sivu = "https://pitchforkmusicfestival.fr/"
 lahde = "kayttaja"
 tila = "aktiivinen"
+seuranta = ["https://pitchforkmusicfestival.fr/", "https://pitchforkmusicfestival.fr/programme/"]
 huom = "Syksyllä (marras), klubimainen."
 
 [[festivaali]]
@@ -253,6 +276,7 @@ kaupunki = "Dorset"
 sivu = "https://endoftheroadfestival.com/"
 lahde = "kayttaja"
 tila = "aktiivinen"
+seuranta = ["https://endoftheroadfestival.com/", "https://endoftheroadfestival.com/line-up/", "https://endoftheroadfestival.com/tickets/", "https://endoftheroadfestival.com/ticket-info/"]
 
 [[festivaali]]
 tunnus = "green-man"
@@ -262,6 +286,7 @@ kaupunki = "Brecon Beacons"
 sivu = "https://www.greenman.net/"
 lahde = "kayttaja"
 tila = "aktiivinen"
+seuranta = ["https://www.greenman.net/", "https://www.greenman.net/tickets/", "https://www.greenman.net/line-up/"]
 
 [[festivaali]]
 tunnus = "wilderness"
@@ -280,6 +305,7 @@ kaupunki = "Yorkshire"
 sivu = "https://deershedfestival.com/"
 lahde = "kayttaja"
 tila = "aktiivinen"
+seuranta = ["https://deershedfestival.com/", "https://deershedfestival.com/lineup2027/music", "https://deershedfestival.com/tickets"]
 huom = "Perhefestivaali."
 
 [[festivaali]]
@@ -290,6 +316,7 @@ kaupunki = "Ateena"
 sivu = "https://www.releaseathens.gr/"
 lahde = "kayttaja"
 tila = "aktiivinen"
+seuranta = ["https://www.releaseathens.gr/", "https://www.releaseathens.gr/en/tickets/"]
 huom = "Kaupunkifestivaali, erillisiä iltoja."
 
 [[festivaali]]
@@ -300,6 +327,7 @@ kaupunki = "Ateena"
 sivu = "https://ejekt.gr/"
 lahde = "kayttaja"
 tila = "aktiivinen"
+seuranta = ["https://ejekt.gr/", "https://ejekt.gr/tickets/"]
 
 [[festivaali]]
 tunnus = "phillgood"
@@ -319,6 +347,7 @@ kaupunki = "Benicàssim"
 sivu = "https://fiberfib.com/"
 lahde = "kayttaja"
 tila = "aktiivinen"
+seuranta = ["https://fiberfib.com/", "https://tickets.fiberfib.com/es/fib-2027/"]
 huom = "15.–17.7.2027 sivun otsikon mukaan."
 
 [[festivaali]]
@@ -329,6 +358,7 @@ kaupunki = "Barcelona"
 sivu = "https://www.cruillabarcelona.cat/"
 lahde = "kayttaja"
 tila = "aktiivinen"
+seuranta = ["https://www.cruillabarcelona.cat/", "https://www.cruillabarcelona.cat/artistes-festival-cruilla/", "https://www.cruillabarcelona.cat/tickets/", "https://www.cruillabarcelona.cat/tickets-premium/"]
 
 [[festivaali]]
 tunnus = "kalorama"
@@ -358,6 +388,7 @@ kaupunki = "Zagreb"
 sivu = "https://www.inmusicfestival.com/"
 lahde = "kayttaja"
 tila = "aktiivinen"
+seuranta = ["https://www.inmusicfestival.com/", "https://www.inmusicfestival.com/ulaznice/cijene-prodajna-mjesta-i-pogodnosti"]
 
 [[festivaali]]
 tunnus = "cactus"
@@ -367,6 +398,7 @@ kaupunki = "Brugge"
 sivu = "https://cactusfestival.be/"
 lahde = "kayttaja"
 tila = "aktiivinen"
+seuranta = ["https://cactusfestival.be/", "https://cactusfestival.be/programma/", "https://cactusfestival.be/info/ticket-info-nov2026/"]
 
 # --- Suomi (kaikki mukaan, käyttäjän päätös 10.12.2026) ---
 

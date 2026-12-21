@@ -52,8 +52,19 @@ Mallikortti: `festivaalit/flow.md`.
 7. **Muutokset viime tarkistuksesta** (viikkoseurantaa varten).
 8. **Lähteet**.
 
-## Seuranta (rakennetaan myöhemmin)
+## Viikkoseuranta (malli A, käytössä 21.12.2026)
 
-Viikkoskripti hakee jokaisen festivaalin etusivun, ohjelma- ja
-uutissivun ja vertaa edelliseen. Agentti päivittää vain muuttuneiden
-festivaalien kortit (aikajana + tila + makuosumat).
+`tyokalut/festariseuranta.py` ajetaan maanantaisin GitHubissa
+(`.github/workflows/festariseuranta.yml`). Se vertaa seurattujen
+festivaalien sivuja (`seuranta`-osoitteet tai `sivu` listassa) edelliseen
+viikkoon ilman tekoälyä ja kirjoittaa raportin `festivaalit/seuranta.md`.
+Seurataan muun Euroopan festivaalit ja Suomen kori 1.
+
+- Claude ei päivitä kortteja automaattisesti: näytä raportin muuttuneet
+  käyttäjälle, ja päivitä vain hänen valitsemansa (aikajana, tila,
+  makuosumat, "Muutokset viime tarkistuksesta").
+- Suomen kori 1:n festivaaleilla ei ole vielä kortteja; niiden päivät
+  (festarihaku, merkitty "tarkistamatta") tarkistetaan virallisilta
+  sivuilta ensimmäisellä kierroksella.
+- "Ohuet sivut": lisää listaan `seuranta`-osoite (lineup-/lippusivu) tai
+  `selain = true`, jos sivu rakentuu vasta selaimessa.
