@@ -50,6 +50,10 @@ mitään (esim. tuoreet arviot, kiertuepäivät). Kirjaa puute "Mitä ei saatu"
    verkosta "<artisti> live review", "how good is <artisti> live" ja suomeksi
    "<artisti> keikka-arvio". Painota tuoreita arvioita (nykyinen kiertue ja
    kokoonpano). Lue arviot itse, älä luota hakutulosten tiivistelmiin.
+   **Suomalaiset artistit**: hae myös "<artisti> keikkaraportti" ja
+   suomalaisista musiikkimedioista (esim. `site:soundi.fi`, Rumba,
+   Kaaoszine). Jos useampi arvio on saman kirjoittajan, etsi vielä yksi
+   riippumaton ääni (21.12.: Soundin arvio jäi löytymättä).
 5. **Settilistat**: älä avaa setlist.fm:ää (estää aina). Kokoa settitiedot
    live-arvioista; setlist.fm:n hakutuloksen tiivistelmän saa käyttää ⚠️-merkinnällä.
 6. **Kuvat** (vain linkit, ei latauksia): etsi **käytettäviä** kuvia, joiden
