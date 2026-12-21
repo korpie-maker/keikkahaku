@@ -15,11 +15,7 @@ lipputilanne_lahde: oma data (keikat.csv, git-historia), ei loppuunmyyntimerkint
 spotify: https://open.spotify.com/artist/3124xiqo2dThgkZ1f2VRQQ
 video: https://www.youtube.com/watch?v=VL0kdMJzeYU
 video_kuvaus: Grand Central Blues, musiikkivideo 18.12.2026 (yhtyeen virallinen kanava; virallista livevideota ei ole)
-kuva_tila: käyttövalmis lisenssin puolesta, käyttäjä päättää (haastattelukuva, ei livekuva; Jarva tupakoi kuvassa)
-kuva: https://commons.wikimedia.org/wiki/File:Taneli_Jarva.jpg
-kuvateksti: "Taneli Jarva 2022. Kuva: MirkoSon / CC BY 4.0"
-kuva_lisenssi: https://creativecommons.org/licenses/by/4.0/
-kuva_koko: 2856 × 1907, vaaka
+kuva_tila: ei kuvaa (käyttäjä hylkäsi Commonsin haastattelukuvan 21.12.)
 taustapaketti: taustat/t-jarva-the-dark-place.md
 valmis: ei
 ---
@@ -54,8 +50,6 @@ keikkaa edeltävänä päivänä. Kuuntele: toinen albumi *The Light*
 
 ## Esikatselu (näin kortti näkyy saitilla ja uutiskirjeessä)
 
-> **[kuva]** *Taneli Jarva 2022. Kuva: MirkoSon / CC BY 4.0*
->
 > ### T.Jarva & The Dark Place
 > **La 19.12. · Kuudes Linja, Helsinki** · klo 19.00 · 18 €
 >
@@ -80,10 +74,7 @@ yhtye.
 
 ## Kuva
 
-| Kuva | Vuosi | Koko | Lisenssi | Fokuksessa |
-|---|---|---|---|---|
-| [Taneli_Jarva.jpg](https://commons.wikimedia.org/wiki/File:Taneli_Jarva.jpg) | 2022 | 2856 × 1907 vaaka | CC BY 4.0, MirkoSon | Jarva yksin, aurinkolasit, tupakoi; haastattelukuva, ei livekuva |
-
-Pystykuvaa ei ole; vaakakuvan voi rajata pystyksi ("muokattu"). Yhtyeestä ei
-ole Commonsissa kuvia. Vaihtoehto: tunnelmakuva tai lupa Tuonelan
-keikkagalleriasta.
+Ei kuvaa. Käyttäjä hylkäsi 21.12. Commonsin ainoan kuvan
+([Taneli_Jarva.jpg](https://commons.wikimedia.org/wiki/File:Taneli_Jarva.jpg),
+haastattelukuva, ei livekuva). Yhtyeestä ei ole muita vapaita kuvia.
+Myöhemmin vaihtoehtoina tunnelmakuva tai lupa Tuonelan keikkagalleriasta.
