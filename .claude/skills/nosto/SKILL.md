@@ -19,7 +19,7 @@ käyttäjän tekstejä valmiiksi: anna niille vain aineksia.
 
 Mallikortti: `nostot/2026-12-10-nubiyan-twist.md`.
 
-**Ääni**: lue `muistiinpanot/aani.md` ennen aineksia. Ainekset ovat
+**Ääni**: lue `muistiinpanot/konsepti.md` (luvut 8–9) ennen aineksia. Ainekset ovat
 konkreettisia kiinnekohtia (miltä kuulostaa, mistä aloittaa kuuntelu, mikä
 keikassa on erityistä), eivät laatumääreitä eivätkä käyttäjän puolesta
 keksittyjä mielipiteitä.
