@@ -898,3 +898,14 @@ lahde = "festarihaku"
 tila = "aktiivinen"
 kori = 2
 huom = "2027 päivät selvittämättä (festarihaussa vain 2026)"
+
+[[festivaali]]
+tunnus = "down-by-the-laituri"
+nimi = "Down by the Laituri"
+maa = "Suomi"
+kaupunki = "Turku"
+sivu = "https://dbtl.fi"
+lahde = "festarihaku"
+tila = "aktiivinen"
+kori = 2
+huom = "festarihaun päivät 2027: 29.7.2027–31.7.2027 (tarkistamatta)"
