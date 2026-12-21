@@ -27,35 +27,27 @@ lipputilannetta ei tarkistettu.*
 
 ## Kommentti (käyttäjä)
 
-T.Jarva & The Dark Place tarjoilee juurevaa ja raskastunnelmaista musiikkia
-akustisesti. Genreksi sopisi folk noir tai vaihtoehtokantri. Raameista
-riippumatta kokemisen arvoista tunnelmointia joulukuun lämpimään pimeyteen.
+T.Jarva & The Dark Place tarjoilee juurevaa ja raskastunnelmaista musiikkia akustisesti. Genreksi sopisi vaikka dark folk tai alt-country. Raameista riippumatta kokemisen arvoista tunnelmointia joulukuun lämpimään pimeyteen.
 
-**Clauden muokkaukset alkuperäiseen:**
-- "T. jarva..." → "T.Jarva & The Dark Place" (yhtyeen koko nimi; tulkitsin
-  pisteet lyhenteeksi, korjaa jos tarkoitit muuta)
-- "Genre voisi olla folk noiria tai vaihtoehtokantria" → "Genreksi sopisi folk
-  noir tai vaihtoehtokantri" (sujuvampi lause, merkitys sama)
-- Kolmas lause ennallaan.
+**Clauden muokkaukset käyttäjän versioon (21.12.):**
+- "alt-country Raameista" → "alt-country. Raameista" (puuttuva piste)
 
-## Faktaosa (Claude)
+## Faktaosa (Claude, käyttäjän muokkaama)
 
-Taneli Jarva lauloi 1990-luvulla Sentencedissa. The Dark Place alkoi jouluna
-2018 hänen ja kitaristi Sami Hassisen akustisena duona, ja nyt lavalla on
-kahdeksan soittajaa ja laulajaa kontrabassosta kolmen laulajan kuoroon.
-Kuudes Linjan keikka oli ilmoitettu julkkareiksi ja kahden setin
-erikoiskeikaksi, ja uuden Grand Central Blues -videon yhtye julkaisi
-keikkaa edeltävänä päivänä. Kuuntele: toinen albumi *The Light*
-(Puuma Records 2026).
+Taneli Jarva lauloi 1990-luvulla Sentencedissa. The Dark Placen tarina alkoi 2018 hänen ja kitaristi Sami Hassisen akustisena duona, ja nyt lavalla on parhaimmillaan kahdeksan soittajaa ja laulajaa kontrabassosta kolmen laulajan kuoroon.
+
+**Käyttäjän muutokset Clauden luonnokseen:** "jouluna 2018" → "2018",
+"tarina alkoi", "parhaimmillaan" lisätty (Clauden korjaus: kirjoitusvirhe
+"parhaimmillaam"); julkkari-lause ja kuuntelusuositus poistettu.
 
 ## Esikatselu (näin kortti näkyy saitilla ja uutiskirjeessä)
 
 > ### T.Jarva & The Dark Place
 > **La 19.12. · Kuudes Linja, Helsinki** · klo 19.00 · 18 €
 >
-> T.Jarva & The Dark Place tarjoilee juurevaa ja raskastunnelmaista musiikkia akustisesti. Genreksi sopisi folk noir tai vaihtoehtokantri. Raameista riippumatta kokemisen arvoista tunnelmointia joulukuun lämpimään pimeyteen.
+> T.Jarva & The Dark Place tarjoilee juurevaa ja raskastunnelmaista musiikkia akustisesti. Genreksi sopisi vaikka dark folk tai alt-country. Raameista riippumatta kokemisen arvoista tunnelmointia joulukuun lämpimään pimeyteen.
 >
-> Taneli Jarva lauloi 1990-luvulla Sentencedissa. The Dark Place alkoi jouluna 2018 hänen ja kitaristi Sami Hassisen akustisena duona, ja nyt lavalla on kahdeksan soittajaa ja laulajaa kontrabassosta kolmen laulajan kuoroon. Kuudes Linjan keikka oli ilmoitettu julkkareiksi ja kahden setin erikoiskeikaksi, ja uuden Grand Central Blues -videon yhtye julkaisi keikkaa edeltävänä päivänä. Kuuntele: toinen albumi *The Light* (Puuma Records 2026).
+> Taneli Jarva lauloi 1990-luvulla Sentencedissa. The Dark Placen tarina alkoi 2018 hänen ja kitaristi Sami Hassisen akustisena duona, ja nyt lavalla on parhaimmillaan kahdeksan soittajaa ja laulajaa kontrabassosta kolmen laulajan kuoroon.
 >
 > 📺 [Katso livenä: Musta Kynnys 2025 (yleisön video)](https://www.youtube.com/watch?v=3uImXeXc1WI) · 🎧 [Kuuntele Spotifyssa](https://open.spotify.com/artist/3124xiqo2dThgkZ1f2VRQQ)
 > 🎟️ 18 € · [Kuudes Linja](https://kuudeslinja.com/)
