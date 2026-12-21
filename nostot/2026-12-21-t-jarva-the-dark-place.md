@@ -17,7 +17,7 @@ video: https://www.youtube.com/watch?v=3uImXeXc1WI
 video_kuvaus: Live at Musta Kynnys 29.3.2025, koko keikka (yleisön video, kanava Puntti Siukola; virallista livevideota ei ole, käyttäjä löysi 21.12.)
 kuva_tila: ei kuvaa (käyttäjä hylkäsi Commonsin haastattelukuvan 21.12.)
 taustapaketti: taustat/t-jarva-the-dark-place.md
-valmis: ei
+valmis: kyllä
 ---
 
 # T.Jarva & The Dark Place · la 19.12. · Kuudes Linja, Helsinki

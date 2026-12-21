@@ -97,11 +97,16 @@ kattaa useita rivejä (esim. kiertue). Nimet suuntaa antavia.
   hyväksytty (malli `taustat/nubiyan-twist.md`), **tiivis 15.12. alkaen**:
   painopiste muutoksissa, Livenä lyhyesti -osiossa ja keikan
   erityispiirteissä; enintään 2 tuloksetonta hakua per aihe; viralliset
-  linkit ensin artistin omalta sivulta. Laaja versio:
+  linkit ensin artistin omalta sivulta. Kotimaisilla artisteilla arviot
+  ensin kotimaisista medioista (Soundi, Rumba, Kaaoszine), ulkomaiset vasta
+  jos nämä eivät osu. Laaja versio:
   `muistiinpanot/arkisto/taustapaketti-laaja.md`. Kesto kirjataan, kokonaisluvut `mittaukset/taustapaketit.md`.
 - `/nosto` (taito `nosto`): `nostot/<pvm>-<artisti>.md`; käyttäjä antaa 1–3
   lauseen kommentin, Claude kirjoittaa erillisen faktaosan (brief 9.6:
-  ei keksittyjä mielipiteitä). Uudella työnkululla ei vielä testinostoa.
+  ei keksittyjä mielipiteitä). Ensimmäinen testinosto 21.12.
+  (T.Jarva & The Dark Place); käyttäjä lyhensi faktaosaa ja poisti
+  epävarmat kohdat. Livevideo: virallinen ensin, yleisön video käy, jos
+  laatu riittää (merkintä "yleisön video").
 - Festivaalikortti (taito `festivaalikortti`): `festivaalit/<tunnus>.md`.
 - `/ehdota` (taito `ehdota`): 5–10 keikkaa makuprofiilin mukaan + festivaalit
   artistilistan osumien mukaan ("uudet yhteydet"), tulos `ehdotukset/<pvm>.md`.
@@ -190,9 +195,9 @@ kortti (tunnus vuoden kanssa, esim. `oya-2028`).
 
 ## Jatkolista (ei järjestystä)
 
-Ensin: testinosto uudella `/nosto`-työnkululla (ensimmäinen
-referenssiehdokas, brief luku 10) ja korttien tietomalli. Nostoja tarvitaan
-10–20 (valmiina 2 kalibrointiaineistoa: Nubiyan Twist, Von Hertzen Brothers).
+Ensin: korttien tietomalli. Nostoja tarvitaan 10–20 (valmiina 3
+kalibrointiaineistoa: Nubiyan Twist, Von Hertzen Brothers, T.Jarva & The
+Dark Place).
 Aikasidonnaiset: We Out Here < 500 lippua; Øyan hinnat nousevat joulun
 jälkeen; Pukkelpopin myynti helmikuussa.
 Uutuuslista: seurataan; päiväkohtainen vaihtelu on normaalia.
