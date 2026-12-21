@@ -8,7 +8,15 @@
 poistettavat_venuet = [
     "Rymy-Eetu",
     "John Scott",
+    # käyttäjä 21.12.2026: baarit, hostellit ja muut sopimattomat paikat
+    "hostel", "Katubaari Axu", "Ilona", "Oodi", "Ruby & Fellas", "Tanner",
+    "Kanneltalo", "Manala", "Ihku",
 ]
+
+# Baarit ja pubit (käyttäjä 21.12.2026). Säännöllisiä lausekkeita venuen
+# nimeen: sana "pub", "irish" tai bar-loppuinen sana ("Bar Loose", "Linnabar").
+# "bar\b" ei osu esim. Barker-teatteriin.
+baarit = ['\bpub\b', 'irish', 'bar\b']
 
 # Laivakeikat (vertailu venuen nimeen)
 laivat = ["M/S ", "Viking", "Silja", "Tallink", "Eckerö", "Baltic Princess"]
