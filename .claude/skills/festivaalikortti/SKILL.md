@@ -66,12 +66,22 @@ Malli: `festivaalisivut/oya.md`, kentät `muistiinpanot/saitti.md`.
    hinta (alkuperäinen valuutta + eurot) tapahtumariville.
 4. **KK&F:n näkökulma** on käyttäjän. Anna sen tueksi kolme kiinnostavinta
    havaintoa, älä kirjoita sitä.
-5. **Kuva aina, jos vapaa löytyy.** Hae ainakin: Flickr lisenssisuodattimella
+5. **Kuva on sivun välttämätön osa, mutta haku on yksi kierros**
+   (käyttäjä 22.12.2026). Samalla kierroksella: Flickr lisenssisuodattimella
    (`flickr.com/search/?license=4%2C5%2C9%2C10&text=...`, selaimella, eri
-   hakusanoilla), kaupungin matkailutoimiston Flickr, Wikimedia Commons (haku
-   ja vuosikategoriat). Tarkista lisenssi kuvan sivulta ja katso kuva. Vasta
-   sitten festivaalin omat kuvat, joihin kysytään lupa.
+   hakusanoilla), kaupungin matkailutoimiston Flickr, Wikimedia Commons ja
+   festivaalin kuvaajan tai kuvatoimiston portfolio. Tarkista lisenssi kuvan
+   sivulta ja katso kuva. Jos vapaata ei löydy, kirjaa taustakorttiin 1–2
+   parasta ehdokasta lupapyyntöä varten ja lopeta haku. Estettyjä sivuja ei
+   yritetä uudelleen.
 6. Esikatselu: `python3 tyokalut/kortit.py --esikatselu <tiedosto>`.
+
+## Työn rajaus (käyttäjä 22.12.2026)
+
+- **Muutama festivaali per istunto**, sitten uusi istunto: pitkän keskustelun
+  uudelleenluku on suurin kuluerä (`mittaukset/festivaalisivut.md`).
+- **Laadusta ei tingitä**: arvioiden määrä ja taustakortin laajuus pidetään
+  ennallaan. Niiden karsimista harkitaan myöhemmin.
 
 ## Poliittisesti arat aiheet
 
