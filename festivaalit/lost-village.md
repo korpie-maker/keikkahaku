@@ -53,7 +53,12 @@ Julkinen teksti: `festivaalisivut/lost-village.md`.
 
 ### Kuvat
 
-**Vapaata kuvaa ei löytynyt.** Flickr lisenssisuodattimella: 6 hakua, ei yhtään Lost Village -kuvaa. **Tarkistamatta**: Wikimedia Commons, Openverse ja Geograph estivät haun 22.12. Flickrissä on festivaalikuvia ilman vapaata lisenssiosumaa (mm. summerfestivalguide, Abouttoblow, 2015). Seuraavaksi Commons uudelleen, sitten lupapyyntö festivaalilta (hello@lostvillagefestival.com).
+**Vapaata kuvaa ei löytynyt, lupa kysyttävä.** Paras lähde (käyttäjän löytö 22.12.): festivaalin kuvaajien [Fanatic Creativen portfolio](https://www.fanaticcreative.com/portfolio/lost-village/), "All images © Fanatic 2026". Ei saa käyttää ilman lupaa.
+
+- **1. toive**: [yleisö sinisen romuauton katolla](https://www.fanaticcreative.com/wp-content/uploads/2018/04/LOSTVILLAGE-2017-MAXMIECHOWSKI-FANATIC-0203-WEB-e1555588086465.jpg), 1999 × 1334 vaaka, 2017, Max Miechowski (nimi tiedostonimestä ⚠️). Sama asia kuin esittelyn ensimmäisessä lauseessa.
+- **2. toive**: [valaistu metsä yöllä](https://www.fanaticcreative.com/wp-content/uploads/2018/04/LOSTVILLAGE-2017-MAXMIECHOWSKI-FANATIC-0047-WEB-e1555588508189.jpg), 1999 × 1334 vaaka, 2017, sama kuvaaja ⚠️. Ei tunnistettavia ihmisiä.
+
+Haettu: Flickr lisenssisuodattimella (ei osumia; festivaalikuvat 2015 kaikki oikeudet pidätetty), Bing vapaalla lisenssillä. Tarkistamatta, haku estetty: Commons, Openverse, Geograph, Unsplash, Pexels, Google.
 
 ### Valuuttakurssi
 

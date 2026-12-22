@@ -8,7 +8,7 @@ sivusto = "https://lostvillagefestival.com/"
 julkaisutila = "luonnos"
 # julkaistu = VVVV-KK-PP
 jarjestys = 2
-# kuva puuttuu: vapaata kuvaa ei löytynyt 22.12.2026 (ks. festivaalit/lost-village.md)
+# kuva puuttuu: lupa kysyttävä Fanatic Creativelta (ks. festivaalit/lost-village.md)
 tapahtuma = "lost-village-2027"
 vuosiotsikko = "Lost Village 2027"
 ohjelma = "Ensimmäisessä julkistuksessa 39 esiintyjää, mukana Bonobo, Richie Hawtin, Joy Orbison ja Daphni. Livenä soittavat muun muassa The Avalanches, Jordan Rakei, Arlo Parks ja Confidence Man. Lisää nimiä on luvassa."
