@@ -1,51 +1,36 @@
----
-artisti: Von Hertzen Brothers
-keikka: Von Hertzen Brothers – Rarities 25th Anniversary Tour
-paiva: 2026-12-18
-aika: pe 18.12. ovet klo 20.00, Von Hertzen Brothers lavalla klo 21.30
-venue: Tavastia
-kaupunki: Helsinki
-hinta: ennakko 39,90 € (ympäristölippu 42,90 €), ovelta 45 €
-ikaraja: K-18
-lammittelijat: ei ilmoitettu
-lippulinkki: https://tavastiaklubi.fi/events/2026-12-18/von-hertzen-brothers-rarities-25th-anniversary-tour/120425/
-lipputilanne: vähissä
-lipputilanne_tarkistettu: 2026-12-15 20.58
-lipputilanne_lahde: tavastiaklubi.fi (Tiketin lippuosio: punainen merkki; vertailukeikalla vihreä)
-spotify: https://open.spotify.com/artist/5QA702pGd9qa2oWvp21ofG
-video: https://www.youtube.com/watch?v=ctZ1jYVz4Ro
-video_kuvaus: Peace Patrol, Live at Tavastia 2023 (yhtyeen virallinen kanava)
-kuva_tila: käyttövalmis (veljekset ovat nykyisiä jäseniä)
-kuva: https://commons.wikimedia.org/wiki/File:Provinssirock_20130614_-_Von_Hertzen_Brothers_-_01.jpg
-kuvateksti: "Von Hertzen Brothers Provinssirockissa 2013. Kuva: Cecil / CC BY-SA 3.0"
-kuva_lisenssi: https://creativecommons.org/licenses/by-sa/3.0/
-kuva_koko: 3119 × 2339, vaaka
-taustapaketti: taustat/von-hertzen-brothers.md
-valmis: kyllä
----
++++
+tunnus = "von-hertzen-brothers-rarities-2026"
+otsikko = "Von Hertzen Brothers: Rarities"
+tapahtumat = ["von-hertzen-brothers-helsinki-2026", "von-hertzen-brothers-tampere-2026"]
+julkaisutila = "luonnos"
+# julkaistu = VVVV-KK-PP
+tiivistelma = "Juhlavuoden päätöskeikoilla kuullaan harvoin esitettyjä kappaleita kuusihenkisellä kokoonpanolla."
+someteksti = """
+Von Hertzen Brothers: Rarities
+Pe 18.12. · Tavastia, Helsinki
+La 19.12. · Olympia, Tampere
 
-# Von Hertzen Brothers · pe 18.12. · Tavastia, Helsinki
+25-vuotisjuhlavuosi päättyy arkiston helmiin. Kosketinsoittaja Juha Kuoppala on mukana ensimmäistä kertaa kymmeneen vuoteen."""
+video = "https://www.youtube.com/watch?v=ctZ1jYVz4Ro"
+video_kuvaus = "Peace Patrol, Live at Tavastia 2023"
+spotify = "https://open.spotify.com/artist/5QA702pGd9qa2oWvp21ofG"
+kuva = "https://commons.wikimedia.org/wiki/File:Provinssirock_20130614_-_Von_Hertzen_Brothers_-_01.jpg"
+kuvateksti = "Von Hertzen Brothers Provinssirockissa 2013. Kuva: Cecil / CC BY-SA 3.0"
+kuva_lisenssi = "https://creativecommons.org/licenses/by-sa/3.0/"
+taustapaketti = "taustat/von-hertzen-brothers.md"
++++
 
-## Sinun tekstisi
+## Kommentti
 
-**Tiivis kuvaus** (2–3 lausetta):
 Von Hertzen Brothersin 25-vuotisjuhlavuoden viimeinen Helsingin-keikka. Rarities-keikoilla setti koostuu harvoin esitetyistä arkiston helmistä, ja lavalla on laajennettu kuusihenkinen kokoonpano. Luvassa pitkä ja hikinen prog-rock-ilta hienoilla lauluharmonioilla.
 
-**Miksi juuri nyt**: ei käytetä (kuvaus kertoo jo sen).
+## Taustoitus
 
-## Esikatselu (näin kortti näkyy saitilla ja uutiskirjeessä)
+Fanit saivat toivoa kappaleita settiin, ja osaa niistä ei ole koskaan soitettu livenä. Kosketinsoittaja Juha Kuoppala on mukana ensimmäistä kertaa kymmeneen vuoteen. Tavastialla äänitettiin myös yhtyeen ensimmäinen livealbumi, ja vuoden viimeinen keikka on seuraavana iltana Tampereella.
 
-> **[kuva]** *Von Hertzen Brothers Provinssirockissa 2013. Kuva: Cecil / CC BY-SA 3.0*
->
-> ### Von Hertzen Brothers: Rarities
-> **Pe 18.12. · Tavastia, Helsinki** · ovet 20.00, lavalla 21.30 · K-18
->
-> Von Hertzen Brothersin 25-vuotisjuhlavuoden viimeinen Helsingin-keikka. Rarities-keikoilla setti koostuu harvoin esitetyistä arkiston helmistä, ja lavalla on laajennettu kuusihenkinen kokoonpano. Luvassa pitkä ja hikinen prog-rock-ilta hienoilla lauluharmonioilla.
->
-> 📺 [Katso livenä: Peace Patrol, Live at Tavastia](https://www.youtube.com/watch?v=ctZ1jYVz4Ro) · 🎧 [Kuuntele Spotifyssa](https://open.spotify.com/artist/5QA702pGd9qa2oWvp21ofG)
-> 🎟️ **Liput vähissä** (tilanne 15.12. klo 20.58). Ennakko 39,90 €, ovelta 45 € · [Tavastia](https://tavastiaklubi.fi/events/2026-12-18/von-hertzen-brothers-rarities-25th-anniversary-tour/120425/)
+## Sisäinen (ei julkaista)
 
-## Ainekset teksteihisi (vain tarkistettuja ✅)
+### Ainekset (vain tarkistettuja ✅)
 
 **Livenä lyhyesti** (6 arviota, 2 nykyisestä kokoonpanosta): pitkä, kova ja
 hikinen prog-rock-ilta, jossa veljesten lauluharmoniat kantavat ja yleisö
@@ -66,7 +51,7 @@ Muut faktat:
 - Tausta: Emma 2006 (*Approach*), kolme listaykköstä, Progressive Music Awardsin Anthem of the Year 2013 (Flowers and Rust).
 - Sinun reaktiosi 12.12. ehdotukseen: "kyllä" (proge ja psykedelia ovat vahva linjasi).
 
-## Kuva ✅ käyttövalmis
+### Kuva ✅ käyttövalmis
 
 | Kuva | Vuosi | Koko | Lisenssi | Fokuksessa |
 |---|---|---|---|---|
