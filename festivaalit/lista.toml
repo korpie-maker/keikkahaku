@@ -155,6 +155,16 @@ lahde = "kayttaja"
 tila = "aktiivinen"
 
 [[festivaali]]
+tunnus = "lost-village"
+nimi = "Lost Village"
+maa = "Englanti"
+kaupunki = ""
+sivu = "https://lostvillagefestival.com/"
+lahde = "kayttaja"
+tila = "aktiivinen"
+seuranta = ["https://lostvillagefestival.com/music/", "https://lostvillagefestival.com/tickets/"]
+
+[[festivaali]]
 tunnus = "love-supreme"
 nimi = "Love Supreme Jazz Festival"
 maa = "Englanti"

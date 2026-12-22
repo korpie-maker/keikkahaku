@@ -30,6 +30,7 @@ Makuosumat: `data/artistilista.md` (17 artistia 10.12.).*
 | 13.–15.8. | [Flow](flow.md) | FI | 1. aalto, 18 | normaali, 269 € | The Womack Sisters |
 | 19.–22.8. | [We Out Here](we-out-here.md) | UK | ei julkistettu | **viimeinen erä, < 500 jäljellä**, £341 | – |
 | 19.–22.8. | [Pukkelpop](pukkelpop.md) | BE | ei julkistettu | ei myynnissä (2026: myynti 14.2., loppu 8.3.) | – |
+| 26.–29.8. | [Lost Village](lost-village.md) (22.12.) | UK | 1. aalto, 39 | **loppuunmyyty**, paketteja jäljellä | Bonobo, Joy Orbison, Richie Hawtin, The Avalanches |
 
 ## Lisätyt 10.12. illalla (aikajärjestyksessä)
 

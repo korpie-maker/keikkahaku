@@ -293,7 +293,7 @@ Seurataan tätä istunnosta toiseen. Tila: ✅ tehty, 🔶 kesken, ⬜ tekemätt
 | 11 | Uutiskirjeen kokoaminen (`/uutiskirje`) | ei | ⬜ ensimmäinen kirje käsin |
 | 12 | Someversio kortista | ei | 🔶 Instagram-teksti nostokortissa 22.12., käyttäjä ei ole vielä arvioinut |
 | 13 | Kuvat ja visuaalinen ilme (logo, värit) | osittain | ⬜ |
-| 14 | Sisältövaranto: 10–20 julkaisukelpoista korttia | kyllä | 🔶 3 nostoa (keikat menneet, kalibrointiaineistoa) ja Øyan sivu (näkökulma puuttuu) |
+| 14 | Sisältövaranto: 10–20 julkaisukelpoista korttia | kyllä | 🔶 3 nostoa (keikat menneet, kalibrointiaineistoa) sekä Øyan ja Lost Villagen sivut (näkökulmat puuttuvat, Lost Villagesta myös kuva) |
 
 **C. Ennen julkaisua**
 

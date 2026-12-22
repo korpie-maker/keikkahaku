@@ -33,3 +33,19 @@ tila = "myynnissä"
 tarkistettu = 2026-12-22
 julkaisutila = "luonnos"
 hinta = "4 päivän passi 3 999 NOK (noin 375 €)"
+
+[[tapahtuma]]
+tunnus = "lost-village-2027"
+nimi = "Lost Village"
+tyyppi = "euroopan-festari"
+alkaa = 2027-08-26
+paattyy = 2027-08-29
+paikka = "Norton Disney"
+kaupunki = "Lincolnshire"
+maa = "Englanti"
+linkki = "https://lostvillagefestival.com/"
+liput = "https://lostvillagefestival.com/tickets/"
+tila = "loppuunmyyty"
+tarkistettu = 2026-12-22
+julkaisutila = "luonnos"
+ikaraja = "K18"
