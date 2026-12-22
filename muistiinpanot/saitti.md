@@ -289,11 +289,11 @@ Seurataan tätä istunnosta toiseen. Tila: ✅ tehty, 🔶 kesken, ⬜ tekemätt
 | 7 | Uutiskirjeen rakenne (osiot, pituus, päivä) | kyllä | ⬜ |
 | 8 | Korttien tietomalli ja otsakeosa | kyllä | ✅ 22.12.2026, iteroidaan tarvittaessa |
 | 9 | Saitin rakenne | osittain | 🔶 sivut luonnosteltu tähän tiedostoon |
-| 10 | Julkaisumuoto: taustapaketista lukijan tekstiksi | kyllä | ⬜ |
+| 10 | Julkaisumuoto: taustapaketista lukijan tekstiksi | kyllä | 🔶 nostokortti ja festivaalisivu (malli Øya) 22.12. |
 | 11 | Uutiskirjeen kokoaminen (`/uutiskirje`) | ei | ⬜ ensimmäinen kirje käsin |
-| 12 | Someversio kortista | ei | ⬜ |
+| 12 | Someversio kortista | ei | 🔶 Instagram-teksti nostokortissa 22.12., käyttäjä ei ole vielä arvioinut |
 | 13 | Kuvat ja visuaalinen ilme (logo, värit) | osittain | ⬜ |
-| 14 | Sisältövaranto: 10–20 julkaisukelpoista korttia | kyllä | 🔶 2 nostoa (Nubiyan Twist, Von Hertzen Brothers) |
+| 14 | Sisältövaranto: 10–20 julkaisukelpoista korttia | kyllä | 🔶 3 nostoa (keikat menneet, kalibrointiaineistoa) ja Øyan sivu (näkökulma puuttuu) |
 
 **C. Ennen julkaisua**
 
@@ -302,4 +302,4 @@ Seurataan tätä istunnosta toiseen. Tila: ✅ tehty, 🔶 kesken, ⬜ tekemätt
 | 15 | Käyttöehdot ja datan käyttö (ei keikkalista.fi:n sisältöä) | kyllä | 🔶 linjaus tehty, tarkistetaan ensimmäisestä kirjeestä |
 | 16 | Tietosuoja (seloste, tilauksen vahvistus ja peruminen) | kyllä | ⬜ |
 | 17 | Kaupallisen yhteistyön merkintä | kun rahaa mukana | ⬜ |
-| 18 | Sisäisen listan yksityistäminen ja toimitustapa | ei (ennen repojen järjestelyä) | ⬜ |
+| 18 | Sisäisen listan yksityistäminen ja toimitustapa | ei (ennen repojen järjestelyä) | ⬜ hyllyllä 22.12. |

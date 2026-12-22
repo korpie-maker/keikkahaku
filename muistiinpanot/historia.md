@@ -7,6 +7,33 @@ Koko CLAUDE.md ennen tiivistystä: git-commit `7dc427c`.
 
 Ylläpito: istunnon lopussa uusi päivä lisätään ylimmäksi.
 
+## 22.12.2026: korttien tietomalli ja festarioppaan ensimmäinen sivu
+
+- **Tietomalli** käyttäjän määrittelyn mukaan: tapahtumarivi yhteisenä
+  faktakerroksena, päällä nostokortti ja festivaalisivu. Perustelu: tieto on
+  yhdessä paikassa, kiertueesta riittää yksi nosto ja "Tänä vuonna" voi
+  käyttää samaa riviä kuin kotimaan festarit (käyttäjän kysymys). B sisältää
+  aina A:n. Clauden lisäykset: tila "vähissä", hinta, klo, ikäraja, liput,
+  julkaisutila. Kolme nostoa siirretty, vanhat "valmis"-merkinnät → luonnos.
+  Nubiyan Twistille ja VHB:lle kirjoitettiin taustoitukset (käyttäjä ei ole
+  vielä kommentoinut).
+- **Øya, festarioppaan mallisivu**: ensimmäinen versio kertoi faktoja, ei
+  sitä, miksi festivaali kiinnostaa. Käyttäjän palaute: näkökulma ensin,
+  aloitus kiinnostavimmasta ominaisuudesta, ei väliotsikoita, artistit vain
+  vuoden osioon, hinnat myös euroina. Syventävä taustatyö (8 riippumatonta
+  raporttia), kulmaksi "kotimaiset artistit eivät ole lämmittelijöitä".
+  Käyttäjä: ok tässä vaiheessa, iteroidaan.
+- **Matkatiedot pois MVP:stä**; myöhemmin omana kokonaisuutenaan.
+- **Poliittisesti arat aiheet pois julkaisuista**, taustatyö nostaa ne
+  käyttäjälle. Lähtökohta: KKR:n omistus (Øya, Flow, Sziget, FIB).
+- **Kuvat**: Claude ehdotti ensin luvan pyytämistä festivaalilta, mutta
+  käyttäjän kysymyksen jälkeen laajempi haku löysi VisitOSLOn CC BY -kuvan.
+  Oppi: Flickr lisenssisuodattimella ja matkailutoimistot ennen
+  lupapyyntöä. Kirjattu festivaaliohjeisiin.
+- **Repon yksityisyys hyllylle** käyttäjän päätöksellä, vaikka taustakortit
+  ovat julkisia. Edellytys olisi listan toimitus muulla tavalla.
+- Viikkoseurannan ensimmäinen raportti (21.12.): ei merkittäviä muutoksia.
+
 ## 21.12.2026 (ilta): ensimmäinen testinosto
 
 - **Testinosto T.Jarva & The Dark Place** (Kuudes Linja 19.12., keikka jo
