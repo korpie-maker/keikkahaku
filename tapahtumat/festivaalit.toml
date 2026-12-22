@@ -1,0 +1,35 @@
+# Tapahtumarivit: festivaalit. Samat kentät kuin keikoilla (keikat.toml).
+# tyyppi: kotimaan-festari (Festaritutka) / euroopan-festari (festivaalisivun
+# "Tänä vuonna" -osio). Tunnus: festivaalit/lista.toml:n tunnus + vuosi.
+# Rivi tehdään vasta, kun päivät on tarkistettu viralliselta sivulta.
+
+[[tapahtuma]]
+tunnus = "flow-2027"
+nimi = "Flow Festival"
+tyyppi = "kotimaan-festari"
+alkaa = 2027-08-13
+paattyy = 2027-08-15
+paikka = "Suvilahti"
+kaupunki = "Helsinki"
+maa = "Suomi"
+linkki = "https://www.flowfestival.com/"
+tila = "myynnissä"
+tarkistettu = 2026-12-10
+julkaisutila = "luonnos"
+hinta = "3 päivää 269 €"
+
+[[tapahtuma]]
+tunnus = "oya-2027"
+nimi = "Øyafestivalen"
+tyyppi = "euroopan-festari"
+alkaa = 2027-08-11
+paattyy = 2027-08-14
+paikka = "Tøyenparken"
+kaupunki = "Oslo"
+maa = "Norja"
+linkki = "https://www.oyafestivalen.no/"
+liput = "https://shop.oyafestivalen.no/no/oyafestivalen-2027"
+tila = "myynnissä"
+tarkistettu = 2026-12-22
+julkaisutila = "luonnos"
+hinta = "4 päivän passi 3 999 NOK (noin 375 €)"

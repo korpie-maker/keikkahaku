@@ -1,54 +1,38 @@
----
-artisti: Nubiyan Twist
-keikka: Nubiyan Twist (UK)
-paiva: 2026-12-13
-aika: su 13.12. ovet klo 19.00 (soittoaika ilmoitetaan keikkapäivänä)
-venue: On the Rocks
-kaupunki: Helsinki
-hinta: ovelta 36 € + eteispalvelumaksu 3,80 €, jos lippuja jäljellä
-ikaraja: K-18
-lammittelijat: ei ilmoitettu
-lippulinkki: https://www.rocks.fi/tapahtumat/
-lipputilanne: loppuunmyyty
-lipputilanne_tarkistettu: 2026-12-10 13.35
-lipputilanne_lahde: rocks.fi (myös Live Nation)
-spotify: https://open.spotify.com/artist/5HNkGissAKlCv88sus7rVO
-video: https://www.youtube.com/watch?v=3q1HePj7T98
-video_kuvaus: Cape Town International Jazz Festival 2026 (festivaalin virallinen kanava)
-kuva_tila: vanha kokoonpano, käyttäjä hyväksyi 10.12.
-kuva: https://commons.wikimedia.org/wiki/File:Nubiyan_Twist_(52225495046).jpg
-kuvateksti: "Nubiyan Twist Doune the Rabbit Hole -festivaalilla 2022. Kuva: Conall / CC BY 2.0"
-kuva_lisenssi: https://creativecommons.org/licenses/by/2.0/
-kuva_koko: 3336 × 5008, pysty
-taustapaketti: taustat/nubiyan-twist.md
-valmis: kyllä
----
++++
+tunnus = "nubiyan-twist-2026"
+otsikko = "Nubiyan Twist"
+tapahtumat = ["nubiyan-twist-helsinki-2026"]
+julkaisutila = "luonnos"
+# julkaistu = VVVV-KK-PP
+tiivistelma = "Genrerajat ylittävä kollektiivi soittaa ensimmäisen Helsingin-keikkansa uuden levyn ja uuden kokoonpanon kanssa."
+someteksti = """
+Nubiyan Twist · su 13.12. · On the Rocks, Helsinki
 
-# Nubiyan Twist · su 13.12. · On the Rocks, Helsinki
+Jazzista afrobeatiin, soulista hiphopiin. Kollektiivin ensimmäinen Helsingin-keikka, mukana uusi laulaja Eniola Idowu ja keväällä ilmestynyt Chasing Shadows.
 
-## Sinun tekstisi
+Loppuunmyyty (tilanne 10.12.)."""
+video = "https://www.youtube.com/watch?v=3q1HePj7T98"
+video_kuvaus = "Cape Town Jazz Festival 2026"
+spotify = "https://open.spotify.com/artist/5HNkGissAKlCv88sus7rVO"
+kuva = "https://commons.wikimedia.org/wiki/File:Nubiyan_Twist_(52225495046).jpg"
+kuvateksti = "Nubiyan Twist Doune the Rabbit Hole -festivaalilla 2022. Kuva: Conall / CC BY 2.0"
+kuva_lisenssi = "https://creativecommons.org/licenses/by/2.0/"
+taustapaketti = "taustat/nubiyan-twist.md"
++++
 
-**Tiivis kuvaus** (2–3 lausetta):
+## Kommentti
+
 Huipputaitavien muusikoiden kollektiivi liikkuu musiikissaan sujuvasti genrerajojen yli jazzista afrobeatiin ja soulista hiphopiin rakentaen siitä täysin oman saundinsa, joka pääsee livenä entistä paremmin oikeuksiinsa.
 
-**Miksi juuri nyt** (1 lause):
 Alkuvuodesta uuden levyn julkaissut yhtye ei varmasti jätä kylmäksi ja tuo tarttuvat rytminsä ilahduttamaan vuoden pimeintä aikaa. Tanssikengät jalkaan!
 
-## Esikatselu (näin kortti näkyy saitilla ja uutiskirjeessä)
+## Taustoitus
 
-> **[kuva]** *Nubiyan Twist Doune the Rabbit Hole -festivaalilla 2022. Kuva: Conall / CC BY 2.0*
->
-> ### Nubiyan Twist
-> **Su 13.12. · On the Rocks, Helsinki** · ovet 19.00 · K-18
->
-> Huipputaitavien muusikoiden kollektiivi liikkuu musiikissaan sujuvasti genrerajojen yli jazzista afrobeatiin ja soulista hiphopiin rakentaen siitä täysin oman saundinsa, joka pääsee livenä entistä paremmin oikeuksiinsa.
->
-> **Miksi nyt:** Alkuvuodesta uuden levyn julkaissut yhtye ei varmasti jätä kylmäksi ja tuo tarttuvat rytminsä ilahduttamaan vuoden pimeintä aikaa. Tanssikengät jalkaan!
->
-> 📺 [Katso livenä: Cape Town Jazz Festival 2026](https://www.youtube.com/watch?v=3q1HePj7T98) · 🎧 [Kuuntele Spotifyssa](https://open.spotify.com/artist/5HNkGissAKlCv88sus7rVO)
-> 🎟️ **Loppuunmyyty** (tilanne 10.12. klo 13.35). Ovelta 36 €, jos lippuja jäljellä · [On the Rocks](https://www.rocks.fi/tapahtumat/)
+Yhtyeen ensimmäinen Helsingin-keikka: Suomessa se on aiemmin soittanut Tampere Jazz Happeningissa 2024. Kokoonpano uudistui tänä vuonna, ja laulajana on nyt Eniola Idowu. Uusin albumi *Chasing Shadows* ilmestyi maaliskuussa.
 
-## Ainekset teksteihisi (vain tarkistettuja ✅)
+## Sisäinen (ei julkaista)
+
+### Ainekset (vain tarkistettuja ✅)
 
 **Livenä lyhyesti** (6 luettua arviota, 2 nykyisestä kokoonpanosta):
 energinen, tanssittava ja yleisöä mukaan vetävä yhdeksänhenkinen kokoonpano,
@@ -70,7 +54,7 @@ Muut faktat:
 - Helsinki päättää joulukuun Itämeren-kiertueen (Gdańsk, Poznań, Varsova).
 - Sinun valintaperusteesi: "uuden aallon UK-jazzia, lähellä rytmimusiikkia tai jopa punkia, ehdottoman kiinnostava livenä".
 
-## Kuva ⚠️ vanha kokoonpano
+### Kuva ⚠️ vanha kokoonpano
 
 Käyttövapaat kuvat ovat vuosilta 2017 ja 2022 (ennen vuoden 2026 kokoonpanoa):
 

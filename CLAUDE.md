@@ -103,28 +103,32 @@ kattaa useita rivejä (esim. kiertue). Nimet suuntaa antavia.
   `muistiinpanot/arkisto/taustapaketti-laaja.md`. Kesto kirjataan, kokonaisluvut `mittaukset/taustapaketit.md`.
 - `/nosto` (taito `nosto`): `nostot/<pvm>-<artisti>.md`; käyttäjä antaa 1–3
   lauseen kommentin, Claude kirjoittaa erillisen faktaosan (brief 9.6:
-  ei keksittyjä mielipiteitä). Ensimmäinen testinosto 21.12.
-  (T.Jarva & The Dark Place); käyttäjä lyhensi faktaosaa ja poisti
-  epävarmat kohdat. Livevideo: virallinen ensin, yleisön video käy, jos
+  ei keksittyjä mielipiteitä). Faktaosa lyhyt, ei epävarmoja kohtia.
+  Livevideo: virallinen ensin, yleisön video käy, jos
   laatu riittää (merkintä "yleisön video").
-- Festivaalikortti (taito `festivaalikortti`): `festivaalit/<tunnus>.md`.
+- Festivaalit (taito `festivaalikortti`): sisäinen taustakortti
+  `festivaalit/<tunnus>.md` ja julkinen sivu `festivaalisivut/<tunnus>.md`
+  (malli `oya.md`; KK&F:n näkökulman kirjoittaa käyttäjä).
 - `/ehdota` (taito `ehdota`): 5–10 keikkaa makuprofiilin mukaan + festivaalit
   artistilistan osumien mukaan ("uudet yhteydet"), tulos `ehdotukset/<pvm>.md`.
   Esikarsinta `python3 tyokalut/ehdokkaat.py`. Reaktiot artistilistaan.
 - Kuvat: käyttövapaat, livekuvat ensin. **1 pysty + 1 vaaka riittää**
   (käyttäjä 12.12.). Vanhan kokoonpanon kuva käy, jos fokuksessa ei ole
-  entistä solistia. Kuviin ei käytetä paljon aikaa. Kuvasäännöt
-  tarkistetaan vielä kokonaisuutena.
+  entistä solistia. Kuviin ei käytetä paljon aikaa. **Festivaalisivulle
+  haetaan aina kuva** (22.12.): Flickr lisenssisuodattimella, matkailu-
+  toimistot, Commons. Kuvasäännöt tarkistetaan vielä kokonaisuutena.
 - Verkko: pilviympäristössä rajoittamaton yhteys, taustatyö tehdään täällä.
 
 ## Sisältölogiikka
 
-Kortit ovat perusyksikkö: saitti kokoaa ne, uutiskirje poimii viikon nostot,
-some tekee lyhyet versiot. Keikkakortti (`nostot/`), festivaalikortti
-(`festivaalit/`), artistikortti (`taustat/<artisti>.md`, yksi per artisti,
-palvelee keikkoja ja festivaaleja). Puuttuu: yhteinen otsakeosa (tyyppi, pvm,
-paikka, tila luonnos/julkaistu/piilotettu, linkit; kentät luonnosteltu
-`muistiinpanot/saitti.md`:hen), uutiskirjeen kokoaminen, someversio, saitti.
+**Tietomalli rakennettu 22.12.** (kentät `muistiinpanot/saitti.md`):
+tapahtumarivi (`tapahtumat/*.toml`) on yhteinen faktakerros, jonka päällä
+ovat nostokortti (`nostot/`, ajankohtainen) ja festivaalisivu
+(`festivaalisivut/`, festarioppaan pysyvä esittely). Julkaistu nosto (B)
+nousee tutkalle (A) automaattisesti. Tarkistus ja esikatselu:
+`python3 tyokalut/kortit.py [--esikatselu X.html]`. Kaikki sisältö on
+luonnoksina. Sisäisiä taustoja: `taustat/`, `festivaalit/<tunnus>.md`.
+Puuttuu: uutiskirjeen kokoaminen, saitti (someteksti syntyy nostokortissa).
 
 ## Makusilmukka
 
@@ -179,12 +183,19 @@ kortti (tunnus vuoden kanssa, esim. `oya-2028`).
   sisältöä: faktat alkuperäislähteestä, linkki venueen/lipunmyyjään, ei
   keikkalista.fi:n tekstejä eikä kuvia. Ennen julkaisua: käyttöehdot,
   kuvaoikeudet, kaupallisen yhteistyön merkintä, tietosuoja.
+- **Poliittisesti arat aiheet eivät kuulu julkaisuihin** (22.12.): taustatyö
+  etsii ne, Claude nostaa ne käyttäjälle erikseen.
+- Ei matkatietoja (lennot, majoitus) MVP:ssä. Hinnat alkuperäisessä
+  valuutassa ja euroina.
 
 ## Avoimet kysymykset
 
-- Sisäisen listan yksityistäminen ja toimitus: kun `keikkahaku` muutetaan
-  yksityiseksi (saitin suunnitelma), Pages-sivu lakkaa. Miten lista tulee
-  käyttäjälle (esim. sähköposti ma ja to, kirjautumissivu)?
+- **Hyllyllä 22.12.**: sisäisen listan yksityistäminen ja toimitus. Repo on
+  julkinen, joten taustakortitkin (myös arat aiheet) ovat luettavissa.
+  Yksityisenä Pages-sivu lakkaa: miten lista tulee käyttäjälle (esim.
+  sähköposti ma ja to)?
+- Saako Euroopan festivaalista tehdä myös ajankohtaisen noston (käyttäjän
+  hahmotelma 22.12. "mahdollinen", 21.12. linja: ei vuosinostoja)?
 - Kerrotaanko lukijalle tekoälyn käytöstä taustatyössä (viimeistään ennen
   julkaisua). Uutiskirjeen festariosion laajuus (ei lukittu).
 - keikkalista.fi:n käyttöehdot myös sisäisen tiedonkeruun osalta (brief 5.4).
@@ -195,20 +206,20 @@ kortti (tunnus vuoden kanssa, esim. `oya-2028`).
 
 ## Jatkolista (ei järjestystä)
 
-Ensin: korttien tietomalli. Nostoja tarvitaan 10–20 (valmiina 3
-kalibrointiaineistoa: Nubiyan Twist, Von Hertzen Brothers, T.Jarva & The
-Dark Place).
+Ensin: KK&F:n näkökulma Øyan sivulle (käyttäjä). Nostoja tarvitaan
+10–20 (nyt 3 kalibrointiaineistoa, keikat menneet).
 Aikasidonnaiset: We Out Here < 500 lippua; Øyan hinnat nousevat joulun
 jälkeen; Pukkelpopin myynti helmikuussa.
+To 24.12.: ensimmäinen automaattinen haku kymmenellä kaupungilla ja uusilla
+rajauksilla, tarkista tulos.
 Uutuuslista: seurataan; päiväkohtainen vaihtelu on normaalia.
 
-- Korttien tietomalli ja otsakeosa (osa saitin vaihetta 1): tapahtumarivi +
-  nostokortti, kiertuenosto (yksi kortti, useita rivejä), yhdistetty
-  nostokomento (keikka + kommentti → valmis kortti)
+- Käyttäjän katsottavana: Nubiyan Twistin ja VHB:n uudet taustoitukset sekä
+  kolmen noston tiivistelmät ja Instagram-tekstit
+- Yhdistetty nostokomento (keikka + kommentti → valmis kortti)
+- Festariopas: seuraavat festivaalit (käyttäjä valitsee), Øyan mallilla
 - Suomen kori 1: festivaalirivit ja päivien tarkistus virallisilta sivuilta
-- Ensimmäinen viikkoseurannan raportti GitHubissa (voi näyttää ylimääräisiä
-  muutoksia, koska lähtötilanne haettiin pilviympäristöstä)
-- Festivaalipaketti (3–5 kärkiartistia + max 10 riveinä, matkustettavuus)
+- Festivaalipaketti (3–5 kärkiartistia + max 10 riveinä)
 - Suomen festivaalikortit (ilman kortteja Suomen festivaalit eivät näy
   `/ehdota`-komennon festivaaliosassa)
 - Keikkalistan venuerajaus uusiin kaupunkeihin, jos lista tuntuu pitkältä

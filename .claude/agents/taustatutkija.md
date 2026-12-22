@@ -50,5 +50,7 @@ Tavoite on selvittää, mihin aikaa kuluu, ja tehostaa prosessia.
 - tiedoston polku ja oliko uusi vai päivitetty
 - 2–3 nostoehdotusta yhdellä rivillä kukin
 - tärkein muutos tai erityispiirre (jos löytyi)
+- poliittisesti arat aiheet tai kohut, jos löytyi (vain käyttäjälle, ei
+  julkaistavaksi)
 - merkittävimmät puutteet (mitä ei saatu)
 - kokonaiskesto ja hitain vaihe (yksi rivi)

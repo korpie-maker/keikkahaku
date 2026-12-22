@@ -1,0 +1,88 @@
+# Tapahtumarivit: keikat (Keikkatutka, taso A).
+# Kentät ja säännöt: muistiinpanot/saitti.md, "Korttien tietomalli".
+# Tarkistus: python3 tyokalut/kortit.py
+#
+# tunnus pysyy samana, vaikka päivä tai paikka muuttuisi.
+# julkaisutila: luonnos / julkaistu / piilotettu. Julkaistun noston rivi
+# näkyy tutkalla automaattisesti (B sisältää A:n).
+
+[[tapahtuma]]
+tunnus = "nubiyan-twist-helsinki-2026"
+nimi = "Nubiyan Twist"
+tyyppi = "keikka"
+alkaa = 2026-12-13
+klo = "ovet 19.00"
+paikka = "On the Rocks"
+kaupunki = "Helsinki"
+maa = "Suomi"
+linkki = "https://www.rocks.fi/tapahtumat/"
+tila = "loppuunmyyty"
+tarkistettu = 2026-12-10
+julkaisutila = "luonnos"
+genre = "jazz, afrobeat"
+hinta = "ovelta 36 €, jos lippuja jäljellä"
+ikaraja = "K-18"
+
+[[tapahtuma]]
+tunnus = "von-hertzen-brothers-helsinki-2026"
+nimi = "Von Hertzen Brothers"
+tyyppi = "keikka"
+alkaa = 2026-12-18
+klo = "ovet 20.00, lavalla 21.30"
+paikka = "Tavastia"
+kaupunki = "Helsinki"
+maa = "Suomi"
+linkki = "https://tavastiaklubi.fi/events/2026-12-18/von-hertzen-brothers-rarities-25th-anniversary-tour/120425/"
+tila = "vähissä"
+tarkistettu = 2026-12-15
+julkaisutila = "luonnos"
+genre = "progressiivinen rock"
+hinta = "39,90 €, ovelta 45 €"
+ikaraja = "K-18"
+
+[[tapahtuma]]
+tunnus = "von-hertzen-brothers-tampere-2026"
+nimi = "Von Hertzen Brothers"
+tyyppi = "keikka"
+alkaa = 2026-12-19
+paikka = "Olympia"
+kaupunki = "Tampere"
+maa = "Suomi"
+linkki = "https://www.lippu.fi/event/von-hertzen-brothers-rarities-25th-anniversary-tour-olympia-22065533/"
+tila = "tuntematon"   # Lippu.fi ei vastaa automaattisiin hakuihin
+tarkistettu = 2026-12-15
+julkaisutila = "luonnos"
+genre = "progressiivinen rock"
+
+[[tapahtuma]]
+tunnus = "t-jarva-the-dark-place-helsinki-2026"
+nimi = "T.Jarva & The Dark Place"
+tyyppi = "keikka"
+alkaa = 2026-12-19
+klo = "19.00"
+paikka = "Kuudes Linja"
+kaupunki = "Helsinki"
+maa = "Suomi"
+linkki = "https://kuudeslinja.com/"
+tila = "tuntematon"   # testinosto, tarkistettu vasta keikan jälkeen
+tarkistettu = 2026-12-21
+julkaisutila = "luonnos"
+genre = "alt-country, dark folk"
+hinta = "18 €"
+
+[[tapahtuma]]
+tunnus = "ursus-factory-helsinki-2027"
+nimi = "Ursus Factory 555"
+tyyppi = "keikka"
+alkaa = 2027-04-09
+klo = "ovet 19.00"
+paikka = "Tavastia"
+kaupunki = "Helsinki"
+maa = "Suomi"
+linkki = "https://tavastiaklubi.fi/events/2027-04-09/ursus-factory-555/123156/"
+tila = "myynnissä"
+tarkistettu = 2026-12-22
+julkaisutila = "luonnos"
+genre = "garage- ja punkrock"
+hinta = "37,50 €, ovelta 42 €"
+ikaraja = "K-18"

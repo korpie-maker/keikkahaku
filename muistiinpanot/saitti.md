@@ -103,21 +103,61 @@ kalenteri osoittautuu tarpeelliseksi.
 Julkiseen repoon kopioituu vain valmis saitti. Taustapaketit, muistiinpanot
 ja keikkalista.fi:n data eivät koskaan päädy sinne.
 
-## Kortti
+## Korttien tietomalli (käyttäjän määrittely 22.12.2026)
 
-- Kortin alussa on otsakeosa: tunnus, tyyppi, otsikko, tiivistelmä,
-  artisti, päivät (alku ja loppu), kaupunki, maa, venue, liput, lipputilanne
-  ja sen tarkistuspäivä, julkaisupäivä, julkaisutila sekä kuva, kuvateksti
-  ja kuvan oikeudet. Pakolliset ja valinnaiset kentät sovitaan vaiheessa 1.
-- **Julkaisutila**: `luonnos` (ei julki), `julkaistu`, `piilotettu`
-  (pois saitilta, säilyy repossa). Käyttäjä vaihtaa tilan itse. Skripti ei
-  koskaan muuta kortteja.
-- **Tunnus** pysyy, vaikka otsikko muuttuu, joten linkit eivät rikkoudu.
-- **Tapahtuma ja nosto ovat eri asioita**: tapahtumarivi (taso A) ja
-  nostokortti (taso B). Samasta festivaalista voi tulla useita nostoja.
-  Nosto viittaa tapahtumaan tunnuksella.
-- Saitilla on vain itse tarkistetut ja nostetut tapahtumat, ei koko
-  keikkakalenteria (keikkalista.fi:n data on vain sisäiseen käyttöön).
+Tapahtumarivi on yhteinen faktakerros, jonka päällä on kaksi toimituksellista
+sisältötyyppiä. Ne viittaavat riviin tunnuksella eivätkä toista sen tietoja.
+
+```
+Nostokortti (ajankohtainen)     Festivaalisivu (pysyvä)
+              └──────────┬──────────┘
+                   Tapahtumarivi
+     keikka · kotimaan-festari · euroopan-festari
+```
+
+**B sisältää A:n**: julkaistun noston rivit näkyvät tutkalla automaattisesti.
+
+| Tyyppi | Tiedosto | Pakolliset | Valinnaiset |
+|---|---|---|---|
+| Tapahtumarivi | `tapahtumat/*.toml` | tunnus, nimi, tyyppi, alkaa, paikka, kaupunki, maa, linkki, tila, tarkistettu, julkaisutila | paattyy, genre, myynti_alkaa; Clauden lisäykset: klo, hinta, ikaraja, liput |
+| Nostokortti | `nostot/*.md` | tunnus, otsikko, tapahtumat, julkaisutila, Kommentti (käyttäjä), Taustoitus; Claude tekee: tiivistelma, someteksti | video, spotify, kuva (vaatii kuvatekstin ja lisenssin) |
+| Festivaalisivu | `festivaalisivut/*.md` | tunnus, nimi, alaotsikko, sijainti, ajankohta, sivusto, julkaisutila, KK&F:n näkökulma (käyttäjä), Esittely | kuva (aina, jos löytyy), jarjestys, tapahtuma, vuosiotsikko, ohjelma, muutokset |
+
+- **Julkaisupäivä** (`julkaistu`) on pakollinen, kun julkaisutila on
+  `julkaistu`. Noston kautta tutkalle tuleva rivi saa päivän nostolta.
+- **Tapahtuman tila**: julkistettu, myynnissä, vähissä, loppuunmyyty,
+  peruttu, siirretty, tuntematon.
+- **Julkaisutila**: `luonnos`, `julkaistu`, `piilotettu`. Käyttäjä päättää
+  vaihdosta. Skripti ei koskaan muuta kortteja.
+- **Tunnus** pysyy, vaikka otsikko, päivä tai paikka muuttuu. Keikka:
+  artisti-kaupunki-vuosi, festivaali: listan tunnus + vuosi (`oya-2027`).
+- **Nosto toimii myös pelkkänä tekstinä.** Hinta näkyy nostossa ja
+  festivaalisivulla, ei tutkan riveillä.
+- **Festivaalisivun järjestys**: kuva, alaotsikko, KK&F:n näkökulma, yhtenäinen
+  esittely (80–150 sanaa, ei väliotsikoita, alkaa kiinnostavimmasta
+  ominaisuudesta), lopuksi vuoden osio (esim. "Øya 2027").
+- **Vuoden osio** saa päivät, paikan, tilan ja lippulinkin tapahtumariviltä.
+  Artistit vain täällä, ei pysyvässä esittelyssä. Uutena vuonna vaihdetaan
+  rivi, esittely säilyy.
+- **Hinnat** alkuperäisessä valuutassa ja euroina (EKP:n kurssi).
+- **Ei matkatietoja MVP:ssä**: lennot ja majoitus myöhemmin omana
+  kokonaisuutenaan.
+- **Poliittisesti arat aiheet eivät kuulu julkaisuihin.** Taustatyö etsii ne ja
+  Claude nostaa ne käyttäjälle erikseen.
+- `festivaalit/<tunnus>.md` on edelleen sisäinen taustakortti, ei julkinen.
+- Tarkistus ja esikatselu: `python3 tyokalut/kortit.py`.
+
+### Sisällöt kanavittain (käyttäjän hahmotelma 22.12.2026)
+
+| | Tapahtumarivi | Nostokortti | Festivaalisivu |
+|---|---|---|---|
+| Etusivu | Tutka | Tuoreimmat nostot | Uusimmat festarilöydöt |
+| Keikat | Keikkatutka | Top Picks | – |
+| Suomen festarit | Festaritutka | Top Picks | – |
+| Euroopan festariopas | Ajankohtaiset tiedot | Mahdollinen ajankohtainen nosto (avoin: 21.12. linjattiin, ettei vuosinostoja) | Pysyvä esittely |
+| Oma URL | Ei välttämätön | Kyllä | Kyllä |
+| Uutiskirje | Mahdollinen listaus | Pääsisältöä | Pääsisältöä |
+| Instagram | Ei lähtökohtaisesti | Kyllä | Kyllä |
 
 ## Saitin rakenne (MVP, käyttäjän sivukartta ja päätökset 21.12.2026)
 
@@ -247,13 +287,13 @@ Seurataan tätä istunnosta toiseen. Tila: ✅ tehty, 🔶 kesken, ⬜ tekemätt
 | # | Tehtävä | Estää | Tila |
 |---|---|---|---|
 | 7 | Uutiskirjeen rakenne (osiot, pituus, päivä) | kyllä | ⬜ |
-| 8 | Korttien tietomalli ja otsakeosa | kyllä | 🔶 kentät luonnosteltu tähän tiedostoon |
+| 8 | Korttien tietomalli ja otsakeosa | kyllä | ✅ 22.12.2026, iteroidaan tarvittaessa |
 | 9 | Saitin rakenne | osittain | 🔶 sivut luonnosteltu tähän tiedostoon |
-| 10 | Julkaisumuoto: taustapaketista lukijan tekstiksi | kyllä | ⬜ |
+| 10 | Julkaisumuoto: taustapaketista lukijan tekstiksi | kyllä | 🔶 nostokortti ja festivaalisivu (malli Øya) 22.12. |
 | 11 | Uutiskirjeen kokoaminen (`/uutiskirje`) | ei | ⬜ ensimmäinen kirje käsin |
-| 12 | Someversio kortista | ei | ⬜ |
+| 12 | Someversio kortista | ei | 🔶 Instagram-teksti nostokortissa 22.12., käyttäjä ei ole vielä arvioinut |
 | 13 | Kuvat ja visuaalinen ilme (logo, värit) | osittain | ⬜ |
-| 14 | Sisältövaranto: 10–20 julkaisukelpoista korttia | kyllä | 🔶 2 nostoa (Nubiyan Twist, Von Hertzen Brothers) |
+| 14 | Sisältövaranto: 10–20 julkaisukelpoista korttia | kyllä | 🔶 3 nostoa (keikat menneet, kalibrointiaineistoa) ja Øyan sivu (näkökulma puuttuu) |
 
 **C. Ennen julkaisua**
 
@@ -262,4 +302,4 @@ Seurataan tätä istunnosta toiseen. Tila: ✅ tehty, 🔶 kesken, ⬜ tekemätt
 | 15 | Käyttöehdot ja datan käyttö (ei keikkalista.fi:n sisältöä) | kyllä | 🔶 linjaus tehty, tarkistetaan ensimmäisestä kirjeestä |
 | 16 | Tietosuoja (seloste, tilauksen vahvistus ja peruminen) | kyllä | ⬜ |
 | 17 | Kaupallisen yhteistyön merkintä | kun rahaa mukana | ⬜ |
-| 18 | Sisäisen listan yksityistäminen ja toimitustapa | ei (ennen repojen järjestelyä) | ⬜ |
+| 18 | Sisäisen listan yksityistäminen ja toimitustapa | ei (ennen repojen järjestelyä) | ⬜ hyllyllä 22.12. |

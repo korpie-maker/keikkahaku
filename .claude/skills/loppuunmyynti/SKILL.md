@@ -13,4 +13,6 @@ disable-model-invocation: true
    ei ole, `general-purpose` + ohjeet tiedostosta `.claude/agents/loppuunmyynti.md`).
 4. Päivitä taulukko valinnat-tiedostoon (lisää uusi tarkistus, älä poista vanhaa),
    commitoi ja pushaa.
+   Jos keikalla on tapahtumarivi (`tapahtumat/keikat.toml`), päivitä sen
+   `tila` ja `tarkistettu` ja aja `python3 tyokalut/kortit.py`.
 5. Näytä käyttäjälle taulukko ja kerro, mikä muuttui edellisestä tarkistuksesta.

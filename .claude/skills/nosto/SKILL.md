@@ -19,7 +19,8 @@ esikatselussa. Säännöt: EDITORIAL_BRIEF.md luku 9.6 (ei keksittyjä
 kokemuksia eikä mielipiteitä; epäselvästä kommentista kysytään).
 "Miksi nyt" ei ole erillinen pakollinen kenttä.
 
-Mallikortti: `nostot/2026-12-10-nubiyan-twist.md`.
+Mallikortit: `nostot/2026-12-21-t-jarva-the-dark-place.md` (yksi keikka) ja
+`nostot/2026-12-15-von-hertzen-brothers.md` (yksi nosto, kaksi keikkaa).
 
 **Ääni**: lue `EDITORIAL_BRIEF.md` (luvut 8–9 ja MVP-päätökset) ennen
 kortin kirjoittamista. Faktaosa on konkreettinen ja tiivis (Top Picks
@@ -34,11 +35,11 @@ kortin kirjoittamista. Faktaosa on konkreettinen ja tiivis (Top Picks
    kaupunki, hinta, ikäraja, lämppärit, virallinen lippulinkki (venue tai
    lipunmyyjä, ei keikkalista.fi).
 3. **Lipputilanne nyt**: tarkista venuen sivulta (`curl` tai
-   `node tyokalut/nayta_sivu.js <url>`), kirjaa tila ja kellonaika (Suomen
-   aika). Tilat: myynnissä · vähissä · loppuunmyyty · ei vielä myynnissä
-   (+ myynnin alku). Julkaisuteksti tilan mukaan:
+   `node tyokalut/nayta_sivu.js <url>`), kirjaa riville `tila` ja `tarkistettu`
+   (Suomen aika). Tilat: julkistettu (ei vielä myynnissä, + `myynti_alkaa`) ·
+   myynnissä · vähissä · loppuunmyyty · peruttu · siirretty · tuntematon. Julkaisuteksti tilan mukaan:
    - loppuunmyyty → "Loppuunmyyty" + ovimyynti/jonotus, jos järjestäjä kertoo
-   - ei vielä myynnissä → "Liput myyntiin <pvm klo>"
+   - julkistettu → "Liput myyntiin <pvm klo>"
    Juuri ennen julkaisua tilanne päivitetään `/loppuunmyynti`-komennolla.
 4. **Katso livenä**: livevideon linkki paketin "Livenä lyhyesti" -osiosta
    (kiinteä kenttä `video`). Virallinen livevideo ensin (artisti, festivaali,
@@ -54,15 +55,29 @@ kortin kirjoittamista. Faktaosa on konkreettinen ja tiivis (Top Picks
    jo annettu). Tueksi näytä lyhyesti paketin "Livenä lyhyesti" -tuomio ja
    2–4 ✅-faktaa. Valintaperuste `data/valinnat.csv`:ssä on vihje
    kiinnostuksesta, ei kommentti. ⚠️-tietoja ei käytetä.
+   Poliittisesti arat aiheet kerrotaan käyttäjälle, ei kirjoiteta korttiin.
 8. **Faktaosa**: Claude kirjoittaa 1–3 lausetta: mistä on kyse, mikä
    keikassa on kiinnostavaa (✅-faktat), ja kuuntelusuositus (levy tai
    kappale), jos paketissa on peruste. Ei minä-muotoa, ei mielipiteitä.
-9. Kirjoita kortti tiedostoon `nostot/<tämä päivä>-<artisti>.md`: osiot
-   **Kommentti** (käyttäjän teksti, Clauden muokkaukset merkittynä
-   esikatseluun) ja **Faktaosa**, sitten esikatselu. Commit + push
-   työhaaraan, näytä esikatselu. Kun käyttäjä hyväksyy, aseta
-   `valmis: kyllä`. Hyväksytyt kortit ovat ehdokkaita
-   EDITORIAL_BRIEF.md:n lukuun 10 (referenssit), käyttäjä päättää.
+9. **Tapahtumarivi**: lisää keikka tiedostoon `tapahtumat/keikat.toml`
+   (Suomen festivaali: `tapahtumat/festivaalit.toml`), jos riviä ei vielä
+   ole. Kiertueesta yksi rivi per keikka. Päivä, paikka, hinta, linkki ja
+   lipputilanne kirjataan **vain riville**, ei korttiin.
+10. **Kortti** tiedostoon `nostot/<tämä päivä>-<artisti>.md`: otsake
+    (`+++`, TOML), osiot `## Kommentti`, `## Taustoitus` (= faktaosa) ja
+    `## Sisäinen (ei julkaista)` (ainekset, kuvavaihtoehdot, muokkaukset
+    käyttäjän kommenttiin). Kentät: `muistiinpanot/saitti.md`, "Korttien
+    tietomalli". Claude kirjoittaa myös kentät `tiivistelma` (1 lause) ja
+    `someteksti` (lyhyt, toimii ilman linkkejä) kommentin ja ✅-faktojen
+    pohjalta. Kuva, video ja Spotify saavat puuttua: kortin pitää toimia
+    pelkkänä tekstinä.
+11. Aja `python3 tyokalut/kortit.py --esikatselu <scratchpad>/esikatselu.html`
+    ja lähetä esikatselu käyttäjälle. Kerro erikseen Clauden muokkaukset
+    kommenttiin. Commit + push työhaaraan. `julkaisutila = "luonnos"`,
+    kunnes käyttäjä itse pyytää julkaisemaan; silloin `julkaistu` ja
+    kortin päivä `julkaistu = VVVV-KK-PP`. Rivi nousee tutkalle samalla
+    automaattisesti. Hyväksytyt kortit ovat ehdokkaita
+    EDITORIAL_BRIEF.md:n lukuun 10 (referenssit), käyttäjä päättää.
 
 ## Kuvasäännöt
 
