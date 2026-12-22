@@ -55,6 +55,7 @@ kortin kirjoittamista. Faktaosa on konkreettinen ja tiivis (Top Picks
    jo annettu). Tueksi näytä lyhyesti paketin "Livenä lyhyesti" -tuomio ja
    2–4 ✅-faktaa. Valintaperuste `data/valinnat.csv`:ssä on vihje
    kiinnostuksesta, ei kommentti. ⚠️-tietoja ei käytetä.
+   Poliittisesti arat aiheet kerrotaan käyttäjälle, ei kirjoiteta korttiin.
 8. **Faktaosa**: Claude kirjoittaa 1–3 lausetta: mistä on kyse, mikä
    keikassa on kiinnostavaa (✅-faktat), ja kuuntelusuositus (levy tai
    kappale), jos paketissa on peruste. Ei minä-muotoa, ei mielipiteitä.

@@ -8,6 +8,7 @@ tapahtumat/*.toml, nostot/*.md, festivaalisivut/*.md. Ei muuta kortteja.
 Paluukoodi 1, jos virheitä. Luonnoksen puute on huomautus, julkaistun virhe.
 """
 import argparse
+import base64
 import html
 import re
 import sys
@@ -25,10 +26,10 @@ RIVI_VALINNAISET = ["paattyy", "julkaistu", "klo", "genre", "myynti_alkaa", "hin
 NOSTO_PAKOLLISET = ["tunnus", "otsikko", "tapahtumat", "julkaisutila", "tiivistelma", "someteksti"]
 NOSTO_VALINNAISET = ["julkaistu", "video", "video_kuvaus", "spotify", "kuva", "kuvateksti",
                      "kuva_lisenssi", "taustapaketti"]
-SIVU_PAKOLLISET = ["tunnus", "nimi", "sijainti", "ajankohta", "sivusto", "julkaisutila"]
-SIVU_VALINNAISET = ["julkaistu", "jarjestys", "tapahtuma", "nimet", "muutokset", "muutokset_tarkistettu"]
-SIVU_OSIOT = ["Musiikillinen profiili", "Konsepti ja ympäristö",
-              "Mikä tekee siitä erityisen", "KK&F:n näkökulma"]
+SIVU_PAKOLLISET = ["tunnus", "nimi", "alaotsikko", "sijainti", "ajankohta", "sivusto", "julkaisutila"]
+SIVU_VALINNAISET = ["julkaistu", "jarjestys", "kuva", "kuvatiedosto", "kuvateksti", "kuva_lisenssi",
+                    "tapahtuma", "vuosiotsikko", "ohjelma", "muutokset", "muutokset_tarkistettu"]
+SIVU_OSIOT = ["KK&F:n näkökulma", "Esittely"]
 PAIVAKENTAT = {"alkaa", "paattyy", "tarkistettu", "julkaistu", "muutokset_tarkistettu"}
 LINKKIKENTAT = {"linkki", "liput", "sivusto", "video", "spotify", "kuva", "kuva_lisenssi"}
 SISAINEN = "Sisäinen (ei julkaista)"
@@ -129,6 +130,12 @@ def tarkista(rivit, nostot, sivut):
         for osio in SIVU_OSIOT:
             if not s["osiot"].get(osio):
                 puute(f"puuttuu osio {osio}")
+        if not s.get("kuva"):
+            huomautukset.append(f"{s['tiedosto']}: festivaalisivulta puuttuu kuva")
+        elif not (s.get("kuvateksti") and s.get("kuva_lisenssi")):
+            puute("kuvalta puuttuu kuvateksti tai käyttöoikeus")
+        if s.get("kuvatiedosto") and not (JUURI / s["kuvatiedosto"]).is_file():
+            virhe(f"kuvatiedostoa {s['kuvatiedosto']} ei ole")
         rivi = tunnukset.get(s.get("tapahtuma"))
         if s.get("tapahtuma") and not rivi:
             virhe(f"tapahtumariviä {s['tapahtuma']} ei ole")
@@ -189,17 +196,25 @@ def nosto_html(n, rivit, tanaan):
 
 
 def sivu_html(s, rivit, tanaan):
-    osiot = "".join(f"<h4>{e(o)}</h4>" + (teksti(s["osiot"][o]) if s["osiot"].get(o)
-                    else '<p class="puuttuu">Odottaa tekstiäsi</p>') for o in SIVU_OSIOT)
+    nako = s["osiot"].get("KK&F:n näkökulma")
+    nako = (f'<div class="kommentti">{teksti(nako)}</div>' if nako
+            else '<p class="puuttuu">KK&amp;F:n näkökulma: odottaa tekstiäsi</p>')
+    kuva = ""
+    if s.get("kuvatiedosto"):
+        data = base64.b64encode((JUURI / s["kuvatiedosto"]).read_bytes()).decode()
+        kuva = (f'<figure><img alt="" src="data:image/jpeg;base64,{data}">'
+                f'<figcaption>{e(s.get("kuvateksti", ""))}</figcaption></figure>')
     r, nyt = rivit.get(s.get("tapahtuma")), ""
     if r:
         tark = min(r["tarkistettu"], s.get("muutokset_tarkistettu", r["tarkistettu"]))
-        nyt = (f'<div class="nyt"><h4>Tänä vuonna</h4><ul class="rivit">{rivi_html(r, tanaan, hinta=True)}</ul>'
-               f'<p><strong>Ohjelmassa mm.</strong> {e(", ".join(s.get("nimet", [])))}</p>'
-               f'<p>{e(s.get("muutokset", ""))}</p>'
+        nyt = (f'<div class="nyt"><h4>{e(s.get("vuosiotsikko", "Tänä vuonna"))}</h4>'
+               f'<ul class="rivit">{rivi_html(r, tanaan, hinta=True)}</ul>'
+               f'<p>{e(s.get("ohjelma", ""))}</p><p>{e(s.get("muutokset", ""))}</p>'
                f'<p><small>Tiedot tarkistettu {tark.day}.{tark.month}.{tark.year}</small></p></div>')
-    return (f'<article><h3>{e(s["nimi"])}</h3><p>{e(s["sijainti"])} · {e(s["ajankohta"])} · '
-            f'<a href="{e(s["sivusto"])}">Virallinen sivusto</a></p>{osiot}{nyt}</article>')
+    return (f'<article>{kuva}<h3>{e(s["nimi"])}</h3><p class="ala">{e(s.get("alaotsikko", ""))}</p>'
+            f'<p><small>{e(s["sijainti"])} · {e(s["ajankohta"])} · '
+            f'<a href="{e(s["sivusto"])}">Virallinen sivusto</a></small></p>'
+            f'{nako}{teksti(s["osiot"].get("Esittely", ""))}{nyt}</article>')
 
 
 TYYLI = """:root{color-scheme:light}body{font:16px/1.55 system-ui,sans-serif;max-width:44rem;margin:0 auto;
@@ -212,6 +227,8 @@ border-radius:4px;padding:0 .35rem;white-space:nowrap}.merkki.nosto{background:#
 .kommentti{font-size:1.08rem}.kuva{background:#eee;padding:2.2rem 1rem;text-align:center;font-size:.85rem;
 border-radius:5px;margin-bottom:.8rem}.nyt{background:#f3f3f3;border-radius:6px;padding:.1rem 1rem .5rem;
 margin-top:1.2rem}.some{white-space:pre-line;background:#f3f3f3;padding:.8rem;border-radius:6px}
+figure{margin:0 0 1rem}img{width:100%;border-radius:5px;display:block}
+figcaption{font-size:.8rem;color:#555;margin-top:.3rem}.ala{font-size:1.15rem}
 .puuttuu{color:#a33;font-style:italic}small,.huom{color:#555}a{color:#0b4fa8}
 @media(max-width:34rem){.rivit li{grid-template-columns:1fr auto}.pvm{grid-column:1/-1}}"""
 

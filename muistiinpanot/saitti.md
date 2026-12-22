@@ -121,7 +121,7 @@ Nostokortti (ajankohtainen)     Festivaalisivu (pysyvä)
 |---|---|---|---|
 | Tapahtumarivi | `tapahtumat/*.toml` | tunnus, nimi, tyyppi, alkaa, paikka, kaupunki, maa, linkki, tila, tarkistettu, julkaisutila | paattyy, genre, myynti_alkaa; Clauden lisäykset: klo, hinta, ikaraja, liput |
 | Nostokortti | `nostot/*.md` | tunnus, otsikko, tapahtumat, julkaisutila, Kommentti (käyttäjä), Taustoitus; Claude tekee: tiivistelma, someteksti | video, spotify, kuva (vaatii kuvatekstin ja lisenssin) |
-| Festivaalisivu (hahmotelma) | `festivaalisivut/*.md` | tunnus, nimi, sijainti, ajankohta, sivusto, julkaisutila, neljä tekstiosiota | jarjestys, tapahtuma, nimet, muutokset |
+| Festivaalisivu | `festivaalisivut/*.md` | tunnus, nimi, alaotsikko, sijainti, ajankohta, sivusto, julkaisutila, KK&F:n näkökulma (käyttäjä), Esittely | kuva (aina, jos löytyy), jarjestys, tapahtuma, vuosiotsikko, ohjelma, muutokset |
 
 - **Julkaisupäivä** (`julkaistu`) on pakollinen, kun julkaisutila on
   `julkaistu`. Noston kautta tutkalle tuleva rivi saa päivän nostolta.
@@ -133,9 +133,17 @@ Nostokortti (ajankohtainen)     Festivaalisivu (pysyvä)
   artisti-kaupunki-vuosi, festivaali: listan tunnus + vuosi (`oya-2027`).
 - **Nosto toimii myös pelkkänä tekstinä.** Hinta näkyy nostossa ja
   festivaalisivulla, ei tutkan riveillä.
-- **Festivaalisivun "Tänä vuonna"** saa päivät, paikan, tilan ja lippulinkin
-  tapahtumariviltä. Sivulla itsellään ovat vain kiinnostavimmat nimet ja
-  merkittävät muutokset. Uutena vuonna vaihdetaan rivi, esittely säilyy.
+- **Festivaalisivun järjestys**: kuva, alaotsikko, KK&F:n näkökulma, yhtenäinen
+  esittely (80–150 sanaa, ei väliotsikoita, alkaa kiinnostavimmasta
+  ominaisuudesta), lopuksi vuoden osio (esim. "Øya 2027").
+- **Vuoden osio** saa päivät, paikan, tilan ja lippulinkin tapahtumariviltä.
+  Artistit vain täällä, ei pysyvässä esittelyssä. Uutena vuonna vaihdetaan
+  rivi, esittely säilyy.
+- **Hinnat** alkuperäisessä valuutassa ja euroina (EKP:n kurssi).
+- **Ei matkatietoja MVP:ssä**: lennot ja majoitus myöhemmin omana
+  kokonaisuutenaan.
+- **Poliittisesti arat aiheet eivät kuulu julkaisuihin.** Taustatyö etsii ne ja
+  Claude nostaa ne käyttäjälle erikseen.
 - `festivaalit/<tunnus>.md` on edelleen sisäinen taustakortti, ei julkinen.
 - Tarkistus ja esikatselu: `python3 tyokalut/kortit.py`.
 
@@ -279,7 +287,7 @@ Seurataan tätä istunnosta toiseen. Tila: ✅ tehty, 🔶 kesken, ⬜ tekemätt
 | # | Tehtävä | Estää | Tila |
 |---|---|---|---|
 | 7 | Uutiskirjeen rakenne (osiot, pituus, päivä) | kyllä | ⬜ |
-| 8 | Korttien tietomalli ja otsakeosa | kyllä | 🔶 rakennettu 22.12., festivaalisivu vielä hahmotelma |
+| 8 | Korttien tietomalli ja otsakeosa | kyllä | ✅ 22.12.2026, iteroidaan tarvittaessa |
 | 9 | Saitin rakenne | osittain | 🔶 sivut luonnosteltu tähän tiedostoon |
 | 10 | Julkaisumuoto: taustapaketista lukijan tekstiksi | kyllä | ⬜ |
 | 11 | Uutiskirjeen kokoaminen (`/uutiskirje`) | ei | ⬜ ensimmäinen kirje käsin |

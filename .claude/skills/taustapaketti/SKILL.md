@@ -119,6 +119,9 @@ mitään (esim. tuoreet arviot, kiertuepäivät). Kirjaa puute "Mitä ei saatu"
    Jos tavoitemäärä ei täyty, sano se. Lupaa vaativat tai epäselvät kuvat eivät
    kuulu taulukkoon: mainitse ne yhdellä rivillä vinkkinä ("lupa kysyttävä:
    <lähde/kuvaaja>"), älä linkitä.
+   **🔒 Vain käyttäjälle** (tarvittaessa): poliittisesti arat aiheet ja
+   kohut, joihin törmäät, lähteineen. Ei julkaistavaan tekstiin
+   (käyttäjä 22.12.2026).
 9. **Mitä ei saatu**: estetyt tai puuttuvat lähteet
 10. **Lähteet** linkkeinä
 

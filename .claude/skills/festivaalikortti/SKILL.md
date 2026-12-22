@@ -1,6 +1,6 @@
 ---
 name: festivaalikortti
-description: Tekee tai päivittää festivaalikortin festivaalit/<tunnus>.md (päivät, paikka, lineupin tila ja julkistusaallot, lipunmyynnin vaiheet ja hinnat, makuosumat, matkustettavuus). Käytä, kun käyttäjä pyytää festivaalikorttia, festivaalin tilannetta tai viikkoseurannan päivitystä.
+description: Tekee tai päivittää festivaalikortin festivaalit/<tunnus>.md (päivät, paikka, lineupin tila ja julkistusaallot, lipunmyynnin vaiheet ja hinnat, makuosumat) ja festarioppaan julkisen festivaalisivun. Käytä, kun käyttäjä pyytää festivaalikorttia, festivaaliesittelyä, festivaalin tilannetta tai viikkoseurannan päivitystä.
 ---
 
 # Festivaalikortti
@@ -44,13 +44,40 @@ Mallikortti: `festivaalit/flow.md`.
    Näytä osumat **päivittäin** (vahvin päivä esiin). Kun käyttäjä nostaa
    artisteja lineupista, lisää ne `data/artistilista.md`:hen (lähde
    `festivaali`) ja ehdotetut mutta nostamatta jääneet sen alaosioon.
-6. **Matkustettavuus Suomesta**: lähin lentokenttä ja suora lento
-   Helsingistä (kyllä/ei), laiva/juna-vaihtoehto, kenttä → festivaalialue,
-   majoitusmuoto (leirintä, hotellit, festivaalin paketit). Ei hintoja,
-   tai vain "tyypillisesti n. X €, tarkistettu pvm". Suomalaisille
-   festivaaleille: junayhteys Helsingistä, Tampereelta ja Turusta.
+6. **Matkustettavuus Suomesta**: ei tehdä MVP:ssä (käyttäjä 22.12.2026).
+   Lennot ja majoitus myöhemmin omana kokonaisuutenaan.
 7. **Muutokset viime tarkistuksesta** (viikkoseurantaa varten).
 8. **Lähteet**.
+
+## Festivaalisivu festarioppaaseen (julkinen, 22.12.2026)
+
+Kun käyttäjä valitsee festivaalin oppaaseen: `festivaalisivut/<tunnus>.md`.
+Malli: `festivaalisivut/oya.md`, kentät `muistiinpanot/saitti.md`.
+
+1. **Taustatyö** taustakorttiin (malli `festivaalit/oya.md`): musiikillinen
+   identiteetti ja aiemmat ohjelmistot, mittakaava, kokemus, 2–3 asiaa jotka
+   erottavat festivaalin muista. Vähintään 4 riippumatonta arviota, ei
+   järjestäjän markkinointitekstin varassa. Kirjaa ristiriidat ja arvioiden
+   mahdollinen puolueellisuus (lehdistömatkat).
+2. **Esittely**: 80–150 sanaa, ei väliotsikoita, alkaa kiinnostavimmasta
+   ominaisuudesta. Ei geneerisiä kuvauksia eikä superlatiiveja, ei vihjettä
+   siitä, että olemme käyneet paikalla. Kuvaava alaotsikko.
+3. **Vuoden osio**: ohjelma ja muutokset vain täällä; päivät, liput ja
+   hinta (alkuperäinen valuutta + eurot) tapahtumariville.
+4. **KK&F:n näkökulma** on käyttäjän. Anna sen tueksi kolme kiinnostavinta
+   havaintoa, älä kirjoita sitä.
+5. **Kuva aina, jos vapaa löytyy.** Hae ainakin: Flickr lisenssisuodattimella
+   (`flickr.com/search/?license=4%2C5%2C9%2C10&text=...`, selaimella, eri
+   hakusanoilla), kaupungin matkailutoimiston Flickr, Wikimedia Commons (haku
+   ja vuosikategoriat). Tarkista lisenssi kuvan sivulta ja katso kuva. Vasta
+   sitten festivaalin omat kuvat, joihin kysytään lupa.
+6. Esikatselu: `python3 tyokalut/kortit.py --esikatselu <tiedosto>`.
+
+## Poliittisesti arat aiheet
+
+Etsi ne aina (omistus, boikotit, sponsorit, artistikohut), kirjaa
+taustakorttiin osioon "🔒 Vain käyttäjälle" ja kerro käyttäjälle erikseen.
+**Ei julkaistavaan tekstiin** (käyttäjä 22.12.2026).
 
 ## Viikkoseuranta (malli A, käytössä 21.12.2026)
 

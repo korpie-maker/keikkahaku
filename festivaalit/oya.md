@@ -2,28 +2,7 @@
 
 *Taustatyö 22.12.2026 · tapahtumatiedot tarkistettu 10.12.2026 klo 16.00 · lähde: oyafestivalen.no (etusivu, artistit, neljä julkistusuutista, lahjalippu-uutinen, lippukauppa, lippu- ja käytännön info)*
 
-## Julkaistava luonnos (22.12.2026, odottaa käyttäjän hyväksyntää)
-
-*Tietomalli on ennallaan, joten teksti ei ole vielä tiedostossa
-`festivaalisivut/oya.md`. Rakenne: KK&F:n näkökulma ensin, sitten esittely
-ilman väliotsikoita, lopuksi Øya 2027.*
-
-**Alaotsikko:** Festivaali, jolla kotimaiset artistit eivät ole lämmittelijöitä
-
-**KK&F:n näkökulma:** (käyttäjä kirjoittaa)
-
-**Esittely:**
-
-Kun Øya aloitti vuonna 1999, useimmat Norjan festivaalit nojasivat ulkomaisiin nimiin ja kotimaiset yhtyeet soittivat alkuun. Oslon pieniä klubeja pyörittäneet perustajat käänsivät asetelman: puolet artisteista norjalaisia, ja heille kunnon soittoajat. Ajatus elää yhä. Girl in Red eteni festivaalin pienimmältä lavalta pääesiintyjäksi, ja viimeisen illan päänimi on perinteisesti norjalainen. Samassa puistossa ovat viime vuosina soittaneet niin Nick Cave, Charli xcx, Devo kuin Mogwai.
-
-Tøyenparkenissa lavalta toiselle kävelee muutamassa minuutissa, ja päälava on rinteen alla, joten se näkyy kauaskin. Arvioissa toistuu yleisö, joka malttaa kuunnella: hiljainen kappale saa soida hiljaisuudessa. Leirintää tai festarikaaosta täältä ei kannata hakea. Kun puisto sulkeutuu kello 23, ohjelma jatkuu Oslon klubeilla, jotka järjestävät yökeikat itse. Samalla matkalla näkee siis kaksi asiaa: ison festivaalin ja kaupungin oman musiikkielämän.
-
-**Øya 2027:**
-
-- Ke–la 11.–14.8.2027, Tøyenparken, Oslo
-- Neljän päivän passi 3 999 NOK (noin 375 €), alle 23-vuotiaille ja opiskelijoille 3 499 NOK (noin 328 €). Seuraava hintaporras on 4 299 NOK (noin 404 €), ja festivaali on ilmoittanut hintojen nousevan joulun jälkeen.
-- Julkistettu 29 artistia, mukana Pavement, Dinosaur Jr., Kevin Morby, Dina Ögon ja norjalainen pääesiintyjä Arif. Robynille tämä on vuoden ainoa keikka Norjassa. The Strokes, Massive Attack ja Robyn soittavat samalla viikolla myös Flow'ssa.
-- Suora lento Helsingistä kestää 1 h 35 min. Oslo on Helsinkiä kalliimpi, eikä festivaalilla ole leirintää, joten majoitus kannattaa laskea mukaan ajoissa.
+Julkinen teksti: `festivaalisivut/oya.md`.
 
 ## Taustatyö: mikä Øyasta tekee kiinnostavan (22.12.2026)
 
@@ -62,24 +41,25 @@ Tøyenparkenissa lavalta toiselle kävelee muutamassa minuutissa, ja päälava o
 2. Yleisö kuuntelee, ja puisto on tehty kuuntelemista varten (rinne, lyhyet matkat, soundcheckit).
 3. Festivaali ulottuu Oslon klubeihin, jotka järjestävät yöohjelman itse.
 
-### Kiistanalainen: omistus
+### 🔒 Vain käyttäjälle: omistus (ei julkaista, käyttäjä 22.12.)
 
 - Øya myytiin 2018 Superstructille, jonka KKR osti 2024. KKR:n Israel-kytkökset johtivat boikottikampanjaan ja mielenosoituksiin 2025 ✅ (IQ, NME, Wikipedia)
 - Festivaali on ottanut kantaa Palestiinan puolesta ja tehnyt yhteistyötä Amnestyn kanssa ✅. Norjan Palestiina-komitea ei enää priorisoi boikottia, mutta se ei tarkoita omistuksen hyväksymistä ✅. Vuonna 2026 portilla oli yhä "Ban Øya" -banderolleja ✅ (Line of Best Fit).
 - **Sama omistaja on myös Flow'lla, Szigetillä ja FIBillä** (Wikipedia), joten linjaus kannattaa tehdä kaikille kerralla.
 
-### Matkustaminen Suomesta
+### Matkustaminen Suomesta (ei julkaista MVP:ssä)
 
 - **Lento**: Finnair suoraan Helsingistä 1 h 35 min, neljä vuoroa 22.12.2026 ✅ (Finnairin aikataulu). Esimerkkihinta meno-paluu alkaen 149 € (27.–30.1.2027) ✅. ⚠️ Elokuun 2027 hintaa ei saatu.
 - **Kustannustaso**: Oslo Helsinkiä kalliimpi; tuoppi noin 11 € (Helsinki 9 €) ⚠️ (Numbeo, käyttäjien ilmoittamia). Hotellihintoja ei tarkistettu, festivaalilla ei ole leirintää.
 - **Perillä**: metro Tøyeniin, kaikki linjat pysähtyvät ✅
 - **Ilmasto**: yleisön matkat olivat 84 % päästöistä 2025 ✅ (festivaalin raportti)
 
-### Kuvat: hyviä on, lupa puuttuu
+### Kuvat
 
-- Festivaalin oma [Flickr-tili](https://www.flickr.com/photos/oyafestival/collections), kokoelma "Atmosphere Øya 2026". **Kaikki oikeudet pidätetty** (tarkistettu kuudesta kuvasta), joten käyttö vaatii luvan. Osassa kuvaaja nimetty (esim. Maja Brenna, Helge Brekke, Ole Christian Klamas).
-- **Ehdokas**: "Atmosphere-ØYA 2026-02", [keskiviikon albumi](https://www.flickr.com/photos/oyafestival/albums/72177720335122054): lava puiden alla, vaaka. Kuvaajaa ei ole merkitty.
-- Wikimedia Commonsissa on vain vanhempia kuvia (2005–2018); niitä ei katsottu läpi.
+- **✅ Valittu**: [VisitOSLO, Flickr](https://www.flickr.com/photos/visitoslo/23139918273/), CC BY 2.0, 1024 × 768 vaaka (suurin ladattava koko; riittää saitille, ei suureen tulosteeseen). Päälava rinteen alla, yleisö nurmella. Tallennettu `kuvat/oya.jpg`. Ladattu Flickriin 12/2015, kuvauspäivä merkitty 7.8.2015 ⚠️ (ei vahvistettu), joten vuotta ei mainita kuvatekstissä.
+- Vaihtoehdot, CC BY-SA 2.0, Erik F. Brandsborg: [yleisö vastavalossa](https://www.flickr.com/photos/braerik/25110519825/) ja [käsi ilmassa, mustavalkoinen](https://www.flickr.com/photos/braerik/25110515985/). Molemmat 2009, vanhasta festivaalipuistosta.
+- Commonsissa artistikuvia, mm. Chappell Roan 2025 (vain 500 × 625).
+- Festivaalin oma [Flickr](https://www.flickr.com/photos/oyafestival/collections) ("Atmosphere Øya 2026"): parhaat ja tuoreimmat, mutta kaikki oikeudet pidätetty. Lupa kysyttävä, jos halutaan tuore kuva.
 
 ### Valuuttakurssi
 
