@@ -108,15 +108,18 @@ kattaa useita rivejä (esim. kiertue). Nimet suuntaa antavia.
   laatu riittää (merkintä "yleisön video").
 - Festivaalit (taito `festivaalikortti`): sisäinen taustakortti
   `festivaalit/<tunnus>.md` ja julkinen sivu `festivaalisivut/<tunnus>.md`
-  (malli `oya.md`; KK&F:n näkökulman kirjoittaa käyttäjä).
+  (malli `oya.md`; KK&F:n näkökulman kirjoittaa käyttäjä). Luonnoksina Øya
+  ja Lost Village. **Muutama festivaali per istunto**, laadusta ei tingitä
+  (22.12.; kestot `mittaukset/festivaalisivut.md`).
 - `/ehdota` (taito `ehdota`): 5–10 keikkaa makuprofiilin mukaan + festivaalit
   artistilistan osumien mukaan ("uudet yhteydet"), tulos `ehdotukset/<pvm>.md`.
   Esikarsinta `python3 tyokalut/ehdokkaat.py`. Reaktiot artistilistaan.
 - Kuvat: käyttövapaat, livekuvat ensin. **1 pysty + 1 vaaka riittää**
   (käyttäjä 12.12.). Vanhan kokoonpanon kuva käy, jos fokuksessa ei ole
-  entistä solistia. Kuviin ei käytetä paljon aikaa. **Festivaalisivulle
-  haetaan aina kuva** (22.12.): Flickr lisenssisuodattimella, matkailu-
-  toimistot, Commons. Kuvasäännöt tarkistetaan vielä kokonaisuutena.
+  entistä solistia. Kuviin ei käytetä paljon aikaa. **Kuva on festivaalisivun
+  välttämätön osa, haku yksi kierros** (22.12.): Flickr lisenssisuodattimella,
+  matkailutoimistot, Commons, festivaalin kuvaajan portfolio; muuten
+  ehdokkaat lupapyyntöä varten taustakorttiin. Kuvasäännöt tarkistetaan vielä kokonaisuutena.
 - Verkko: pilviympäristössä rajoittamaton yhteys, taustatyö tehdään täällä.
 
 ## Sisältölogiikka
@@ -145,7 +148,7 @@ valinnat vahvistavat sen.
 
 ## Festivaalit
 
-`festivaalit/lista.toml`: 87 (37 muu Eurooppa + 50 Suomi). Suomen
+`festivaalit/lista.toml`: 88 (38 muu Eurooppa + 50 Suomi). Suomen
 festivaalit luokiteltu 21.12. festarihaku.fi:n listalta: **kori 1** (17,
 kiinnostavimmat) ja **kori 2** (33); unohdetut eivät ole listalla. Euroopan
 kortit ja Flow valmiina (`festivaalit/yhteenveto.md`); Suomen kortteja ei
@@ -196,6 +199,7 @@ kortti (tunnus vuoden kanssa, esim. `oya-2028`).
   sähköposti ma ja to)?
 - Saako Euroopan festivaalista tehdä myös ajankohtaisen noston (käyttäjän
   hahmotelma 22.12. "mahdollinen", 21.12. linja: ei vuosinostoja)?
+- Voiko festivaalisivun julkaista ilman kuvaa, jos lupaa ei saada?
 - Kerrotaanko lukijalle tekoälyn käytöstä taustatyössä (viimeistään ennen
   julkaisua). Uutiskirjeen festariosion laajuus (ei lukittu).
 - keikkalista.fi:n käyttöehdot myös sisäisen tiedonkeruun osalta (brief 5.4).
@@ -206,7 +210,7 @@ kortti (tunnus vuoden kanssa, esim. `oya-2028`).
 
 ## Jatkolista (ei järjestystä)
 
-Ensin: KK&F:n näkökulma Øyan sivulle (käyttäjä). Nostoja tarvitaan
+Ensin: KK&F:n näkökulma Øyan ja Lost Villagen sivuille (käyttäjä). Nostoja tarvitaan
 10–20 (nyt 3 kalibrointiaineistoa, keikat menneet).
 Aikasidonnaiset: We Out Here < 500 lippua; Øyan hinnat nousevat joulun
 jälkeen; Pukkelpopin myynti helmikuussa.
@@ -217,7 +221,9 @@ Uutuuslista: seurataan; päiväkohtainen vaihtelu on normaalia.
 - Käyttäjän katsottavana: Nubiyan Twistin ja VHB:n uudet taustoitukset sekä
   kolmen noston tiivistelmät ja Instagram-tekstit
 - Yhdistetty nostokomento (keikka + kommentti → valmis kortti)
-- Festariopas: seuraavat festivaalit (käyttäjä valitsee), Øyan mallilla
+- Lost Village: käyttäjän kommentti esittelytekstiin; kuvan lupapyyntö
+  parkissa (viesti valmiina `festivaalit/lost-village.md`)
+- Festariopas: seuraavat festivaalit (käyttäjä valitsee)
 - Suomen kori 1: festivaalirivit ja päivien tarkistus virallisilta sivuilta
 - Festivaalipaketti (3–5 kärkiartistia + max 10 riveinä)
 - Suomen festivaalikortit (ilman kortteja Suomen festivaalit eivät näy

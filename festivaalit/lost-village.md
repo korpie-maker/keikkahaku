@@ -60,6 +60,23 @@ Julkinen teksti: `festivaalisivut/lost-village.md`.
 
 Haettu: Flickr lisenssisuodattimella (ei osumia; festivaalikuvat 2015 kaikki oikeudet pidätetty), Bing vapaalla lisenssillä. Tarkistamatta, haku estetty: Commons, Openverse, Geograph, Unsplash, Pexels, Google.
 
+**Lupapyyntö parkissa (käyttäjä 22.12.).** Lähetetään Fanaticille (sivun "Talk to us") ja festivaalille (hello@lostvillagefestival.com):
+
+> **Subject: Permission to use one Lost Village photo**
+>
+> Hi,
+>
+> I'm putting together Keikat, keikat ja festarit, a new Finnish online guide to selected European festivals. Lost Village is one of the first festivals in it.
+>
+> We would love to use this photo from Fanatic's Lost Village portfolio on the festival's page: [1. toiveen osoite]
+>
+> Would you allow us to use it, and is there a fee? The page is permanent, so we would need ongoing online use, and ideally our newsletter and Instagram too. The site may carry advertising or partnerships later on.
+>
+> If this one isn't available, we'd be happy with another photo you can recommend. Please also let us know how to credit the photographer.
+>
+> Many thanks,
+> [nimi]
+
 ### Valuuttakurssi
 
 EKP 21.12.2026: 1 € = 0,83743 GBP ✅

@@ -7,6 +7,23 @@ Koko CLAUDE.md ennen tiivistystä: git-commit `7dc427c`.
 
 Ylläpito: istunnon lopussa uusi päivä lisätään ylimmäksi.
 
+## 22.12.2026 (iltapäivä): Lost Village festarioppaaseen
+
+- **Lost Village** (Englanti, käyttäjän valinta) Øyan mallilla: taustakortti,
+  sivun luonnos, tapahtumarivi ja viikkoseuranta. Kulma: hylätyksi kyläksi
+  lavastettu metsä ja päiväpainotteinen klubimusiikki; Joy Orbisonin
+  "flight fm" syntyi matkalla festivaalille. Vuoden 2027 liput loppuunmyyty.
+  Käyttäjä ei ole vielä kommentoinut tekstiä.
+- **Kuva**: vapaata ei löytynyt. Käyttäjä löysi festivaalin kuvaajien
+  (Fanatic Creative) portfolion, josta valittiin kaksi ehdokasta.
+  Lupapyyntö kirjoitettiin, mutta käyttäjä jätti sen parkkiin.
+- **Ajankäytön analyysi** (käyttäjän pyyntö, `mittaukset/festivaalisivut.md`):
+  noin 7 minuuttia per festivaali. Suurin kuluerä on pitkän keskustelun
+  uudelleenluku; Lost Villagessa kuvan etsintä vei vajaan kolmanneksen.
+- **Päätökset**: muutama festivaali per istunto ja kuvahaku yhtenä
+  kierroksena. Laadusta ei tingitä: arvioiden määrän (8 → 4–5) ja
+  taustakortin karsimista harkitaan myöhemmin.
+
 ## 22.12.2026: korttien tietomalli ja festarioppaan ensimmäinen sivu
 
 - **Tietomalli** käyttäjän määrittelyn mukaan: tapahtumarivi yhteisenä
