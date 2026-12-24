@@ -7,6 +7,28 @@ Koko CLAUDE.md ennen tiivistystä: git-commit `7dc427c`.
 
 Ylläpito: istunnon lopussa uusi päivä lisätään ylimmäksi.
 
+## 24.12.2026 (jatkoa): kuusi nostoa, tutkarivit ja saitin prototyyppi
+
+- **Kuusi korttia** käyttäjän kommenteista: Young Gun Silver Fox, Vimma, Us,
+  Von Hertzen Brothers (vanhasta nostosta), Slomosa ja Scientist.
+- **25 tutkariviä tarkistettu** venuen, järjestäjän tai artistin sivulta, 23
+  kunnossa (vain Helsinki). Five Finger Death Punch on loppuunmyyty ja Lamb of
+  God soittaa samassa konsertissa. Rony Rexin 23.1. ja 6.2. paikkaa ei saatu
+  vahvistettua: rivit piilotettiin.
+- **Päätökset**: Five Finger Death Punch jää tutkalle loppuunmyytynä, ei
+  nostoa. Huora & Lähiöbotox ja Saimaa (tehdään kiertueesta) hyllylle. Usin
+  sitaatti ja Scientistin sanamuoto ratkaistaan tekstien viimeistelyssä.
+- **Saitin prototyyppi** (`tyokalut/saitti.py`). Clauden ensimmäinen ilme
+  (pinkki, punainen, vinyylit) korvattiin käyttäjän Visual Design Guidelines
+  v1.1 -ohjeella: kolmirivinen masthead, paperi ja mustesininen, ranneleima ja
+  festarirannekkeet. Clauden ratkaisut: nostokorttien kuvat mustesinisinä,
+  otsikkofontti Archivo (sama ulkonäkö kaikilla laitteilla).
+- **Paikkakuvat**: käyttäjä halusi nähdä kuvat protossa, joten ne otettiin
+  YouTube-videoista ilman käyttöoikeutta. Ei GitHubiin eikä julki.
+- **Opit**: Wikimedia ja Openverse rajoittavat pilvestä tehtyjä hakuja (429),
+  yritetään myöhemmin. Projektin tai käyttäjän osoitetta ei laiteta hakujen
+  tunnisteeseen (tapahtui kerran, neljä pyyntöä Wikimedialle).
+
 ## 24.12.2026: testikierros 1, yksitoista taustaa ja kolme nostoa
 
 - **Tavoite**: saittia ja työnkulkua testataan oikealla sisällöllä, keikat
