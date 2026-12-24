@@ -18,7 +18,7 @@ from pathlib import Path
 
 JUURI = Path(__file__).resolve().parent.parent
 TYYPIT = {"keikka", "kotimaan-festari", "euroopan-festari"}
-TILAT = {"julkistettu", "myynnissä", "vähissä", "loppuunmyyty", "peruttu", "siirretty", "tuntematon"}
+TILAT = {"julkistettu", "vapaa pääsy", "myynnissä", "vähissä", "loppuunmyyty", "peruttu", "siirretty", "tuntematon"}
 JULKAISUTILAT = {"luonnos", "julkaistu", "piilotettu"}
 RIVI_PAKOLLISET = ["tunnus", "nimi", "tyyppi", "alkaa", "paikka", "kaupunki", "maa",
                    "linkki", "tila", "tarkistettu", "julkaisutila"]
@@ -179,7 +179,7 @@ def rivi_html(r, tanaan, nostossa=False, hinta=False):
     genre = f'<br><small>{e(r["genre"])}</small>' if r.get("genre") and not hinta else ""
     return (f'<li><span class="pvm">{paivat(r)}</span><span>{nimi}{e(r["paikka"])}, {e(r["kaupunki"])}'
             f'{f" · {loppu}" if loppu else ""}{tahti}{merkit(r, tanaan)}{genre}</span>'
-            f'<a href="{e(r.get("liput") or r["linkki"])}">{"Liput" if r.get("liput") or hinta else "Linkki"}</a></li>')
+            f'<a href="{e(r.get("liput") or r["linkki"])}">{"Liput" if (r.get("liput") or hinta) and r["tila"] != "vapaa pääsy" else "Lisätiedot" if hinta else "Linkki"}</a></li>')
 
 
 def nosto_html(n, rivit, tanaan):

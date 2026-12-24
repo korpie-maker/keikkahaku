@@ -126,7 +126,7 @@ Nostokortti (ajankohtainen)     Festivaalisivu (pysyvä)
 - **Julkaisupäivä** (`julkaistu`) on pakollinen, kun julkaisutila on
   `julkaistu`. Noston kautta tutkalle tuleva rivi saa päivän nostolta.
 - **Tapahtuman tila**: julkistettu, myynnissä, vähissä, loppuunmyyty,
-  peruttu, siirretty, tuntematon.
+  peruttu, siirretty, vapaa pääsy, tuntematon.
 - **Julkaisutila**: `luonnos`, `julkaistu`, `piilotettu`. Käyttäjä päättää
   vaihdosta. Skripti ei koskaan muuta kortteja.
 - **Tunnus** pysyy, vaikka otsikko, päivä tai paikka muuttuu. Keikka:
