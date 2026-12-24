@@ -1,0 +1,53 @@
+:root{color-scheme:light;--ink:#2b0a1f;--pinkki:#ffb6c4;--puna:#d5330f;--rusk:#7a4a5e;--viiva:#e9d3da}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.6 "Work Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.logo{font-family:"Passion One",Impact,sans-serif;font-weight:700;line-height:1;margin:0;text-wrap:balance}
+h1{font-size:clamp(44px,8vw,92px)}h2{font-size:clamp(34px,4.6vw,52px)}h3{font-size:30px}
+p{margin:.7em 0;max-width:66ch}a{color:inherit;text-underline-offset:3px}img{display:block;max-width:100%}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--puna);outline-offset:3px}
+.vyo{padding:clamp(32px,5vw,68px) max(5vw,16px)}.vyo>*{max-width:1240px;margin-inline:auto}
+.pinkki{background:var(--pinkki)}.tumma{background:var(--ink);color:#fff}.puna{background:var(--puna);color:#fff}
+.luonnos{background:#fff;color:var(--ink);font-size:14px;padding:8px max(5vw,16px);margin:0;max-width:none}
+header{background:var(--pinkki);padding:16px max(5vw,16px) 0}
+header>div{max-width:1240px;margin:auto;display:flex;flex-wrap:wrap;gap:4px 32px;align-items:center;justify-content:space-between}
+.logo{font-size:29px;text-decoration:none}nav{display:flex;flex-wrap:wrap;gap:0 22px}
+nav a{padding:10px 0;text-decoration:none;font-weight:600;font-size:16px}nav a:hover,nav a[aria-current]{text-decoration:underline;text-decoration-thickness:3px}
+.avaus{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);align-items:center}
+.avaus p{font-size:19px}.karki{text-decoration:none;display:block}
+.karki .kuva{aspect-ratio:3/2}.karki h2{margin:16px 0 4px}
+.kuva{width:100%;object-fit:cover;object-position:50% 30%;background:var(--ink)}
+.juliste{overflow:hidden;background:var(--pohja);position:relative;aspect-ratio:3/2}
+.juliste::before{content:"";position:absolute;width:88%;aspect-ratio:1;right:-22%;top:-32%;border-radius:50%;
+background:radial-gradient(circle,var(--pohja) 0 3%,var(--etiketti) 3.4% 17%,transparent 17.4%),repeating-radial-gradient(circle,var(--levy) 0 5px,var(--ura) 5px 7px)}
+.j1::before{right:26%;top:auto;bottom:-38%}.j2::before{right:6%;top:-18%;width:92%}
+.j0{--pohja:#d5330f;--levy:#2b0a1f;--ura:#4a1c37;--etiketti:#ffb6c4}
+.j1{--pohja:#ffb6c4;--levy:#d5330f;--ura:#e55a37;--etiketti:#fff}
+.j2{--pohja:#2b0a1f;--levy:#ffb6c4;--ura:#e795a7;--etiketti:#d5330f}
+.kortit{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:40px 28px;margin-top:28px}
+.kortti{text-decoration:none;display:block}.kortti .kuva{aspect-ratio:3/2}.kortti h3{margin:14px 0 4px}
+.kortti:hover h3,.karki:hover h2{text-decoration:underline;text-decoration-thickness:3px}
+.kortti p,.karki p{margin:.3em 0;font-size:17px}.aika{font-weight:600}
+.otsake{display:flex;flex-wrap:wrap;gap:6px 24px;align-items:baseline;justify-content:space-between}
+.hypyt{display:flex;flex-wrap:wrap;gap:0 22px;margin:14px auto 0}.hypyt a{padding:10px 0;font-weight:600}
+.rivit{list-style:none;padding:0;margin:14px auto 0}
+.rivit li{display:grid;grid-template-columns:118px minmax(0,1fr) auto;gap:2px 20px;padding:13px 0;border-top:1px solid var(--viiva);align-items:baseline}
+.rivit .mista{color:var(--rusk);font-size:16px}.rivit strong{font-weight:600;font-size:18px}.rivit>li>a{padding:4px 0;font-weight:600}
+.pvm{font-weight:600;white-space:nowrap}.kk{margin:32px auto 0;font-size:26px}.kaupunki{margin-top:52px}
+.merkki{display:inline-block;font-size:14px;font-weight:600;padding:0 8px;background:var(--ink);color:#fff;margin-left:4px;white-space:nowrap}
+.merkki.nosto{background:var(--pinkki);color:var(--ink);text-decoration:none}
+.nosto-sivu{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,60px);align-items:start}
+.nosto-sivu .kuva{aspect-ratio:auto;max-height:78vh}.nosto-sivu .juliste{aspect-ratio:3/2;max-height:none}
+figure{margin:0}figcaption,.pieni{font-size:14px;color:var(--rusk);margin-top:8px}
+.kommentti{font-size:clamp(20px,2.1vw,24px);line-height:1.5}.kommentti p{max-width:58ch}
+.liput{list-style:none;margin:0;padding:0}.liput li{padding:16px 0;border-top:2px solid var(--ink)}.liput p{margin:.15em 0}
+.nappi{display:inline-block;background:var(--puna);color:#fff;font:600 17px "Work Sans",sans-serif;padding:11px 20px;border:0;text-decoration:none;margin-top:8px;min-height:46px;cursor:pointer}
+.nappi:hover{background:var(--ink)}.puna .nappi{background:var(--ink)}.puna .nappi:hover{background:#fff;color:var(--ink)}
+.opas{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px 32px;margin-top:28px}
+.tumma .pieni,.tumma figcaption{color:#e8c3cf}.puuttuu{border:2px dashed currentColor;padding:12px 16px;font-size:16px}
+form{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}label{flex-basis:100%;font-weight:600}
+input{font:16px "Work Sans",sans-serif;padding:11px 14px;border:0;min-height:46px;flex:0 1 340px;margin-top:8px;color:var(--ink);background:#fff}
+#uutiskirje input{border:2px solid var(--ink)}
+footer{background:var(--ink);color:#fff}footer ul{list-style:none;padding:0;margin:18px auto 0;display:flex;flex-wrap:wrap;gap:0 24px}footer li a{display:inline-block;padding:10px 0}
+@media(max-width:820px){.avaus,.nosto-sivu,.opas{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.rivit li{grid-template-columns:minmax(0,1fr) auto}.pvm{grid-column:1/-1}.logo{font-size:26px}nav{gap:0 18px}}

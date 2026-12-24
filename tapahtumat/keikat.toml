@@ -354,7 +354,7 @@ tyyppi = "keikka"
 maa = "Suomi"
 kaupunki = "Helsinki"
 tarkistettu = 2026-12-24
-julkaisutila = "luonnos"
+julkaisutila = "piilotettu"   # kunnes paikka on vahvistettu
 
 [[tapahtuma]]
 tunnus = "sin-cos-tan-helsinki-2027"
@@ -470,7 +470,7 @@ tyyppi = "keikka"
 maa = "Suomi"
 kaupunki = "Helsinki"
 tarkistettu = 2026-12-24
-julkaisutila = "luonnos"
+julkaisutila = "piilotettu"   # kunnes paikka on vahvistettu
 
 [[tapahtuma]]
 tunnus = "louna0nline-helsinki-2027"
