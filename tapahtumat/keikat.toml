@@ -135,3 +135,562 @@ maa = "Suomi"
 kaupunki = "Helsinki"
 tarkistettu = 2026-12-24
 julkaisutila = "luonnos"
+
+[[tapahtuma]]
+tunnus = "young-gun-silver-fox-helsinki-2027"
+nimi = "Young Gun Silver Fox"
+alkaa = 2027-02-02
+klo = "ovet 19.00"
+paikka = "Tavastia"
+linkki = "https://tavastiaklubi.fi/events/2027-02-02/young-gun-silver-fox-uk-miller-campbell-usa/118688/"
+tila = "myynnissä"
+genre = "soft rock, yacht rock, soul"
+hinta = "34,50 €"
+ikaraja = "K-18"
+tyyppi = "keikka"
+maa = "Suomi"
+kaupunki = "Helsinki"
+tarkistettu = 2026-12-24
+julkaisutila = "luonnos"
+
+[[tapahtuma]]
+tunnus = "vimma-helsinki-2027"
+nimi = "Vimma"
+alkaa = 2027-02-05
+klo = "ovet 19.00, lavalla 20.00"
+paikka = "Korjaamo"
+linkki = "https://korjaamo.fi/tapahtumat/vimma/"
+tila = "myynnissä"
+genre = "indierock"
+hinta = "18 €, ovelta 21 €"
+ikaraja = "K-18"
+tyyppi = "keikka"
+maa = "Suomi"
+kaupunki = "Helsinki"
+tarkistettu = 2026-12-24
+julkaisutila = "luonnos"
+
+[[tapahtuma]]
+tunnus = "us-lahti-2027"
+nimi = "Us"
+alkaa = 2027-02-05
+klo = "20.00"
+paikka = "Ravintola Torvi"
+linkki = "https://ravintolatorvi.fi/tapahtumat/us/"
+tila = "myynnissä"
+genre = "garage rock, rhythm'n'blues"
+hinta = "14 €, ovelta 17 €"
+ikaraja = "K-18"
+tyyppi = "keikka"
+maa = "Suomi"
+kaupunki = "Lahti"
+tarkistettu = 2026-12-24
+julkaisutila = "luonnos"
+
+[[tapahtuma]]
+tunnus = "us-helsinki-2027"
+nimi = "Us"
+alkaa = 2027-02-06
+klo = "ovet 20.00, lavalla 21.00"
+paikka = "Kulttuuritalo (KULT-klubi)"
+linkki = "https://kulttuuritalo.fi/tapahtuma/2027-02-06/kult-us/"
+tila = "myynnissä"
+genre = "garage rock, rhythm'n'blues"
+hinta = "alk. 22 €"
+ikaraja = "K-18"
+tyyppi = "keikka"
+maa = "Suomi"
+kaupunki = "Helsinki"
+tarkistettu = 2026-12-24
+julkaisutila = "luonnos"
+
+[[tapahtuma]]
+tunnus = "von-hertzen-brothers-tampere-2027"
+nimi = "Von Hertzen Brothers, Moon Shot, Empire Strikes"
+alkaa = 2027-02-05
+klo = "ovet 18.30"
+paikka = "Tullikamarin Pakkahuone"
+linkki = "https://tullikamari.fi/tapahtumat/von-hertzen-brothers-moon-shot-empire-strikes-05-02-2027/"
+tila = "myynnissä"
+genre = "progressiivinen rock"
+hinta = "alk. 37,50 €, ovelta 40 €"
+ikaraja = "K-18"
+tyyppi = "keikka"
+maa = "Suomi"
+kaupunki = "Tampere"
+tarkistettu = 2026-12-24
+julkaisutila = "luonnos"
+
+[[tapahtuma]]
+tunnus = "von-hertzen-brothers-joensuu-2027"
+nimi = "Von Hertzen Brothers"
+alkaa = 2027-02-06
+klo = "ovet 21.00, lavalla 22.00"
+paikka = "Ravintola Kerubi"
+linkki = "https://www.kerubi.fi/ohjelma/von-hertzen-brothers"
+tila = "myynnissä"
+genre = "progressiivinen rock"
+hinta = "29 €, ovelta 32 €"
+ikaraja = "K-18"
+tyyppi = "keikka"
+maa = "Suomi"
+kaupunki = "Joensuu"
+tarkistettu = 2026-12-24
+julkaisutila = "luonnos"
+
+[[tapahtuma]]
+tunnus = "scientist-helsinki-2027"
+nimi = "Scientist: Rids the World of the Evil Curse of the Vampires"
+alkaa = 2027-02-07
+klo = "18.00"
+paikka = "Ääniwalli"
+linkki = "https://www.aaniwalli.fi/events/2027-02-07-scientist__rids_the_world_of_the_evil_curse_of_the_vampires"
+tila = "myynnissä"
+genre = "dub, reggae"
+hinta = "38,50 €"
+ikaraja = "K-18"
+tyyppi = "keikka"
+maa = "Suomi"
+kaupunki = "Helsinki"
+tarkistettu = 2026-12-24
+julkaisutila = "luonnos"
+
+[[tapahtuma]]
+tunnus = "slomosa-helsinki-2027"
+nimi = "Slomosa"
+alkaa = 2027-02-09
+klo = "ovet 19.00"
+paikka = "On the Rocks"
+linkki = "https://www.rocks.fi/tapahtumat/slomosa/"
+tila = "myynnissä"
+genre = "stoner rock, desert rock"
+hinta = "alk. 35 €"
+ikaraja = "K-18"
+tyyppi = "keikka"
+maa = "Suomi"
+kaupunki = "Helsinki"
+tarkistettu = 2026-12-24
+julkaisutila = "luonnos"
+
+# Testikierros 1: Keikkatutka (A), käyttäjän valinnat 24.12.2026
+
+[[tapahtuma]]
+tunnus = "perko-kortehisto-foxtet-helsinki-2027"
+nimi = "Jukka Perko & Jay Kortehisto: Foxtet"
+alkaa = 2027-01-14
+klo = "ovet 18.00, lavalla 19.00"
+paikka = "G Livelab"
+linkki = "https://glivelab.fi/events/jukka-perko-jay-kortehisto-foxtet-6aa902a8b7a25a2b008f38fb/"
+tila = "myynnissä"
+genre = "jazz"
+hinta = "30 €"
+ikaraja = "ikärajaton"
+tyyppi = "keikka"
+maa = "Suomi"
+kaupunki = "Helsinki"
+tarkistettu = 2026-12-24
+julkaisutila = "luonnos"
+
+[[tapahtuma]]
+tunnus = "timo-kamarainen-helsinki-2027"
+nimi = "Timo Kämäräinen"
+alkaa = 2027-01-15
+klo = "ovet 20.00"
+paikka = "Tavastia"
+linkki = "https://tavastiaklubi.fi/events/2027-01-15/timo-kamarainen/121924/"
+tila = "myynnissä"
+hinta = "28 €, ovelta 30 €"
+ikaraja = "K-18"
+tyyppi = "keikka"
+maa = "Suomi"
+kaupunki = "Helsinki"
+tarkistettu = 2026-12-24
+julkaisutila = "luonnos"
+
+[[tapahtuma]]
+tunnus = "oiro-pena-helsinki-2027"
+nimi = "Oiro Pena"
+alkaa = 2027-01-21
+klo = "ovet 18.00, lavalla 19.00"
+paikka = "G Livelab"
+linkki = "https://glivelab.fi/events/oiro-pena-6aa903f5b7a25a2b008f512e/"
+tila = "myynnissä"
+genre = "jazz"
+hinta = "23 €"
+ikaraja = "ikärajaton"
+tyyppi = "keikka"
+maa = "Suomi"
+kaupunki = "Helsinki"
+tarkistettu = 2026-12-24
+julkaisutila = "luonnos"
+
+[[tapahtuma]]
+tunnus = "edu-kehakettunen-helsinki-2027"
+nimi = "Edu Kehäkettunen & Kikkelijazzklubi, Trio Telenovela"
+alkaa = 2027-01-22
+klo = "19.00"
+paikka = "Ääniwalli"
+linkki = "https://www.aaniwalli.fi/events/2027-01-22-edu_kehkettunen__kikkelijazzklubi_trio_telenovela"
+tila = "myynnissä"
+genre = "hiphop"
+hinta = "23 €, ovelta 25 €"
+ikaraja = "K-18"
+tyyppi = "keikka"
+maa = "Suomi"
+kaupunki = "Helsinki"
+tarkistettu = 2026-12-24
+julkaisutila = "luonnos"
+
+[[tapahtuma]]
+tunnus = "rony-rex-hietsu-helsinki-2027"
+nimi = "Rony Rex (Ravespresso)"
+alkaa = 2027-01-23
+paikka = "Hietsun Paviljonki"
+linkki = "https://ronyrex.com/"
+tila = "tuntematon"
+# paikka ei alkuperäislähteestä (artistin sivu: vain Ravespresso, Helsinki)
+genre = "elektroninen"
+tyyppi = "keikka"
+maa = "Suomi"
+kaupunki = "Helsinki"
+tarkistettu = 2026-12-24
+julkaisutila = "piilotettu"   # kunnes paikka on vahvistettu
+
+[[tapahtuma]]
+tunnus = "sin-cos-tan-helsinki-2027"
+nimi = "Sin Cos Tan, Ty Roxy"
+alkaa = 2027-01-23
+klo = "ovet 20.00"
+paikka = "On the Rocks"
+linkki = "https://www.rocks.fi/tapahtumat/sin-cos-tan-ty-roxy/"
+tila = "myynnissä"
+genre = "elektroninen pop"
+hinta = "alk. 18 €"
+tyyppi = "keikka"
+maa = "Suomi"
+kaupunki = "Helsinki"
+tarkistettu = 2026-12-24
+julkaisutila = "luonnos"
+
+[[tapahtuma]]
+tunnus = "night-lovell-helsinki-2027"
+nimi = "Night Lovell"
+alkaa = 2027-02-03
+klo = "ovet 18.00"
+paikka = "Kulttuuritalo"
+linkki = "https://kulttuuritalo.fi/tapahtuma/2027-02-03/night-lovell/"
+tila = "myynnissä"
+genre = "rap"
+hinta = "alk. 29,90 €"
+ikaraja = "K-18, osa katsomosta ikärajaton"
+tyyppi = "keikka"
+maa = "Suomi"
+kaupunki = "Helsinki"
+tarkistettu = 2026-12-24
+julkaisutila = "luonnos"
+
+[[tapahtuma]]
+tunnus = "maunula-proge-10-helsinki-2027"
+nimi = "Maunula Proge 10: Featherfoot, Rivendell"
+alkaa = 2027-02-04
+klo = "ovet 18.15, lavalla 18.30"
+paikka = "Maunula-talo"
+linkki = "https://tapahtumat.hel.fi/fi/events/jiiri:b5f65577-3ac9-f111-aaaf-7c1e5220cdea"
+tila = "vapaa pääsy"
+# liput 14.12. alkaen; linkki rakennettu kaupungin rajapinnan tunnuksesta
+genre = "progressiivinen rock"
+hinta = "maksuton pääsylippu"
+tyyppi = "keikka"
+maa = "Suomi"
+kaupunki = "Helsinki"
+tarkistettu = 2026-12-24
+julkaisutila = "luonnos"
+
+[[tapahtuma]]
+tunnus = "kaseva-helsinki-2027"
+nimi = "Kaseva"
+alkaa = 2027-02-04
+klo = "ovet 18.00, lavalla 19.00"
+paikka = "G Livelab"
+linkki = "https://glivelab.fi/events/kaseva-6aa9041cb7a25a2b008f541e/"
+tila = "myynnissä"
+genre = "pop rock"
+hinta = "34 €"
+ikaraja = "ikärajaton"
+tyyppi = "keikka"
+maa = "Suomi"
+kaupunki = "Helsinki"
+tarkistettu = 2026-12-24
+julkaisutila = "luonnos"
+
+[[tapahtuma]]
+tunnus = "ane-brun-helsinki-2027"
+nimi = "Ane Brun"
+alkaa = 2027-02-05
+klo = "ovet 18.00"
+paikka = "Kulttuuritalo"
+linkki = "https://kulttuuritalo.fi/tapahtuma/2027-02-05/ane-brun-no-i-thought-we-were-the-same-nordic-tour-2027/"
+tila = "myynnissä"
+genre = "laulaja-lauluntekijä"
+hinta = "alk. 42,50 €"
+ikaraja = "K-18, osa katsomosta ikärajaton"
+tyyppi = "keikka"
+maa = "Suomi"
+kaupunki = "Helsinki"
+tarkistettu = 2026-12-24
+julkaisutila = "luonnos"
+
+[[tapahtuma]]
+tunnus = "waltari-universum-helsinki-2027"
+nimi = "Waltari Universum"
+alkaa = 2027-02-05
+klo = "19.00"
+paikka = "Ääniwalli"
+linkki = "https://www.aaniwalli.fi/events/2027-02-05-waltari_universum"
+tila = "myynnissä"
+genre = "metalli"
+hinta = "36 €"
+ikaraja = "K-18"
+tyyppi = "keikka"
+maa = "Suomi"
+kaupunki = "Helsinki"
+tarkistettu = 2026-12-24
+julkaisutila = "luonnos"
+
+[[tapahtuma]]
+tunnus = "rony-rex-tiivistamo-helsinki-2027"
+nimi = "Rony Rex (BPM Helsinki)"
+alkaa = 2027-02-06
+paikka = "Tiivistämö"
+linkki = "https://ronyrex.com/"
+tila = "tuntematon"
+# paikka ei alkuperäislähteestä (artistin sivu: vain BPM Helsinki)
+genre = "elektroninen"
+tyyppi = "keikka"
+maa = "Suomi"
+kaupunki = "Helsinki"
+tarkistettu = 2026-12-24
+julkaisutila = "piilotettu"   # kunnes paikka on vahvistettu
+
+[[tapahtuma]]
+tunnus = "louna0nline-helsinki-2027"
+nimi = "louna0nline: starseed album tour"
+alkaa = 2027-02-06
+paikka = "Tavastia"
+linkki = "https://tavastiaklubi.fi/events/2027-02-06/louna0nline-starseed-album-tour/122417/"
+tila = "myynnissä"
+# päivänäytös; kellonaika ristiriitainen (Tavastian sivun data 14, keikkalista 15). Illan K-18-keikka loppuunmyyty
+hinta = "29,99 €, ovelta 35 €"
+ikaraja = "ikärajaton"
+tyyppi = "keikka"
+maa = "Suomi"
+kaupunki = "Helsinki"
+tarkistettu = 2026-12-24
+julkaisutila = "luonnos"
+
+[[tapahtuma]]
+tunnus = "josen-pimea-puoli-helsinki-2027"
+nimi = "Josén Pimeä Puoli"
+alkaa = 2027-02-06
+klo = "ovet 19.00"
+paikka = "Kuudes Linja"
+linkki = "https://kuudeslinja.com/"
+tila = "myynnissä"
+hinta = "30 €, ovelta 33 €"
+tyyppi = "keikka"
+maa = "Suomi"
+kaupunki = "Helsinki"
+tarkistettu = 2026-12-24
+julkaisutila = "luonnos"
+
+[[tapahtuma]]
+tunnus = "metsatoll-helsinki-2027"
+nimi = "Metsatöll"
+alkaa = 2027-02-13
+klo = "ovet 20.00"
+paikka = "On the Rocks"
+linkki = "https://www.rocks.fi/tapahtumat/metsatoll-est/"
+tila = "myynnissä"
+genre = "folk metal"
+hinta = "alk. 27 €"
+tyyppi = "keikka"
+maa = "Suomi"
+kaupunki = "Helsinki"
+tarkistettu = 2026-12-24
+julkaisutila = "luonnos"
+
+[[tapahtuma]]
+tunnus = "bill-frisell-trio-helsinki-2027"
+nimi = "Bill Frisell Trio"
+alkaa = 2027-02-16
+klo = "ovet 18.00"
+paikka = "Savoy-teatteri"
+linkki = "https://www.savoyteatteri.fi/fi/tapahtumat/event/4F8661641CE7F07C4F551F5AA5B40563/We_Jazz_presents_BILL_FRISELL_TRIO_US_"
+tila = "myynnissä"
+genre = "jazz"
+hinta = "59–79 €"
+ikaraja = "permanto K-18, parveke ikärajaton"
+tyyppi = "keikka"
+maa = "Suomi"
+kaupunki = "Helsinki"
+tarkistettu = 2026-12-24
+julkaisutila = "luonnos"
+
+[[tapahtuma]]
+tunnus = "ruusut-helsinki-2027-02-18"
+nimi = "Ruusut"
+alkaa = 2027-02-18
+klo = "ovet 19.00"
+paikka = "Tavastia"
+linkki = "https://tavastiaklubi.fi/events/2027-02-18/ruusut/121292/"
+tila = "myynnissä"
+genre = "pop"
+hinta = "39,90 €, ovelta 45 €"
+ikaraja = "K-18"
+tyyppi = "keikka"
+maa = "Suomi"
+kaupunki = "Helsinki"
+tarkistettu = 2026-12-24
+julkaisutila = "luonnos"
+
+[[tapahtuma]]
+tunnus = "ruusut-helsinki-2027-02-19"
+nimi = "Ruusut"
+alkaa = 2027-02-19
+klo = "ovet 20.00"
+paikka = "Tavastia"
+linkki = "https://tavastiaklubi.fi/events/2027-02-19/ruusut/121049/"
+tila = "loppuunmyyty"
+genre = "pop"
+tyyppi = "keikka"
+maa = "Suomi"
+kaupunki = "Helsinki"
+tarkistettu = 2026-12-24
+julkaisutila = "luonnos"
+
+[[tapahtuma]]
+tunnus = "saimaan-savel-helsinki-2027"
+nimi = "Saimaan Sävel Festivaali"
+alkaa = 2027-02-20
+klo = "ovet 18.30, alkaa 19.00"
+paikka = "Korjaamo"
+linkki = "https://korjaamo.fi/tapahtumat/saimaan-savel-festivaali/"
+tila = "myynnissä"
+genre = "indie, rock, rap"
+hinta = "42 €, ovelta 53 €"
+ikaraja = "K-18"
+tyyppi = "keikka"
+maa = "Suomi"
+kaupunki = "Helsinki"
+tarkistettu = 2026-12-24
+julkaisutila = "luonnos"
+
+[[tapahtuma]]
+tunnus = "tinyhawk-bizzarro-helsinki-2027"
+nimi = "Tinyhawk & Bizzarro"
+alkaa = 2027-02-20
+paikka = "Dubrovnik"
+linkki = "https://www.dubrovnik.fi/keikat/tinyhawk-bizzaro/"
+tila = "myynnissä"
+genre = "indierock"
+tyyppi = "keikka"
+maa = "Suomi"
+kaupunki = "Helsinki"
+tarkistettu = 2026-12-24
+julkaisutila = "luonnos"
+
+[[tapahtuma]]
+tunnus = "ullalintulampi-helsinki-2027"
+nimi = "Ullalintulampi (levynjulkkarit), Ahti Kulo"
+alkaa = 2027-02-20
+klo = "ovet 19.00, lavalla 20.00"
+paikka = "G Livelab"
+linkki = "https://glivelab.fi/events/ullalintulampi-levynjulkkarit-ahti-kulo-6ad73abb7e6125ccf25f9ca7/"
+tila = "myynnissä"
+genre = "indiepop"
+hinta = "24 €"
+tyyppi = "keikka"
+maa = "Suomi"
+kaupunki = "Helsinki"
+tarkistettu = 2026-12-24
+julkaisutila = "luonnos"
+
+[[tapahtuma]]
+tunnus = "five-finger-death-punch-helsinki-2027"
+nimi = "Five Finger Death Punch, Lamb of God, Bleed From Within"
+alkaa = 2027-02-22
+klo = "ovet 18.00"
+paikka = "Veikkaus Arena"
+linkki = "https://www.livenation.fi/event/five-finger-death-punch-20th-anniversary-world-tour-helsinki-tickets-edp1671318"
+tila = "loppuunmyyty"
+genre = "metalli"
+ikaraja = "ikärajaton"
+tyyppi = "keikka"
+maa = "Suomi"
+kaupunki = "Helsinki"
+tarkistettu = 2026-12-24
+julkaisutila = "luonnos"
+
+[[tapahtuma]]
+tunnus = "uncle-acid-helsinki-2027"
+nimi = "Uncle Acid and The Deadbeats, Conan, Earth Tongue"
+alkaa = 2027-02-22
+klo = "18.00"
+paikka = "Ääniwalli"
+linkki = "https://www.aaniwalli.fi/events/2026-08-29-uncle_acid_and_the_deadbeats_uk__conan_earth_tongue"
+tila = "myynnissä"
+genre = "psykedeelinen rock"
+hinta = "45 €"
+ikaraja = "K-18"
+tyyppi = "keikka"
+maa = "Suomi"
+kaupunki = "Helsinki"
+tarkistettu = 2026-12-24
+julkaisutila = "luonnos"
+
+[[tapahtuma]]
+tunnus = "lee-rocker-helsinki-2027"
+nimi = "Lee Rocker (Stray Cats)"
+alkaa = 2027-02-24
+klo = "19.00"
+paikka = "Savoy-teatteri"
+linkki = "https://www.savoyteatteri.fi/fi/tapahtumat/event/C81A3F0F17C9FAF4F6278470B64EAFA0/Lee_Rocker_of_the_Stray_Cats"
+tila = "myynnissä"
+genre = "rockabilly"
+hinta = "38,90–59 €"
+ikaraja = "permanto K-18, parveke ikärajaton"
+tyyppi = "keikka"
+maa = "Suomi"
+kaupunki = "Helsinki"
+tarkistettu = 2026-12-24
+julkaisutila = "luonnos"
+
+[[tapahtuma]]
+tunnus = "airola-kuronen-helsinki-2027"
+nimi = "Oona Airola & Jiri Kuronen: Maailman parhaat laulut"
+alkaa = 2027-02-25
+klo = "ovet 18.00, lavalla 19.00"
+paikka = "G Livelab"
+linkki = "https://glivelab.fi/events/oona-airola-jiri-kuronen-maailman-parhaat-laulut-6b1280e584a9616246bdf113/"
+tila = "myynnissä"
+hinta = "24 €"
+tyyppi = "keikka"
+maa = "Suomi"
+kaupunki = "Helsinki"
+tarkistettu = 2026-12-24
+julkaisutila = "luonnos"
+
+[[tapahtuma]]
+tunnus = "rony-rex-kuudes-linja-helsinki-2027"
+nimi = "Rony Rex"
+alkaa = 2027-02-26
+paikka = "Kuudes Linja"
+linkki = "https://ronyrex.com/"
+tila = "tuntematon"
+# vahvistettu artistin sivulta; ei vielä venuen ohjelmassa
+genre = "elektroninen"
+tyyppi = "keikka"
+maa = "Suomi"
+kaupunki = "Helsinki"
+tarkistettu = 2026-12-24
+julkaisutila = "luonnos"

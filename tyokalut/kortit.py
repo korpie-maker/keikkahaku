@@ -24,7 +24,7 @@ RIVI_PAKOLLISET = ["tunnus", "nimi", "tyyppi", "alkaa", "paikka", "kaupunki", "m
                    "linkki", "tila", "tarkistettu", "julkaisutila"]
 RIVI_VALINNAISET = ["paattyy", "julkaistu", "klo", "genre", "myynti_alkaa", "hinta", "ikaraja", "liput"]
 NOSTO_PAKOLLISET = ["tunnus", "otsikko", "tapahtumat", "julkaisutila", "tiivistelma", "someteksti"]
-NOSTO_VALINNAISET = ["julkaistu", "video", "video_kuvaus", "spotify", "kuva", "kuvateksti",
+NOSTO_VALINNAISET = ["julkaistu", "video", "video_kuvaus", "spotify", "kuva", "kuvatiedosto", "kuvateksti",
                      "kuva_lisenssi", "taustapaketti"]
 SIVU_PAKOLLISET = ["tunnus", "nimi", "alaotsikko", "sijainti", "ajankohta", "sivusto", "julkaisutila"]
 SIVU_VALINNAISET = ["julkaistu", "jarjestys", "kuva", "kuvatiedosto", "kuvateksti", "kuva_lisenssi",
@@ -89,6 +89,8 @@ def tarkista(rivit, nostot, sivut):
         julkinen += " ".join(t for n, t in k.get("osiot", {}).items() if n != SISAINEN)
         if "keikkalista.fi" in julkinen:
             virhe("julkisessa sisällössä viittaus keikkalista.fi:hin")
+        if k.get("kuvatiedosto") and not (JUURI / k["kuvatiedosto"]).is_file():
+            virhe(f"kuvatiedostoa {k['kuvatiedosto']} ei ole")
         if k.get("julkaisutila") not in JULKAISUTILAT:
             virhe("julkaisutila on luonnos, julkaistu tai piilotettu")
         if k.get("julkaisutila") == "julkaistu" and not k.get("julkaistu"):
@@ -134,8 +136,6 @@ def tarkista(rivit, nostot, sivut):
             huomautukset.append(f"{s['tiedosto']}: festivaalisivulta puuttuu kuva")
         elif not (s.get("kuvateksti") and s.get("kuva_lisenssi")):
             puute("kuvalta puuttuu kuvateksti tai käyttöoikeus")
-        if s.get("kuvatiedosto") and not (JUURI / s["kuvatiedosto"]).is_file():
-            virhe(f"kuvatiedostoa {s['kuvatiedosto']} ei ole")
         rivi = tunnukset.get(s.get("tapahtuma"))
         if s.get("tapahtuma") and not rivi:
             virhe(f"tapahtumariviä {s['tapahtuma']} ei ole")

@@ -5,7 +5,7 @@ toimivat. Claude päivittää tätä, kun jokin muuttuu.
 
 ## Nimi ja osoite
 
-- **Keikat, keikat ja festarit.** Instagram: `keikatkeikatjafestarit`.
+- **Keikat, keikat & festarit.** Instagram: `keikatkeikatjafestarit`.
 - Osoite `keikatkeikatjafestarit.fi` (myös .com ja .net) oli vapaana
   14.12.2026. Käyttäjä ostaa .fi-osoitteen (n. 15 €/v), kun saitti
   julkaistaan.
@@ -275,7 +275,7 @@ Seurataan tätä istunnosta toiseen. Tila: ✅ tehty, 🔶 kesken, ⬜ tekemätt
 
 | # | Tehtävä | Estää | Tila |
 |---|---|---|---|
-| 1 | Brändin nimi ja osoite | kyllä | ✅ Keikat, keikat ja festarit (osoite ostamatta) |
+| 1 | Brändin nimi ja osoite | kyllä | ✅ Keikat, keikat & festarit (osoite ostamatta) |
 | 2 | Alusta | kyllä | ✅ oma saitti, GitHub Pages (14.12.) |
 | 3 | Yleisö ja kieli | kyllä | ✅ 21.12. (`EDITORIAL_BRIEF.md`): kieli suomi, MVP-keikat Helsinki, Tampere, Turku |
 | 4 | Sävy ja ääni | kyllä | ✅ persoonallisuus, äänen periaatteet ja rekisterit 21.12. (`EDITORIAL_BRIEF.md`) |
@@ -288,12 +288,12 @@ Seurataan tätä istunnosta toiseen. Tila: ✅ tehty, 🔶 kesken, ⬜ tekemätt
 |---|---|---|---|
 | 7 | Uutiskirjeen rakenne (osiot, pituus, päivä) | kyllä | ⬜ |
 | 8 | Korttien tietomalli ja otsakeosa | kyllä | ✅ 22.12.2026, iteroidaan tarvittaessa |
-| 9 | Saitin rakenne | osittain | 🔶 sivut luonnosteltu tähän tiedostoon |
+| 9 | Saitin rakenne | osittain | 🔶 toimiva prototyyppi 24.12. (`tyokalut/saitti.py`) |
 | 10 | Julkaisumuoto: taustapaketista lukijan tekstiksi | kyllä | 🔶 nostokortti ja festivaalisivu (malli Øya) 22.12. |
 | 11 | Uutiskirjeen kokoaminen (`/uutiskirje`) | ei | ⬜ ensimmäinen kirje käsin |
 | 12 | Someversio kortista | ei | 🔶 Instagram-teksti nostokortissa 22.12., käyttäjä ei ole vielä arvioinut |
-| 13 | Kuvat ja visuaalinen ilme (logo, värit) | osittain | ⬜ |
-| 14 | Sisältövaranto: 10–20 julkaisukelpoista korttia | kyllä | 🔶 3 uutta nostoa luonnoksina 24.12. (8 muuta odottaa kommenttia), 3 vanhaa kalibrointiaineistoa sekä Øyan ja Lost Villagen sivut (näkökulmat puuttuvat, Lost Villagesta myös kuva) |
+| 13 | Kuvat ja visuaalinen ilme (logo, värit) | osittain | 🔶 ohje v1.1 (`visuaalinen-ohje.md`) ja prototyyppi 2 24.12., ei lukittu; vapaat kuvat puuttuvat osalta nostoja |
+| 14 | Sisältövaranto: 10–20 julkaisukelpoista korttia | kyllä | 🔶 9 uutta nostoa luonnoksina 24.12. (Saimaa ja Huora hyllyllä), 3 vanhaa kalibrointiaineistoa sekä Øyan ja Lost Villagen sivut (näkökulmat puuttuvat, Lost Villagesta myös kuva) |
 
 **C. Ennen julkaisua**
 

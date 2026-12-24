@@ -38,7 +38,7 @@ lipputilanne ja kevyt taustabio. Uudet julkistukset ovat olennainen osa sisält�
 MVP-päätökset, jotka ohittavat pitkän aikavälin linjaukset). Lue ennen
 julkista tekstiä. Vaihe 0 valmis.
 
-Brändi: **Keikat, keikat ja festarit** (Instagram `keikatkeikatjafestarit`,
+Brändi: **Keikat, keikat & festarit** (Instagram `keikatkeikatjafestarit`,
 `keikatkeikatjafestarit.fi` vapaana 14.12., ostamatta). Saitin ja uutiskirjeen
 suunnitelma ja **ensimmäisen julkaisun tehtävälista**: `muistiinpanot/saitti.md`
 (päivitä tilat istunnon lopussa). Alusta ei ole lopullisesti lukittu.
@@ -136,8 +136,12 @@ ovat nostokortti (`nostot/`, ajankohtainen) ja festivaalisivu
 (`festivaalisivut/`, festarioppaan pysyvä esittely). Julkaistu nosto (B)
 nousee tutkalle (A) automaattisesti. Tarkistus ja esikatselu:
 `python3 tyokalut/kortit.py [--esikatselu X.html]`. Kaikki sisältö on
-luonnoksina. Sisäisiä taustoja: `taustat/`, `festivaalit/<tunnus>.md`.
-Puuttuu: uutiskirjeen kokoaminen, saitti (someteksti syntyy nostokortissa).
+luonnoksina. **Saitin prototyyppi**: `python3 tyokalut/saitti.py X.html`
+(yksi tiedosto, luonnokset mukana), tyylit `saitti/tyyli.css`. Käyttäjän
+visuaalinen ohje `muistiinpanot/visuaalinen-ohje.md` on suuntaa antava, ei
+lukittu. Paikkakuvat (`saitti/paikkakuvat.md`) vain yksityiseen protoon, ei
+GitHubiin. Sisäisiä taustoja: `taustat/`, `festivaalit/<tunnus>.md`.
+Puuttuu: uutiskirjeen kokoaminen, julkaistava saitti (someteksti syntyy nostokortissa).
 
 ## Makusilmukka
 
@@ -206,11 +210,14 @@ kortti (tunnus vuoden kanssa, esim. `oya-2028`).
   sähköposti ma ja to)?
 - Saako Euroopan festivaalista tehdä myös ajankohtaisen noston (käyttäjän
   hahmotelma 22.12. "mahdollinen", 21.12. linja: ei vuosinostoja)?
+- Nostokorttien kuvat mustesinisinä vai värillisinä?
+- Lisätäänkö festivaalisivun tietomalliin musiikillinen profiili (ohjeen kohta 10C)?
 - Voiko festivaalisivun julkaista ilman kuvaa, jos lupaa ei saada?
 - Kerrotaanko lukijalle tekoälyn käytöstä taustatyössä (viimeistään ennen
   julkaisua). Uutiskirjeen festariosion laajuus (ei lukittu).
 - keikkalista.fi:n käyttöehdot myös sisäisen tiedonkeruun osalta (brief 5.4).
-- Saimaa: tehdäänkö nosto kiertueesta, kun Matti50v (15.1.) on loppuunmyyty?
+- **Hyllyllä 24.12.**: Saimaan nosto tehdään kevään kiertueesta (5.–27.3.), ei
+  Matti50v-keikasta. Puuttuu käyttäjän kommentti.
 - Tuomo 22.1.: lähde 11-henkiselle kokoonpanolle puuttuu (vain käyttäjän
   kommentissa; Tavastia: "pitkälti samalla kokoonpanolla").
 - Vimma: miten levyn nimi kirjoitetaan (sisältää kirosanan)?
@@ -220,18 +227,20 @@ kortti (tunnus vuoden kanssa, esim. `oya-2028`).
 
 ## Jatkolista (ei järjestystä)
 
-**Testikierros 1** (keikat 11.1.–28.2.2027, `valinnat/2026-12-24.md`): 11 nostoa
-(B) ja 25 tutkariviä (A) valittu, nostojen taustat valmiina. Kortit
-luonnoksina: Jimi Tenor Band, Tuomo, Vesala & UMO. Seuraavaksi:
+**Testikierros 1** (keikat 11.1.–28.2.2027, `valinnat/2026-12-24.md`): 9 nostoa
+luonnoksina, 25 A-riviä tarkistettu (Rony Rex 23.1. ja 6.2. piilotettu, kunnes
+paikka vahvistuu). Hyllyllä: Saimaa ja Huora & Lähiöbotox. Seuraavaksi:
 
-1. Käyttäjän kommentit: Von Hertzen Brothers, Young Gun Silver Fox, Vimma,
-   Us, Scientist, Slomosa, Huora, Saimaa → kortit
-2. A-rivien tarkistus alkuperäislähteistä
-3. Saitin ensimmäinen esikatselu, sitten kierros 2, kolmas festivaali ja
-   ensimmäinen uutiskirje käsin
-4. Lipputilanteet uudelleen juuri ennen julkaisua (ensimmäinen keikka 16.1.)
+1. Kommentit prototyypistä (käyttäjä voi näyttää sen tutulle), seuraava versio
+2. KK&F:n näkökulma Øyalle ja Lost Villagelle, Tietoa-sivun teksti (käyttäjä)
+3. Tekstien viimeistely: Usin sitaatti "vastaiskuna vakavuudelle" (lähde
+   puuttuu), Scientist-kommentin sanamuoto, Vimman levyn nimi
+4. Vapaat kuvat Commonsista: Tuomo, Slomosa, Von Hertzen Brothers (linkit
+   nostokorteissa; lataus kuvat/-kansioon ja `kuvatiedosto`-kenttä)
+5. Kierros 2, kolmas festivaali ja ensimmäinen uutiskirje käsin
+6. Lipputilanteet uudelleen juuri ennen julkaisua (ensimmäinen keikka 14.1.)
 
-KK&F:n näkökulma Øyan ja Lost Villagen sivuille (käyttäjä). Nostoja tarvitaan 10–20.
+Nostoja tarvitaan 10–20.
 Aikasidonnaiset: We Out Here < 500 lippua; Øyan hinnat nousevat joulun
 jälkeen; Pukkelpopin myynti helmikuussa.
 Uutuuslista: seurataan; päiväkohtainen vaihtelu on normaalia.
