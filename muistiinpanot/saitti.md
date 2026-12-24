@@ -5,7 +5,7 @@ toimivat. Claude päivittää tätä, kun jokin muuttuu.
 
 ## Nimi ja osoite
 
-- **Keikat, keikat ja festarit.** Instagram: `keikatkeikatjafestarit`.
+- **Keikat, keikat & festarit.** Instagram: `keikatkeikatjafestarit`.
 - Osoite `keikatkeikatjafestarit.fi` (myös .com ja .net) oli vapaana
   14.12.2026. Käyttäjä ostaa .fi-osoitteen (n. 15 €/v), kun saitti
   julkaistaan.
@@ -275,7 +275,7 @@ Seurataan tätä istunnosta toiseen. Tila: ✅ tehty, 🔶 kesken, ⬜ tekemätt
 
 | # | Tehtävä | Estää | Tila |
 |---|---|---|---|
-| 1 | Brändin nimi ja osoite | kyllä | ✅ Keikat, keikat ja festarit (osoite ostamatta) |
+| 1 | Brändin nimi ja osoite | kyllä | ✅ Keikat, keikat & festarit (osoite ostamatta) |
 | 2 | Alusta | kyllä | ✅ oma saitti, GitHub Pages (14.12.) |
 | 3 | Yleisö ja kieli | kyllä | ✅ 21.12. (`EDITORIAL_BRIEF.md`): kieli suomi, MVP-keikat Helsinki, Tampere, Turku |
 | 4 | Sävy ja ääni | kyllä | ✅ persoonallisuus, äänen periaatteet ja rekisterit 21.12. (`EDITORIAL_BRIEF.md`) |
