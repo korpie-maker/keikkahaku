@@ -7,6 +7,25 @@ Koko CLAUDE.md ennen tiivistystä: git-commit `7dc427c`.
 
 Ylläpito: istunnon lopussa uusi päivä lisätään ylimmäksi.
 
+## 24.12.2026: testikierros 1, yksitoista taustaa ja kolme nostoa
+
+- **Tavoite**: saittia ja työnkulkua testataan oikealla sisällöllä, keikat
+  11.1.–28.2.2027.
+- **Aikavälilista selaimeen** (`tyokalut/aikavali.py`): kymmenen kaupungin
+  keikat, 15 ehdotusta, kiertueet ja A/B-merkinnät. Käyttäjä valitsi 11 nostoa
+  (13 keikkaa) ja 25 tutkariviä (`valinnat/2026-12-24.md`).
+- **11 taustapakettia ja lipputilanteet**, 3–6 minuuttia kukin. Loppuunmyyty:
+  Saimaa 15.1., Huora 26.2. sekä Vesalan ja UMOn iltakonsertit.
+- **Arat aiheet** annettiin käyttäjälle erillisenä tiedostona, koska repo on
+  julkinen.
+- **Hakuvirhe**: lähde toisti yhden Helsinki-sivun ja jätti seuraavan pois,
+  joten 16.–19.1. ja 16.–19.3. puuttuivat (65 keikkaa). Löytyi, kun käyttäjä
+  huomasi Jimi Tenorin keikan puuttuvan. Haku tunnistaa nyt toiston.
+- **Live-arviot**: käyttäjä löysi Kulttuuritoimituksen arvion Jimi Tenor
+  Bandista; media lisättiin taustatyön lähteisiin.
+- **Kolme ensimmäistä korttia** (Jimi Tenor Band, Tuomo, Vesala & UMO).
+  Käyttäjän kommentteja muokattiin vain kevyesti. Uusi tila "vapaa pääsy".
+
 ## 22.12.2026 (iltapäivä): Lost Village festarioppaaseen
 
 - **Lost Village** (Englanti, käyttäjän valinta) Øyan mallilla: taustakortti,

@@ -79,12 +79,18 @@ kattaa useita rivejä (esim. kiertue). Nimet suuntaa antavia.
     7 päivään (`data/kaupungit.json`). Jos yksi ajo tuo yli 12 % muistin
     määrästä uusia, lähde laajeni (19.12.: 430 väärää uutuutta). Loki kertoo
     tunnistetut tapaukset.
+  - Lähde voi toistaa sivun ja jättää seuraavan pois (24.12.: Helsinki
+    16.–19.1.). Haku huomaa toiston, yrittää uudelleen (10, 30 s) ja varoittaa.
   - `hae_sivu` yrittää verkko- ja 5xx-virheissä uudelleen (10, 30, 90 s).
   - keikkalista.fi:stä voi puuttua yksittäisiä keikkoja, vaikka venue on
     mukana (VHB Olympia 19.12., Lippu.fi): tutka ei ole kattava.
 
 ## Komennot, agentit ja taidot
 
+- **Aikavälilista selaimeen**: `python3 tyokalut/aikavali.py --alkaen X
+  --asti Y --ulos X.html [--ehdotukset ehdotukset/<pvm>.toml]`. Kaikki
+  kaupungit, suodattimet, A/B-merkinnät ja kopiointinappi; käyttäjä liittää
+  valinnat keskusteluun, ne kirjataan `valinnat/<pvm>.md`:hen.
 - `/valitut`: rinnakkain `taustatutkija` (yksi per keikka) ja `loppuunmyynti`,
   yhteenveto `valinnat/<pvm>.md`, peruste riviksi `data/valinnat.csv`:hen.
   Listan ulkopuolinen keikka annetaan venuen linkillä. Jos lipunmyynti ei ole
@@ -98,12 +104,12 @@ kattaa useita rivejä (esim. kiertue). Nimet suuntaa antavia.
   painopiste muutoksissa, Livenä lyhyesti -osiossa ja keikan
   erityispiirteissä; enintään 2 tuloksetonta hakua per aihe; viralliset
   linkit ensin artistin omalta sivulta. Kotimaisilla artisteilla arviot
-  ensin kotimaisista medioista (Soundi, Rumba, Kaaoszine), ulkomaiset vasta
+  ensin kotimaisista medioista (Soundi, Rumba, Kaaoszine, Kulttuuritoimitus), ulkomaiset vasta
   jos nämä eivät osu. Laaja versio:
   `muistiinpanot/arkisto/taustapaketti-laaja.md`. Kesto kirjataan, kokonaisluvut `mittaukset/taustapaketit.md`.
 - `/nosto` (taito `nosto`): `nostot/<pvm>-<artisti>.md`; käyttäjä antaa 1–3
   lauseen kommentin, Claude kirjoittaa erillisen faktaosan (brief 9.6:
-  ei keksittyjä mielipiteitä). Faktaosa lyhyt, ei epävarmoja kohtia.
+  ei keksittyjä mielipiteitä). Ilmaiskeikan tila on "vapaa pääsy". Faktaosa lyhyt, ei epävarmoja kohtia.
   Livevideo: virallinen ensin, yleisön video käy, jos
   laatu riittää (merkintä "yleisön video").
 - Festivaalit (taito `festivaalikortti`): sisäinen taustakortti
@@ -187,7 +193,8 @@ kortti (tunnus vuoden kanssa, esim. `oya-2028`).
   keikkalista.fi:n tekstejä eikä kuvia. Ennen julkaisua: käyttöehdot,
   kuvaoikeudet, kaupallisen yhteistyön merkintä, tietosuoja.
 - **Poliittisesti arat aiheet eivät kuulu julkaisuihin** (22.12.): taustatyö
-  etsii ne, Claude nostaa ne käyttäjälle erikseen.
+  etsii ne, Claude antaa ne käyttäjälle erillisenä tiedostona, ei julkiseen
+  repoon (24.12.).
 - Ei matkatietoja (lennot, majoitus) MVP:ssä. Hinnat alkuperäisessä
   valuutassa ja euroina.
 
@@ -203,23 +210,32 @@ kortti (tunnus vuoden kanssa, esim. `oya-2028`).
 - Kerrotaanko lukijalle tekoälyn käytöstä taustatyössä (viimeistään ennen
   julkaisua). Uutiskirjeen festariosion laajuus (ei lukittu).
 - keikkalista.fi:n käyttöehdot myös sisäisen tiedonkeruun osalta (brief 5.4).
-- Valintojen merkitseminen listalta: kolme vaihtoehtoa (ohita / A / B),
-  toteutus korttien tietomallin yhteydessä.
+- Saimaa: tehdäänkö nosto kiertueesta, kun Matti50v (15.1.) on loppuunmyyty?
+- Tuomo 22.1.: lähde 11-henkiselle kokoonpanolle puuttuu (vain käyttäjän
+  kommentissa; Tavastia: "pitkälti samalla kokoonpanolla").
+- Vimma: miten levyn nimi kirjoitetaan (sisältää kirosanan)?
+- Tampereen ja Turun A-rivit sekä 16.1. löytyneet Helsingin keikat: mitä mukaan?
 - Geneeristen keikkakuvien pooli, kun sopivaa artistikuvaa ei löydy: mistä
   kuvat ja millä säännöillä niitä käytetään (`kuvat/tunnelmakuvat.md` tyhjä).
 
 ## Jatkolista (ei järjestystä)
 
-Ensin: KK&F:n näkökulma Øyan ja Lost Villagen sivuille (käyttäjä). Nostoja tarvitaan
-10–20 (nyt 3 kalibrointiaineistoa, keikat menneet).
+**Testikierros 1** (keikat 11.1.–28.2.2027, `valinnat/2026-12-24.md`): 11 nostoa
+(B) ja 25 tutkariviä (A) valittu, nostojen taustat valmiina. Kortit
+luonnoksina: Jimi Tenor Band, Tuomo, Vesala & UMO. Seuraavaksi:
+
+1. Käyttäjän kommentit: Von Hertzen Brothers, Young Gun Silver Fox, Vimma,
+   Us, Scientist, Slomosa, Huora, Saimaa → kortit
+2. A-rivien tarkistus alkuperäislähteistä
+3. Saitin ensimmäinen esikatselu, sitten kierros 2, kolmas festivaali ja
+   ensimmäinen uutiskirje käsin
+4. Lipputilanteet uudelleen juuri ennen julkaisua (ensimmäinen keikka 16.1.)
+
+KK&F:n näkökulma Øyan ja Lost Villagen sivuille (käyttäjä). Nostoja tarvitaan 10–20.
 Aikasidonnaiset: We Out Here < 500 lippua; Øyan hinnat nousevat joulun
 jälkeen; Pukkelpopin myynti helmikuussa.
-To 24.12.: ensimmäinen automaattinen haku kymmenellä kaupungilla ja uusilla
-rajauksilla, tarkista tulos.
 Uutuuslista: seurataan; päiväkohtainen vaihtelu on normaalia.
 
-- Käyttäjän katsottavana: Nubiyan Twistin ja VHB:n uudet taustoitukset sekä
-  kolmen noston tiivistelmät ja Instagram-tekstit
 - Yhdistetty nostokomento (keikka + kommentti → valmis kortti)
 - Lost Village: käyttäjän kommentti esittelytekstiin; kuvan lupapyyntö
   parkissa (viesti valmiina `festivaalit/lost-village.md`)
