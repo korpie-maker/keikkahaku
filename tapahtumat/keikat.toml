@@ -135,3 +135,105 @@ maa = "Suomi"
 kaupunki = "Helsinki"
 tarkistettu = 2026-12-24
 julkaisutila = "luonnos"
+
+[[tapahtuma]]
+tunnus = "young-gun-silver-fox-helsinki-2027"
+nimi = "Young Gun Silver Fox"
+alkaa = 2027-02-02
+klo = "ovet 19.00"
+paikka = "Tavastia"
+linkki = "https://tavastiaklubi.fi/events/2027-02-02/young-gun-silver-fox-uk-miller-campbell-usa/118688/"
+tila = "myynnissä"
+genre = "soft rock, yacht rock, soul"
+hinta = "34,50 €"
+ikaraja = "K-18"
+tyyppi = "keikka"
+maa = "Suomi"
+kaupunki = "Helsinki"
+tarkistettu = 2026-12-24
+julkaisutila = "luonnos"
+
+[[tapahtuma]]
+tunnus = "vimma-helsinki-2027"
+nimi = "Vimma"
+alkaa = 2027-02-05
+klo = "ovet 19.00, lavalla 20.00"
+paikka = "Korjaamo"
+linkki = "https://korjaamo.fi/tapahtumat/vimma/"
+tila = "myynnissä"
+genre = "indierock"
+hinta = "18 €, ovelta 21 €"
+ikaraja = "K-18"
+tyyppi = "keikka"
+maa = "Suomi"
+kaupunki = "Helsinki"
+tarkistettu = 2026-12-24
+julkaisutila = "luonnos"
+
+[[tapahtuma]]
+tunnus = "us-lahti-2027"
+nimi = "Us"
+alkaa = 2027-02-05
+klo = "20.00"
+paikka = "Ravintola Torvi"
+linkki = "https://ravintolatorvi.fi/tapahtumat/us/"
+tila = "myynnissä"
+genre = "garage rock, rhythm'n'blues"
+hinta = "14 €, ovelta 17 €"
+ikaraja = "K-18"
+tyyppi = "keikka"
+maa = "Suomi"
+kaupunki = "Lahti"
+tarkistettu = 2026-12-24
+julkaisutila = "luonnos"
+
+[[tapahtuma]]
+tunnus = "us-helsinki-2027"
+nimi = "Us"
+alkaa = 2027-02-06
+klo = "ovet 20.00, lavalla 21.00"
+paikka = "Kulttuuritalo (KULT-klubi)"
+linkki = "https://kulttuuritalo.fi/tapahtuma/2027-02-06/kult-us/"
+tila = "myynnissä"
+genre = "garage rock, rhythm'n'blues"
+hinta = "alk. 22 €"
+ikaraja = "K-18"
+tyyppi = "keikka"
+maa = "Suomi"
+kaupunki = "Helsinki"
+tarkistettu = 2026-12-24
+julkaisutila = "luonnos"
+
+[[tapahtuma]]
+tunnus = "von-hertzen-brothers-tampere-2027"
+nimi = "Von Hertzen Brothers, Moon Shot, Empire Strikes"
+alkaa = 2027-02-05
+klo = "ovet 18.30"
+paikka = "Tullikamarin Pakkahuone"
+linkki = "https://tullikamari.fi/tapahtumat/von-hertzen-brothers-moon-shot-empire-strikes-05-02-2027/"
+tila = "myynnissä"
+genre = "progressiivinen rock"
+hinta = "alk. 37,50 €, ovelta 40 €"
+ikaraja = "K-18"
+tyyppi = "keikka"
+maa = "Suomi"
+kaupunki = "Tampere"
+tarkistettu = 2026-12-24
+julkaisutila = "luonnos"
+
+[[tapahtuma]]
+tunnus = "von-hertzen-brothers-joensuu-2027"
+nimi = "Von Hertzen Brothers"
+alkaa = 2027-02-06
+klo = "ovet 21.00, lavalla 22.00"
+paikka = "Ravintola Kerubi"
+linkki = "https://www.kerubi.fi/ohjelma/von-hertzen-brothers"
+tila = "myynnissä"
+genre = "progressiivinen rock"
+hinta = "29 €, ovelta 32 €"
+ikaraja = "K-18"
+tyyppi = "keikka"
+maa = "Suomi"
+kaupunki = "Joensuu"
+tarkistettu = 2026-12-24
+julkaisutila = "luonnos"
