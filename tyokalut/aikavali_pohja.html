@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fi"><head><meta charset="utf-8">
+<title>Keikat __VALI__</title>
+<meta name="claude:search" content="Keikkalista __VALI__ kymmenestä kaupungista. Rajaa kaupungin, genren ja kuukauden mukaan, hae nimellä ja merkitse keikat A tai B. Valitut voi kopioida listana.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#151515);--ink:light-dark(#141414,#f3f3f3);--mut:light-dark(#5c5c5c,#adadad);--line:light-dark(#dedede,#363636);--acc:light-dark(#c8102e,#ff6b78);--on:light-dark(#fff,#151515);--soft:light-dark(#fdecee,#3a1a1f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 Archivo,system-ui,sans-serif;overflow-x:clip}
+header,main,.in{max-width:980px;margin:auto;padding-inline:16px}
+header{padding-block:28px 12px}
+h1{font-size:clamp(32px,6vw,48px);line-height:1.05;font-weight:800;margin:0 0 8px}
+header p{margin:0;color:var(--mut);max-width:68ch}
+.bar{position:sticky;top:0;z-index:2;background:var(--bg);border-block:2px solid var(--ink)}
+.in{display:flex;flex-wrap:wrap;gap:8px;padding-block:8px;align-items:center}
+input,select,button{font:inherit;font-size:16px;min-height:44px;border:1px solid var(--mut);border-radius:4px;background:var(--bg);color:var(--ink);padding:0 10px}
+input{flex:1 1 150px}select{flex:0 1 auto}button{cursor:pointer}
+button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:var(--on);font-weight:600}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+#n{color:var(--mut);font-size:14px;flex:1 0 100%}
+h2{font-size:20px;font-weight:800;margin:28px 0 4px}
+.r{display:grid;grid-template-columns:48px minmax(0,1fr) auto;gap:10px;padding:10px 0;border-top:1px solid var(--line)}
+.r.q{background:var(--soft);margin-inline:-10px;padding-inline:10px}
+.r time,.m{color:var(--mut);font-size:14px}
+.r a{color:inherit;font-weight:600;font-size:17px;text-decoration-thickness:1px;text-underline-offset:3px;overflow-wrap:anywhere}
+.m{overflow-wrap:anywhere}.s{font-size:15px;margin-top:2px}.s b,.l{color:var(--acc);font-weight:600}
+.ab{display:flex;gap:6px}.ab button{width:44px;padding:0;font-weight:600}
+#tyhja{padding:40px 0;color:var(--mut)}
+#kopio{width:100%;min-height:140px;font-size:16px;margin-top:12px;background:var(--bg);color:var(--ink)}
+@media(max-width:600px){.bar{position:static}.r{grid-template-columns:42px minmax(0,1fr)}.ab{grid-column:2}select{flex:1 1 40%}}
+</style></head><body>
+<header><h1>Keikat __VALI__</h1>
+<p>Kymmenen kaupunkia, haettu __HAETTU__. Punertavalla pohjalla ovat ehdotukset makusi mukaan. Merkitse <b>A</b>, jos keikka kuuluu Keikkatutkaan, ja <b>B</b>, jos teet siitä noston. Merkinnät pysyvät tässä selaimessa.</p></header>
+<div class="bar"><div class="in">
+<input id="haku" type="search" placeholder="Artisti tai paikka" aria-label="Hae artistia tai paikkaa">
+<select id="kaup" aria-label="Kaupunki"><option value="">Kaikki kaupungit</option><option value="*">Helsinki, Tampere ja Turku</option></select>
+<select id="genre" aria-label="Genre"><option value="">Kaikki genret</option></select>
+<select id="kk" aria-label="Kuukausi"><option value="">Kaikki päivät</option></select>
+<button id="ehd" aria-pressed="false">Ehdotukset</button>
+<button id="karki" aria-pressed="false">Helsingin kärkipaikat</button>
+<button id="kier" aria-pressed="false">Kiertueet</button>
+<button id="omat" aria-pressed="false">Valitut</button>
+<button id="nolla">Tyhjennä rajaukset</button>
+<button id="kop">Kopioi valitut</button>
+<div id="n" role="status"></div></div></div>
+<main><textarea id="kopio" hidden readonly aria-label="Valitut keikat"></textarea><div id="lista"></div></main>
+<script id="data" type="application/json">__DATA__</script>
+<script>{
+const D=JSON.parse(document.getElementById('data').textContent),$=i=>document.getElementById(i),AVAIN='keikkavalinnat';
+let val={};try{val=JSON.parse(localStorage.getItem(AVAIN))||{}}catch{}
+const VP=['su','ma','ti','ke','to','pe','la'],KK=['tammikuu','helmikuu','maaliskuu','huhtikuu','toukokuu','kesäkuu','heinäkuu','elokuu','syyskuu','lokakuu','marraskuu','joulukuu'];
+const pv=p=>{const [y,m,d]=p.split('-').map(Number);return `${VP[new Date(y,m-1,d).getDay()]} ${d}.${m}.`};
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x)e.textContent=x;return e};
+const maarat=f=>Object.entries(D.reduce((o,r)=>(o[f(r)]=(o[f(r)]||0)+1,o),{}));
+const opt=(s,v,t)=>{const o=el('option','',t);o.value=v;$(s).append(o)};
+maarat(r=>r.c).sort((a,b)=>b[1]-a[1]).forEach(([c,n])=>opt('kaup',c,`${c} (${n})`));
+maarat(r=>r.g).sort((a,b)=>b[1]-a[1]).forEach(([g,n])=>opt('genre',g,`${g} (${n})`));
+maarat(r=>r.p.slice(0,7)).sort().forEach(([k,n])=>opt('kk',k,`${KK[k.slice(5)-1]} (${n})`));
+const on=i=>$(i).getAttribute('aria-pressed')==='true';
+function piirra(){
+ const h=$('haku').value.trim().toLowerCase(),c=$('kaup').value,g=$('genre').value,k=$('kk').value;
+ const R=D.filter(r=>(!h||`${r.a} ${r.t} ${r.v}`.toLowerCase().includes(h))&&(!c||(c==='*'?['Helsinki','Tampere','Turku'].includes(r.c):r.c===c))&&(!g||r.g===g)&&(!k||r.p.startsWith(k))&&(!on('ehd')||r.q)&&(!on('karki')||r.o)&&(!on('kier')||r.x.length)&&(!on('omat')||val[r.u]));
+ const f=document.createDocumentFragment();let ed;
+ for(const r of R){
+  if(r.p!==ed){f.append(el('h2','',pv(r.p)));ed=r.p}
+  const d=el('div','r'+(r.q?' q':'')),b=el('div'),a=el('a','',r.a);a.href=r.u;a.target='_blank';a.rel='noopener';
+  b.append(a);if(r.l)b.append(el('span','l',' '+(/\//.test(r.l)?'Osa loppuunmyyty':'Loppuunmyyty')));
+  b.append(el('div','m',[r.v,r.c,r.g,r.t,r.h].filter(Boolean).join(' · ')));
+  if(r.e)b.append(el('div','m','Esitykset: '+r.e));
+  if(r.x.length)b.append(el('div','m','Myös: '+r.x.join(', ')));
+  if(r.q){const s=el('div','s');s.append(el('b','',r.q==='vahva'?'Vahva osuma. ':'Mahdollinen. '),r.s);b.append(s)}
+  const w=el('div','ab');for(const t of 'AB'){const n=el('button','',t);n.setAttribute('aria-label',`Merkitse ${t}: ${r.a}`);n.setAttribute('aria-pressed',val[r.u]===t);
+   n.onclick=()=>{if(val[r.u]===t)delete val[r.u];else val[r.u]=t;try{localStorage.setItem(AVAIN,JSON.stringify(val))}catch{}
+    [...w.children].forEach(x=>x.setAttribute('aria-pressed',val[r.u]===x.textContent));luku()};w.append(n)}
+  const ti=el('time','',r.k);d.append(ti,b,w);f.append(d)}
+ if(!R.length){const t=el('p','','Näillä rajauksilla ei löydy keikkoja.');t.id='tyhja';f.append(t)}
+ $('lista').replaceChildren(f);piirra.n=R.length;luku()}
+const omat=t=>D.filter(r=>val[r.u]===t);
+function luku(){$('n').textContent=`Näkyvissä ${piirra.n} / ${D.length} · valittu A ${omat('A').length}, B ${omat('B').length}`}
+for(const i of['haku','kaup','genre','kk'])$(i).addEventListener('input',piirra);
+for(const i of['ehd','karki','kier','omat'])$(i).onclick=()=>{$(i).setAttribute('aria-pressed',!on(i));piirra()};
+$('nolla').onclick=()=>{for(const i of['haku','kaup','genre','kk'])$(i).value='';for(const i of['ehd','karki','kier','omat'])$(i).setAttribute('aria-pressed',false);piirra()};
+$('kop').onclick=async()=>{const t=['B','A'].map(l=>omat(l).length?`${l}:\n`+omat(l).map(r=>`- ${r.a}, ${r.v}, ${r.c}, ${pv(r.p)} ${r.u}`).join('\n'):'').filter(Boolean).join('\n\n')||'Ei valittuja keikkoja.';
+ const k=$('kopio');k.value=t;k.hidden=false;try{await navigator.clipboard.writeText(t);$('kop').textContent='Kopioitu'}catch{k.select();$('kop').textContent='Kopioi alta'}setTimeout(()=>$('kop').textContent='Kopioi valitut',2500)};
+piirra();
+}</script></body></html>
