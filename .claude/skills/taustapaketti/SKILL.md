@@ -52,7 +52,8 @@ mitään (esim. tuoreet arviot, kiertuepäivät). Kirjaa puute "Mitä ei saatu"
    kokoonpano). Lue arviot itse, älä luota hakutulosten tiivistelmiin.
    **Suomalaiset artistit (käyttäjän linjaus 21.12.)**: hae **ensin**
    kotimaisista musiikkimedioista ("<artisti> keikkaraportti",
-   `site:soundi.fi`, `site:rumba.fi`, `site:kaaoszine.fi`); ulkomaisia
+   `site:soundi.fi`, `site:rumba.fi`, `site:kaaoszine.fi`) ja Kulttuuritoimituksesta
+   (`https://kulttuuritoimitus.fi/?s=<artisti>`, käyttäjän löytö 24.12.); ulkomaisia
    medioita vasta, jos kotimaiset eivät osu. Jos useampi arvio on saman
    kirjoittajan, etsi vielä yksi riippumaton ääni.
 5. **Settilistat**: älä avaa setlist.fm:ää (estää aina). Kokoa settitiedot

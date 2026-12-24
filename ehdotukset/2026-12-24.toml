@@ -1,0 +1,67 @@
+# Ehdotukset 11.1.–28.2.2027 (tyokalut/aikavali.py). Poimittu nimien, genrejen
+# ja makuprofiilin perusteella; keikkojen tietoja ei ole tarkistettu lähteistä.
+# artisti = osuma rivin artistiin tai tapahtumaan (pienet kirjaimet)
+# kaupunki = merkitään vain tämän kaupungin rivi
+
+[[ehdotus]]
+artisti = "von hertzen brothers"
+luokka = "vahva"
+syy = "Artistilistallasi, proge. Kaksi kaupunkia, joten sopii myös kiertuenoston testiin."
+[[ehdotus]]
+artisti = "tuomo - my thing"
+luokka = "vahva"
+syy = "Soul on vahva linjasi, ja levyn 20-vuotisjuhla tekee tästä erikoiskeikan."
+[[ehdotus]]
+artisti = "uncle acid"
+luokka = "vahva"
+syy = "Psykedeelinen hard rock, vahva linjasi. Varaus: lämmittelijä Conan on raskas ja hidas."
+[[ehdotus]]
+artisti = "slomosa"
+luokka = "mahdollinen"
+syy = "Norjalainen aavikkorock, live-energiaa. Øyan arvioissa yleisö moshasi heidän keikallaan 2026."
+[[ehdotus]]
+artisti = "young gun silver fox"
+luokka = "mahdollinen"
+syy = "Brittiläinen soulahtava länsirannikkopop, lähellä Leon Bridges- ja Tom Misch -linjaa."
+[[ehdotus]]
+artisti = "frank zappa memorial"
+luokka = "mahdollinen"
+syy = "Zappan musiikkia Tavastialla: progen sukulainen ja erikoisuus. Varaus: tribuutti."
+[[ehdotus]]
+artisti = "jazz sabbath"
+luokka = "mahdollinen"
+syy = "Black Sabbathin kappaleita jazztriona, erikoisuus. Kaksi kaupunkia."
+[[ehdotus]]
+artisti = "oiro pena"
+luokka = "mahdollinen"
+syy = "Kotimaista spirituaalista jazzia, lähellä UK-jazzin linjaa. Vähän tunnettu nimi."
+[[ehdotus]]
+artisti = "louie blue"
+luokka = "mahdollinen"
+syy = "Kotimaista R&B:tä ja soulia. Varaus: osumasi vaihtelevat soulissa nimittäin."
+[[ehdotus]]
+artisti = "kimmo pohjonen"
+luokka = "mahdollinen"
+syy = "Harmonikansoittaja, joka tunnetaan fyysisistä ja kokeellisista esityksistä."
+[[ehdotus]]
+artisti = "bill frisell"
+luokka = "mahdollinen"
+syy = "Jazzkitaran iso nimi pienessä teatterissa. Varaus: hillittyä, ei rytmivetoista."
+[[ehdotus]]
+artisti = "kurt elling"
+luokka = "mahdollinen"
+syy = "Kansainvälinen jazzlaulaja Espoossa. Varaus: perinteisempää jazzia kuin linjasi."
+[[ehdotus]]
+artisti = "us"
+tarkka = true
+luokka = "mahdollinen"
+syy = "Nuori kotimainen garagerock-yhtye, energinen live. Kaksi kaupunkia."
+[[ehdotus]]
+artisti = "radiopuhelimet"
+luokka = "mahdollinen"
+syy = "Intensiivistä kotimaista rockia livenä. Varaus: pitkän uran yhtye, nykykunto tarkistettava."
+[[ehdotus]]
+artisti = "drink floyd"
+kaupunki = "Tampere"
+luokka = "mahdollinen"
+syy = "Pink Floyd -tribuutti, lempiyhtyeesi musiikkia monessa kaupungissa. Varaus: tribuutti."

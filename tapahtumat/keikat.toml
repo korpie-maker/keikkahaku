@@ -86,3 +86,52 @@ julkaisutila = "luonnos"
 genre = "garage- ja punkrock"
 hinta = "37,50 €, ovelta 42 €"
 ikaraja = "K-18"
+
+[[tapahtuma]]
+tunnus = "jimi-tenor-band-helsinki-2027"
+nimi = "Jimi Tenor Band"
+alkaa = 2027-01-16
+klo = "19.00"
+paikka = "Juttutupa"
+linkki = "https://juttutupa.fi/keikat/"
+tila = "vapaa pääsy"
+genre = "afrobeat, jazz, funk"
+hinta = "vapaa pääsy"
+tyyppi = "keikka"
+maa = "Suomi"
+kaupunki = "Helsinki"
+tarkistettu = 2026-12-24
+julkaisutila = "luonnos"
+
+[[tapahtuma]]
+tunnus = "tuomo-helsinki-2027"
+nimi = "Tuomo: My Thing 20 vuotta"
+alkaa = 2027-01-22
+klo = "ovet 20.00, lavalla 21.30"
+paikka = "Tavastia"
+linkki = "https://tavastiaklubi.fi/events/2027-01-22/tuomo-my-thing-20th-anniversary/120768/"
+tila = "myynnissä"
+genre = "soul"
+hinta = "39,50 €, ovelta 42 €"
+ikaraja = "K-18"
+tyyppi = "keikka"
+maa = "Suomi"
+kaupunki = "Helsinki"
+tarkistettu = 2026-12-24
+julkaisutila = "luonnos"
+
+[[tapahtuma]]
+tunnus = "vesala-umo-helsinki-2027"
+nimi = "Sanat – Vesala feat. UMO Helsinki Jazz Orchestra"
+alkaa = 2027-01-26
+klo = "10.00 ja 13.00"
+paikka = "Musiikkitalo"
+linkki = "https://umohelsinki.fi/tapahtuma/sanat-vesala-umo-2027/"
+tila = "myynnissä"
+genre = "pop, big band"
+hinta = "29 €"
+tyyppi = "keikka"
+maa = "Suomi"
+kaupunki = "Helsinki"
+tarkistettu = 2026-12-24
+julkaisutila = "luonnos"

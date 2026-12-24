@@ -126,7 +126,7 @@ Nostokortti (ajankohtainen)     Festivaalisivu (pysyvä)
 - **Julkaisupäivä** (`julkaistu`) on pakollinen, kun julkaisutila on
   `julkaistu`. Noston kautta tutkalle tuleva rivi saa päivän nostolta.
 - **Tapahtuman tila**: julkistettu, myynnissä, vähissä, loppuunmyyty,
-  peruttu, siirretty, tuntematon.
+  peruttu, siirretty, vapaa pääsy, tuntematon.
 - **Julkaisutila**: `luonnos`, `julkaistu`, `piilotettu`. Käyttäjä päättää
   vaihdosta. Skripti ei koskaan muuta kortteja.
 - **Tunnus** pysyy, vaikka otsikko, päivä tai paikka muuttuu. Keikka:
@@ -293,7 +293,7 @@ Seurataan tätä istunnosta toiseen. Tila: ✅ tehty, 🔶 kesken, ⬜ tekemätt
 | 11 | Uutiskirjeen kokoaminen (`/uutiskirje`) | ei | ⬜ ensimmäinen kirje käsin |
 | 12 | Someversio kortista | ei | 🔶 Instagram-teksti nostokortissa 22.12., käyttäjä ei ole vielä arvioinut |
 | 13 | Kuvat ja visuaalinen ilme (logo, värit) | osittain | ⬜ |
-| 14 | Sisältövaranto: 10–20 julkaisukelpoista korttia | kyllä | 🔶 3 nostoa (keikat menneet, kalibrointiaineistoa) sekä Øyan ja Lost Villagen sivut (näkökulmat puuttuvat, Lost Villagesta myös kuva) |
+| 14 | Sisältövaranto: 10–20 julkaisukelpoista korttia | kyllä | 🔶 3 uutta nostoa luonnoksina 24.12. (8 muuta odottaa kommenttia), 3 vanhaa kalibrointiaineistoa sekä Øyan ja Lost Villagen sivut (näkökulmat puuttuvat, Lost Villagesta myös kuva) |
 
 **C. Ennen julkaisua**
 

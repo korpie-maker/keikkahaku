@@ -37,7 +37,7 @@ kortin kirjoittamista. Faktaosa on konkreettinen ja tiivis (Top Picks
 3. **Lipputilanne nyt**: tarkista venuen sivulta (`curl` tai
    `node tyokalut/nayta_sivu.js <url>`), kirjaa riville `tila` ja `tarkistettu`
    (Suomen aika). Tilat: julkistettu (ei vielä myynnissä, + `myynti_alkaa`) ·
-   myynnissä · vähissä · loppuunmyyty · peruttu · siirretty · tuntematon. Julkaisuteksti tilan mukaan:
+   myynnissä · vähissä · loppuunmyyty · peruttu · siirretty · vapaa pääsy · tuntematon. Julkaisuteksti tilan mukaan:
    - loppuunmyyty → "Loppuunmyyty" + ovimyynti/jonotus, jos järjestäjä kertoo
    - julkistettu → "Liput myyntiin <pvm klo>"
    Juuri ennen julkaisua tilanne päivitetään `/loppuunmyynti`-komennolla.

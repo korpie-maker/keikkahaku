@@ -205,10 +205,22 @@ def keikkakortit(html: str) -> list[dict]:
 def hae_kaupunki(kaupunki: str) -> list[dict]:
     """Hakee kaupungin kaikki tulevat keikat sivu kerrallaan."""
     tulos = []
+    nahdyt_linkit: set[str] = set()
     for sivu in range(1, MAKS_SIVUJA + 1):
         url = f"{PERUS_URL}/{kaupunki}" + (f"/sivu/{sivu}" if sivu > 1 else "")
-        html = hae_sivu(url)
-        kortit = keikkakortit(html) if html else []
+        # Lähde antaa joskus edellisen sivun uudelleen, jolloin yhden sivun
+        # keikat jäisivät pois (24.12.2026: Helsinki 16.-19.1.). Haetaan silloin
+        # sama sivu uudelleen.
+        for tauko in (10, 30, None):
+            html = hae_sivu(url)
+            kortit = keikkakortit(html) if html else []
+            if not kortit or any(k["url"] not in nahdyt_linkit for k in kortit):
+                break
+            print(f"  HUOM: {kaupunki} sivu {sivu} toisti jo haetut keikat"
+                  + (f", uusi yritys {tauko} s päästä" if tauko else ", keikkoja voi puuttua"))
+            if tauko:
+                time.sleep(tauko)
+        nahdyt_linkit.update(k["url"] for k in kortit)
         if not kortit:
             break
         lisat = lisatiedot(html)
