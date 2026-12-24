@@ -237,3 +237,37 @@ maa = "Suomi"
 kaupunki = "Joensuu"
 tarkistettu = 2026-12-24
 julkaisutila = "luonnos"
+
+[[tapahtuma]]
+tunnus = "scientist-helsinki-2027"
+nimi = "Scientist: Rids the World of the Evil Curse of the Vampires"
+alkaa = 2027-02-07
+klo = "18.00"
+paikka = "Ääniwalli"
+linkki = "https://www.aaniwalli.fi/events/2027-02-07-scientist__rids_the_world_of_the_evil_curse_of_the_vampires"
+tila = "myynnissä"
+genre = "dub, reggae"
+hinta = "38,50 €"
+ikaraja = "K-18"
+tyyppi = "keikka"
+maa = "Suomi"
+kaupunki = "Helsinki"
+tarkistettu = 2026-12-24
+julkaisutila = "luonnos"
+
+[[tapahtuma]]
+tunnus = "slomosa-helsinki-2027"
+nimi = "Slomosa"
+alkaa = 2027-02-09
+klo = "ovet 19.00"
+paikka = "On the Rocks"
+linkki = "https://www.rocks.fi/tapahtumat/slomosa/"
+tila = "myynnissä"
+genre = "stoner rock, desert rock"
+hinta = "alk. 35 €"
+ikaraja = "K-18"
+tyyppi = "keikka"
+maa = "Suomi"
+kaupunki = "Helsinki"
+tarkistettu = 2026-12-24
+julkaisutila = "luonnos"
