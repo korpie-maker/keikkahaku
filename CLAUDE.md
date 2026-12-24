@@ -210,7 +210,8 @@ kortti (tunnus vuoden kanssa, esim. `oya-2028`).
 - Kerrotaanko lukijalle tekoälyn käytöstä taustatyössä (viimeistään ennen
   julkaisua). Uutiskirjeen festariosion laajuus (ei lukittu).
 - keikkalista.fi:n käyttöehdot myös sisäisen tiedonkeruun osalta (brief 5.4).
-- Saimaa: tehdäänkö nosto kiertueesta, kun Matti50v (15.1.) on loppuunmyyty?
+- **Hyllyllä 24.12.**: Saimaan nosto tehdään kevään kiertueesta (5.–27.3.), ei
+  Matti50v-keikasta. Puuttuu käyttäjän kommentti.
 - Tuomo 22.1.: lähde 11-henkiselle kokoonpanolle puuttuu (vain käyttäjän
   kommentissa; Tavastia: "pitkälti samalla kokoonpanolla").
 - Vimma: miten levyn nimi kirjoitetaan (sisältää kirosanan)?
@@ -222,10 +223,10 @@ kortti (tunnus vuoden kanssa, esim. `oya-2028`).
 
 **Testikierros 1** (keikat 11.1.–28.2.2027, `valinnat/2026-12-24.md`): 11 nostoa
 (B) ja 25 tutkariviä (A) valittu, nostojen taustat valmiina. Kortit
-luonnoksina: Jimi Tenor Band, Tuomo, Vesala & UMO. Seuraavaksi:
+luonnoksina: Jimi Tenor Band, Tuomo, Vesala & UMO, Young Gun Silver Fox,
+Vimma, Us, Von Hertzen Brothers. Seuraavaksi:
 
-1. Käyttäjän kommentit: Von Hertzen Brothers, Young Gun Silver Fox, Vimma,
-   Us, Scientist, Slomosa, Huora, Saimaa → kortit
+1. Käyttäjän kommentit: Scientist, Slomosa, Huora → kortit
 2. A-rivien tarkistus alkuperäislähteistä
 3. Saitin ensimmäinen esikatselu, sitten kierros 2, kolmas festivaali ja
    ensimmäinen uutiskirje käsin
