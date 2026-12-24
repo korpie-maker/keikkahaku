@@ -94,7 +94,7 @@
 
 ## Livenä lyhyesti
 
-**Tuomio:** Pitkä, kova ja hikinen prog-rock-ilta, jossa kolmen veljen lauluharmoniat kantavat ja yleisö laulaa mukana. Nykykokoonpanossa saksofoni, huilu ja jyräävät rummut tuovat lisää potkua. ✅ (5 luettua keikka-arviota ja 2 livealbumin arviota, 2017–2025)
+**Tuomio:** Pitkä, kova ja hikinen prog-rock-ilta, jossa kolmen veljen lauluharmoniat kantavat ja yleisö laulaa mukana. Nykykokoonpanossa saksofoni, huilu ja jyräävät rummut tuovat lisää potkua. ✅ (5 luettua keikka-arviota ja 2 livealbumin arviota, 2017–2025; lisäksi Kulttuuritoimitus 2022, jota ei ole laskettu alla oleviin lukuihin)
 
 **Mikä erottuu livenä:**
 1. **Veljesten moniääniset harmoniat.** "superhumanly impressive" (Louder 2024), "Crosby, Stills, Nash & Din" (Louder 2017). *6/7 arviota* (Progressive Aspect, Chaoszine 2023 ja 2024, Louder 2017, Louder 2024, Uber Rock 2024).
@@ -125,6 +125,11 @@
 - Setti on lähes sama kuin Zoetermeerissa, lisäksi A Good Life, Beneath the Silver Stars ja Ascension Day. Arvio ajoittaa *Approachin* vuoteen 2004, vaikka oikea vuosi on 2006.
 
 **Vanha kokoonpano:**
+
+**Kulttuuritoimitus, Olympia, Tampere 8.4.2022** ✅ (Tommi Liljedahl, 10.4.2022, luettu)
+- Otsikko tiivistää: "areenaluokan bändi, josta pääsee nauttimaan klubeilla". Yhtyeen teho syntyy melodioista ja lauluharmonioista.
+- **Markus Pajakkala oli tuolloin vierailijana** ja "puhalteli pilleineen keijupölyä"; nyt hän on yhtyeen jäsen. Toinen vieras oli Pekko Käppi.
+- Varaus: Mikko ei ole vahvimmillaan matalalta alkavissa kappaleissa, ja moni progehelmi jäi soittamatta suoraviivaisemman rockin tieltä. **Kulma Rarities-iltaan:** juuri sellaisia harvinaisuuksia nyt luvataan.
 
 **Chaoszine, Tavastia, Helsinki 10.2.2023** ✅ (John Wins, 17.2.2023, luettu; *Live at Tavastia* -äänitys, loppuunmyyty)
 - Avaus "Day of Reckoning" ja "Blue Forest", punaiset valot ja psykedeelinen tunnelma
@@ -176,6 +181,7 @@
 
 ## Lähteet
 
+- ✅ [Kulttuuritoimitus: Olympia, Tampere 8.4.2022](https://kulttuuritoimitus.fi/kritiikit/kritiikit-konsertit/von-hertzen-brothers-on-areenaluokan-bandi-josta-paasee-nauttimaan-klubeilla/)
 - ✅ [Tullikamari: 5.2.2027](https://tullikamari.fi/tapahtumat/von-hertzen-brothers-moon-shot-empire-strikes-05-02-2027/) · [Kerubi: 6.2.2027](https://www.kerubi.fi/ohjelma/von-hertzen-brothers)
 - ✅ Keikkalista.fi (vain sisäiseen käyttöön): [Tampere](https://www.keikkalista.fi/keikat/von-hertzen-brothers-moon-shot-empire-strikes-tullikamari-pakkahuone-k-2027-02-05) · [Kerubi](https://www.keikkalista.fi/keikat/von-hertzen-brothers-ravintola-kerubi-2027-02-06) · [Kerubin Sali](https://www.keikkalista.fi/keikat/von-hertzen-brothers-kerubin-sali-2027-02-06)
 - ✅ [Mesta.net: Rarities-kiertue (31.8.2026)](https://mesta.net/25-vuotisjuhlavuottaan-viettava-von-hertzen-brothers-huipentaa-vuoden-erikoiskeikkoihin/) · [Kaaoszine: harvinaisuuskiertue (31.8.2026)](https://kaaoszine.fi/von-hertzen-brothers-harvinaisuuskiertueelle-joulukuussa-fanit-paasevat-vaikuttamaan-erikoiskeikkojen-kappalevalintoihin/)

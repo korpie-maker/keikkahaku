@@ -1,6 +1,7 @@
 # Jimi Tenor Band: taustapaketti
 
 *Koottu 24.12.2026*
+*Päivitetty 24.12.2026: käyttäjän löytämä live-arvio nykyisestä kokoonpanosta (Kulttuuritoimitus 2023)*
 
 **Merkinnät:** ✅ tarkistettu lähteestä · ⚠️ vain hakutuloksen tiivistelmä tai epävarma (tarkista ennen julkaisua)
 
@@ -60,9 +61,16 @@
 
 ## Livenä lyhyesti
 
-**Synteesiä ei voi tehdä tavoitellulla varmuudella:** nykyisestä kokoonpanosta ei saatu luettua yhtään live-arviota (0). Alla oleva perustuu järjestäjien ja levy-yhtiön teksteihin sekä albumiarvioihin.
+**Tuomio:** svengaava ja hymyilyttävä yökeikka, jossa tunnelma nousee välillä avaruuteen. **Perustuu yhteen luettuun arvioon** (marraskuu 2023), mutta soittajat ovat täsmälleen samat viisi kuin nyt.
 
-**Mitä on odotettavissa** (ei arvio):
+**Mikä erottuu livenä** (1/1 arviota, Kulttuuritoimitus ✅):
+1. **Tunnelma:** "hymyilyn lisäksi aivan hengästytti".
+2. **Soittimet vaihtuvat lennossa:** Tenorilla saksofoni, huilu ja syntetisaattori, Kallio kitarassa ja välillä bassossa, Tuhkanen tuubassa tai pasuunassa, Nieminen ja Savage vuorottelevat rummuissa ja lyömäsoittimissa.
+3. **Yhteislaulu tarttui** paikoin yleisöönkin.
+
+**Kosminen tunnelma toistuu:** myös vuoden 2019 arvio (eri kokoonpano) puhuu "oudosta kosmisesta silauksesta".
+
+**Mitä muuta on odotettavissa** (järjestäjien ja levy-yhtiön tekstit, albumiarviot):
 1. **Kaikki viisi laulavat** ✅ (levy-yhtiön teksti Cafe Oton sivulla).
 2. **Kaksi rumpalia tai lyömäsoittajaa, pasuuna tai tuuba ja Tenorin huilu ja saksofoni** ✅ (virallinen sivu, Stadtgarten).
 3. **Afrobeat- ja funkgroove** korostuu levyllä: "relentlessly sweaty intensity" kappaleessa "Looking For The Sunshine" ✅ (The Line of Best Fit, albumiarvio).
@@ -78,13 +86,21 @@
 
 ## Live-esiintyjänä
 
+**Nykyinen kokoonpano:** Kulttuuritoimitus, Juho Hakkarainen, 7.11.2023 ✅ (luettu; käyttäjä löysi). Tampere Jazz Happening, Telakka, la 4.11.2023 puolenyön aikaan.
+- Illan huipennus arvioijan mielestä. Encorena soinut "Beyond The Stars" "värisytti suorastaan astraalitasolla", ja "Outta Space" nosti tunnelman setin puolivälissä.
+- Setissä oli vanhaa ja uutta, osa vielä julkaisematonta. Kritiikkiä ei ole. Keikka on kolmen vuoden takaa, ennen debyyttilevyä.
+
+**Aiempi kuusikko (Tenor ja Savage samat):** Kulttuuritoimitus, Samuli Huttunen ✅ (luettu). TTT-Klubi, Tampere, marraskuu 2019.
+- "Luova ja vaivaton sekoitus" afrikkalaista ja eurooppalaista. Tenor on lavalla "omalla kiertoradallaan", ilman teennäistä erikoisuudentavoittelua.
+- 1990-luvun hitti "Take Me Baby" toimi kosmisena afrobeatina "loistavasti". Se soitettiin kahdesti, koska bändiltä loppuivat biisit toiseen encoreen.
+
 **Vanha kokoonpano, vain taustaksi:** Hot Press, Paul Nolan, Dublin, julkaistu 26.11.2001 ✅ (luettu)
 - Viisihenkinen bändi lääkärintakeissa, kimalteleva viitta James Brownin tapaan, käytävät täynnä tanssijoita.
 - "One of the best concerts I've ever been to." Ei kerro nykyisestä bändistä.
 
 **Tenor itse** ✅ (Music Finland 2021): keikka on "a mixture of punk ideology and improvisation. Of course I screw up occasionally but that's the name of the game."
 
-**Ei luettu** ⚠️: All About Jazz, Tallinna 25.4.2026 (Paavli Kultuurivabrik; The Necks, Phlox ja Jimi Tenor Band). Ainoa löydetty arvio nykyisestä bändistä, sivu estää automaattihaun (403). **Kannattaa avata itse selaimella.** Huom: keikkaa ei ole virallisella keikkasivulla, jossa Tallinna on 2.5.
+**Ei luettu** ⚠️: All About Jazz, Tallinna 25.4.2026 (Paavli Kultuurivabrik; The Necks, Phlox ja Jimi Tenor Band). Toinen arvio nykyisestä bändistä, sivu estää automaattihaun (403). **Kannattaa avata itse selaimella.** Huom: keikkaa ei ole virallisella keikkasivulla, jossa Tallinna on 2.5.
 
 ## Kuvat
 
@@ -103,7 +119,7 @@
 
 ## Mitä ei saatu
 
-- **Live-arviot nykyisestä bändistä:** haku kotimaisista medioista (Soundi, Rumba, Kaaoszine, Desibeli) ei tuottanut osumia, eivät myöskään haut Flow'sta, Saksan-kiertueesta ja Cafe Otosta. All About Jazz esti haun (403).
+- **Tuoreet (2025–2026) live-arviot nykyisestä bändistä:** haku kotimaisista medioista (Soundi, Rumba, Kaaoszine, Desibeli) ei tuottanut osumia, eivät myöskään haut Flow'sta, Saksan-kiertueesta ja Cafe Otosta. All About Jazz esti haun (403).
 - **Estetyt:** The Arts Desk (Tony Allen & Tenor, Cafe Oto), Londonist 2009, MyHelsinki, Finland Abroad (403), The Guardian 2003 (ympäristön verkkorajoitus).
 - **Jazz Finland** on suljettu uudistuksen ajaksi. Flow'n artistisivu on poistunut (404).
 - **Kuvat:** Commonsin API 429 (tiedostosivut aukesivat), Flickrin lisenssihaku ei tuottanut osumia.
@@ -117,6 +133,8 @@
 - ✅ Virallinen sivu: [keikat](https://www.jimitenor.com/gigs.html) · [projektit ja kokoonpano](https://jimitenor.com/projects.html) · [bio](https://www.jimitenor.com/bio.html) · [levyt](https://www.jimitenor.com/disco.html)
 - ✅ [Bureau B: Jimi Tenor](https://www.bureau-b.com/artists/jimi-tenor)
 - ✅ [Cafe Oto: Two-Day Residency](https://www.cafeoto.co.uk/events/jimi-tenor-band-two-day-residency/)
+- ✅ [Kulttuuritoimitus: Tampere Jazz Happening 4.11.2023](https://kulttuuritoimitus.fi/kritiikit/kritiikit-konsertit/camilla-george-ja-jimi-tenor-saksofoneineen-kruunasivat-tampere-jazz-happeningin-pyhainpaivan/)
+- ✅ [Kulttuuritoimitus: TTT-Klubi 2019](https://kulttuuritoimitus.fi/kritiikit/kritiikit-konsertit/jimi-tenor-band-nousi-ttt-klubilla-kosmisiin-korkeuksiin-mutta-eivatko-suomalaiset-arvosta-outolintuaan/)
 - ✅ [Stadtgarten, Köln 16.3.2026](https://stadtgarten.de/en/program/foggy-notion-jimi-tenor-band-10978)
 - ✅ [The Line of Best Fit: Selenites, Selenites!](https://www.thelineofbestfit.com/albums/jimi-tenor-band-selenites-selenites-an-ideal-introduction)
 - ✅ [Arcana: Selenites, Selenites!](https://arcana.fm/tag/jimi-tenor-band/)
