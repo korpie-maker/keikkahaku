@@ -8,9 +8,9 @@ Doprava
 VOP
 Program
 Artist 2027
+Divadlo
 Artist 2026
 Hudba
-Divadlo
 Vizuálne umenie
 Tanec
 Diskusie
@@ -124,24 +124,24 @@ Dušan Vlk
 Luisa Almaguer
 a mnohí ďalší
 Všetky novinky
+25. december 2026
+Ďalší darček na Vianoce: na Pohodu 2027 príde kultové Dejvické divadlo
+24. december 2026
+Meky 75 na Pohode 2027. Vianočný darček, ktorý si v lete spoločne zaspievame
+23. december 2026
+Nalaďte sa na Vianoce koncertami z Pohody 2026 na Rádiu_FM
+Máme dobrú správu: karavanov, autostanov, Family aj Comfort Campu bude viac!
+22. december 2026
+Darujte Pohodu na poslednú chvíľu: e-ticket s darčekovým obalom, ktorý si jednoducho vytlačíte v pohodlí domova
+Album, ktorý zmenil drum & bass: Roni Size & Reprazent na Pohode 2027
 21. december 2026
-Darujte Pohodu na poslednú chvíľu: e-ticket s darčekovým obalom, ktorý si jednoducho vytlačíte v pohoodlí domova
+Autobusom na Pohodu, autobusom na ADÉLA Day
 20. december 2026
 Ďakujeme, že ste pomohli ľuďom bez domova cítiť sa doma dobre
 17. december 2026
 Tlačené lístky na Pohodu 2027: objednajte dnes do polnoci a doručíme ich do Vianoc
 15. december 2026
 Tlačené lístky na Pohodu 2027 sú opäť v predaji. Ideálny darček pod stromček
-Medzi koncertom a raveom: Monolink ďalším menom Pohody 2027
-10. december 2026
-Stretnime sa na Dobrom trhu. Pohoda bude v sobotu hrať, súťažiť aj predávať lístky
-9. december 2026
-Pohoda má dve nominácie na European Festival Awards. Medzi nováčikmi je aj náš Džoro
-Od Bulletproof po Old Flames. La Roux bude ďalšou headlinerkou Pohody 2027
-8. december 2026
-Chalk na Pohode 2027: Belfastské duo spája punk, techno a rave do jednej búrlivej show
-7. december 2026
-Predaj Family a Comfort Campu obnovíme zajtra – v utorok o 12:00
 Aplikácia Pohoda
 Festival
 Stiahni si appku a maj všetky informácie vo vrecku. Vytvor si vlastný playlist, nájdi "stratených" priateľov, vyklikaj si gastro preferencie a dostávaj dôležité upozornenia.
@@ -158,8 +158,8 @@ Accommodation
 Transportation
 GTC
 Programme
-Music
 Theatre
+Music
 Visual art
 Dance
 Discussions
@@ -202,6 +202,8 @@ Wasia Project GB
 Frost Children US
 Honey Dijon US
 Moonchild Sanelly ZA
+Meky 75 SK/CZ
+Roni Size & Reprazent GB
 Cowboy Hunters GB
 Chalk GB
 ZEP NL
@@ -210,6 +212,8 @@ Cruz Beckham and The Breakers GB
 Ona Mafalda GB/ES
 Sailor Honeymoon KR
 Open Reel Ensemble JP
+Dejvické divadlo: Facka CZ
+Dejvické divadlo: Varování CZ
 Pohoda Festival 2026 App
 Download the app and have all the information in your pocket. Create your own playlist, find "lost" friends, discover your food preferences and get important notifications.
 Sign up

@@ -1,7 +1,7 @@
 Tuska Festival - 02.–04.7.2027
 Siirry sisältöön
-193 PÄIVÄÄ, 12 TUNTIA, 59 MINUUTTIA, 27 SEKUNTIA
-193
+186 PÄIVÄÄ, 12 TUNTIA, 58 MINUUTTIA, 57 SEKUNTIA
+186
 PÄIVÄÄ
 TUNTIA
 MINUUTTIA
@@ -47,7 +47,7 @@ facebook
 youtube
 spotify
 tuskalive
-1.6.20269.12.2026
+1.6.202622.12.2026
 IMMINENCE 2.2.2027
 Ruotsin viulucore-mestarit palaavat Suomeen!
 3.7.202617.11.2026
