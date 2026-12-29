@@ -314,8 +314,10 @@ def _vastaava_linkki(k: dict, ehdokkaat: list[tuple[str, dict]]) -> str | None:
     return paras if paras_suhde >= 0.85 else None
 
 
-def paivita_muisti(keikat: list[dict], tanaan: date) -> None:
+def paivita_muisti(keikat: list[dict], tanaan: date, rajatut: set[str] = frozenset()) -> None:
     """Lisää jokaiseen keikkaan kentän 'nahty' (ensimmäinen havaintopäivä).
+
+    Rajattujen keikkojen osoitteet (rajatut) poistetaan muistista.
 
     Ensimmäisellä ajokerralla kaikki keikat merkitään 'alkuperäisiksi', jotta
     niitä ei näytetä uusina julkistuksina.
@@ -338,6 +340,8 @@ def paivita_muisti(keikat: list[dict], tanaan: date) -> None:
     """
     ensimmainen_ajo = not MUISTI.exists()
     muisti = {} if ensimmainen_ajo else json.loads(MUISTI.read_text(encoding="utf-8"))
+
+    muisti = {l: t for l, t in muisti.items() if l not in rajatut}
 
     # Venuet, jotka on nähty aiemmin: muistiin tallennetut sekä tämän haun
     # keikat, jotka olivat jo muistissa.
@@ -708,8 +712,7 @@ def main():
         kaikki.extend(hae_kaupunki(kaupunki))
     kaikki = [k for k in {k["linkki"]: k for k in kaikki}.values() if k["paiva"] >= tanaan]
 
-    paivita_muisti(kaikki, tanaan)
-
+    # Rajatut pois heti: niitä ei lasketa, seurata eikä tallenneta muistiin.
     rajaukset = lue_rajaukset()
     pidetyt, syyt = [], {}
     for k in kaikki:
@@ -718,6 +721,8 @@ def main():
             syyt[syy] = syyt.get(syy, 0) + 1
         else:
             pidetyt.append(k)
+    pidetyt_linkit = {k["linkki"] for k in pidetyt}
+    paivita_muisti(pidetyt, tanaan, {k["linkki"] for k in kaikki} - pidetyt_linkit)
 
     rivit = yhdista_perakkaiset(pidetyt)
 
@@ -733,7 +738,7 @@ def main():
     kirjoita_html(uudet, lista, rajaukset, tanaan, loppu)
     kirjoita_csv(uudet, lista, rajaukset)
 
-    print(f"\nKaikkiaan {len(kaikki)} tulevaa keikkaa, rajattu pois {len(kaikki) - len(pidetyt)}:")
+    print(f"\nTulevia keikkoja rajausten jälkeen {len(pidetyt)}. Rajattu pois {len(kaikki) - len(pidetyt)}:")
     for syy, maara in sorted(syyt.items(), key=lambda x: -x[1]):
         print(f"  {syy}: {maara}")
     print(f"Uusia julkistuksia seuraavalle {PAIVIA_ETEENPAIN} päivälle: {len(uudet)}")
