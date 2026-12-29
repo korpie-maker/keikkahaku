@@ -61,10 +61,12 @@ paattyy = 2027-01-31
 paikka = "Pyhätunturi"
 kaupunki = "Pelkosenniemi"
 maa = "Suomi"
-linkki = "https://www.battrefolk.fi/"
-tila = "julkistettu"
+linkki = "https://www.battrefolk.fi/ifjallen/"
+tila = "myynnissä"
 tarkistettu = 2026-12-29
 julkaisutila = "luonnos"
+hinta = "2 päivää 105 €"
+ikaraja = "K18"
 
 [[tapahtuma]]
 tunnus = "turku-jazz-festival-2027"
@@ -344,9 +346,9 @@ julkaisutila = "luonnos"
 tunnus = "pori-jazz-2027"
 nimi = "Pori Jazz"
 tyyppi = "kotimaan-festari"
-alkaa = 2027-07-15
-paattyy = 2027-07-17
-paikka = "Kirjurinluoto"
+alkaa = 2027-07-09
+paattyy = 2027-07-18
+paikka = "Kirjurinluoto ja muita (pääkonsertit 15.–17.7.)"
 kaupunki = "Pori"
 maa = "Suomi"
 linkki = "https://porijazz.fi/"
@@ -368,6 +370,7 @@ linkki = "https://ilosaarirock.fi/"
 tila = "myynnissä"
 tarkistettu = 2026-12-29
 julkaisutila = "luonnos"
+hinta = "3 päivää 219 € (11.1. klo 11 asti 199 €)"
 
 [[tapahtuma]]
 tunnus = "we-jazz-odysseus-2027"

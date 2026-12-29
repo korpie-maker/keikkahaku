@@ -47,15 +47,14 @@ tilaussivu ja saitti tulee heti perässä. Julkaisupäivät eivät siirry.
 | Keikat: nostot | 9 luonnosta | 6–9 viimeisteltyä | tekstien viimeistely |
 | Keikat: Keikkatutka | 25 riviä, vain Helsinki | 25–35, mukana Tampere ja Turku | n. 10 riviä |
 | Suomen festarit: Festaritutka | 44 riviä (päivät tarkistettu) | 44+ | 7 ilman vuoden 2027 päiviä |
-| Suomen festarit: nostot | 0 | 3–4 | valinta ja kommentit käyttäjältä |
+| Suomen festarit: nostot | 11 luonnosta | 11 | kommentit käyttäjältä, kuvat |
 | Euroopan festariopas | 2 luonnosta (Øya, Lost Village) | 5 | 3 uutta, KK&F:n näkökulma kaikkiin |
 
-**Ehdokkaat Suomen festarinostoiksi** (makuprofiilin ja ohjelman perusteella):
-- Turku Jazz Festival 5.–14.3.: ensimmäisenä vuorossa; John Scofield, Nduduzo Makhathini
-- Kesärauha 18.–20.6.: Meute, Ursus Factory 555, Stepa & UMO, Teksti-TV 666
-- Ilovaari 2.–3.7.: progea, Haken, The Ocean, Vulkan
-- Pori Jazz 15.–17.7.: 60. festivaali; Robert Plant, Lakecia Benjamin
-- Flow 13.–15.8.: taustakortti valmiina
+**Suomen festarinostot, käyttäjän valinta 29.12. (11)**: Bättre Folk i Fjällen
+(tammikuun nosto), Teurastamo, Kesärauha, Provinssi, Ilovaari, Tuska, Ruisrock,
+Pori Jazz, Ilosaarirock, Flow, Festivaali. Yhteinen kulma: miltä kotimaan isojen
+festareiden ensimmäinen artistikierros näyttää. Luonnokset `nostot/2026-12-29-*`,
+kaikista puuttuu käyttäjän kommentti ja kuva.
 
 **Ehdokkaat festarioppaaseen**: Bilbao BBK Live (13 makuosumaa, eniten
 listalla), We Out Here (UK-jazz), Down The Rabbit Hole, North Sea Jazz.
@@ -75,7 +74,7 @@ korin valitsee käyttäjä.
 |---|---|---|---|
 | Ti 29.–ke 30.12. | Päätökset 1–6 (alla) | Keikkahaun korjaus käyttöön | ⬜ |
 | Ke 30.12. | Osoitteen osto (Claude ohjeistaa) | Tietosuojaselosteen luonnos, keikkalista.fi:n käyttöehtojen tarkistus | ⬜ |
-| To 31.12.–su 3.1. | Kommentit prototyypistä; 3–4 Suomen festarin ja 3 oppaan festivaalin valinta | Valittujen festarien taustat ja esittelyt; kahden julkaisun kuvapohjat, kirjeen ensimmäinen luonnos oikealla sisällöllä, Tampereen ja Turun rivien tarkistus | ⬜ |
+| To 31.12.–su 3.1. | Kommentit prototyypistä; kommentit 11 festarinostoon; 3 oppaan festivaalin valinta | Valittujen festarien taustat ja esittelyt; kahden julkaisun kuvapohjat, kirjeen ensimmäinen luonnos oikealla sisällöllä, Tampereen ja Turun rivien tarkistus | ⬜ |
 | Ma 4.1. | Uusien julkistusten valinta tuoreesta listasta | Osoite ja lähettäjä kytketty palveluun, tilauslomake testattu | ⬜ |
 | Ti 5.1. | **Tekstit lukkoon**: nostojen valinta, 2 julkaisua, festarien kommentit, Tietoa-teksti | Viimeistely, faktat uudelleen | ⬜ |
 | Ke 6.1. (loppiainen) | Varapäivä | Varapäivä | ⬜ |
