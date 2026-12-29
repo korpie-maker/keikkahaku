@@ -7,6 +7,28 @@ Koko CLAUDE.md ennen tiivistystä: git-commit `7dc427c`.
 
 Ylläpito: istunnon lopussa uusi päivä lisätään ylimmäksi.
 
+## 29.12.2026: keikkahaun aukko, julkaisusuunnitelma ja Suomen festarit
+
+- **Hakuvirhe**: maanantain 28.12. listalta puuttuivat Helsingin 1.–2.1. ja
+  9.–11.1. Lähteen sivut ovat välimuistissa tunteja, kukin eri-ikäisenä, joten
+  vuorokauden vaihduttua yksi sivu toistui ja toinen jäi väliin. Haku käy
+  kaupungin nyt uudelleen läpi. Testattu keinotekoisella aineistolla; koeajossa
+  29.12. puuttuneet päivät löytyivät ilman uusintaa.
+- **Listan lyheneminen** (536 → 187 riviä) oli pääosin normaalia: 19.12. tulleiden
+  uutuuksien 7 päivän näyttöaika päättyi.
+- **Rajatut keikat pois heti** (käyttäjän toive): seurattavia 2 842 → 2 186, lista
+  pysyi samana.
+- **Kuvat** Commonsista: Tuomo, Slomosa ja Von Hertzen Brothers.
+- **Julkaisusuunnitelma**: tavoitteet 11.1. ja 14.1. Käyttäjä: nostoja ei lukita,
+  2–3 nostoa per somejulkaisu, saitille riittävä pohjasisältö ennen julkaisua.
+- **beehiiv** valittiin: ilmainen 2 500 tilaajaan, ja käyttäjällä on tili.
+  MailerLiten ilmaisraja laski kesäkuussa 2026 250 tilaajaan.
+- **Suomen festaritutka**: 43 festivaalin päivät tarkistettu niiden omilta
+  sivuilta (Flow oli valmiina). Löytyi myös Bättre Folkin kesäfestivaali.
+- **11 festarinostoa** käyttäjän valinnasta: isot kotimaiset festarit, joiden
+  ensimmäinen artistikierros on tiedossa, ja Bättre Folk i Fjällen tammikuun
+  talvifestarina. Havainto: OLGA ja louna0nline ovat kumpikin viidellä 11:stä.
+
 ## 24.12.2026 (jatkoa): kuusi nostoa, tutkarivit ja saitin prototyyppi
 
 - **Kuusi korttia** käyttäjän kommenteista: Young Gun Silver Fox, Vimma, Us,

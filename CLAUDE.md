@@ -26,6 +26,14 @@ Tässä on vain nykytila. Tehdyt työt, perustelut ja vanhat suunnitelmat:
   kertoo ne yhdellä selkokielisellä lauseella; tulos näytetään esikatseluna,
   ei koodina. Kehitys ei saa uppota tekniikkaan.
 
+## Ensimmäinen julkaisu
+
+**Some ma 11.1.2027, some ja ensimmäinen uutiskirje to 14.1.** Aikataulu,
+vähimmäissisältö ja päätökset: `muistiinpanot/julkaisusuunnitelma.md` (ei vielä
+lukittu, päivitä tilat istunnon lopussa). Somejulkaisussa 2–3 nostoa, esim. 1–2
+keikkaa ja 1 festari. Kaikki nostot ovat luonnoksia. Uutiskirjepalvelu on
+**beehiiv** (käyttäjällä on tili).
+
 ## Tavoite
 
 Viikoittainen uutiskirje ja some (pari kertaa viikossa) Helsingin, Tampereen
@@ -79,8 +87,13 @@ kattaa useita rivejä (esim. kiertue). Nimet suuntaa antavia.
     7 päivään (`data/kaupungit.json`). Jos yksi ajo tuo yli 12 % muistin
     määrästä uusia, lähde laajeni (19.12.: 430 väärää uutuutta). Loki kertoo
     tunnistetut tapaukset.
-  - Lähde voi toistaa sivun ja jättää seuraavan pois (24.12.: Helsinki
-    16.–19.1.). Haku huomaa toiston, yrittää uudelleen (10, 30 s) ja varoittaa.
+  - Lähteen sivut ovat välimuistissa eri-ikäisinä, joten sivu voi toistua ja
+    seuraava jäädä pois (24.12. ja 28.12.). Haku yrittää sivua uudelleen (10,
+    30 s) ja käy sitten kaupungin uudelleen läpi (5 ja 10 min päästä); jos
+    sekään ei auta, lokissa on VAROITUS.
+  - Rajatut keikat pudotetaan heti haun jälkeen, ei muistiin (29.12.).
+    Sivuja ei voi rajata jo latauksessa. Poistetun rajauksen takaa paljastuvat
+    keikat voivat näkyä viikon uutuuksina.
   - `hae_sivu` yrittää verkko- ja 5xx-virheissä uudelleen (10, 30, 90 s).
   - keikkalista.fi:stä voi puuttua yksittäisiä keikkoja, vaikka venue on
     mukana (VHB Olympia 19.12., Lippu.fi): tutka ei ole kattava.
@@ -162,9 +175,12 @@ valinnat vahvistavat sen.
 festivaalit luokiteltu 21.12. festarihaku.fi:n listalta: **kori 1** (17,
 kiinnostavimmat) ja **kori 2** (33); unohdetut eivät ole listalla. Euroopan
 kortit ja Flow valmiina (`festivaalit/yhteenveto.md`); Suomen kortteja ei
-muuten ole. Uusien Suomen festivaalien päivät festarihausta, tarkistamatta
-(festarihaun tiedot ovat lähtöpiste, eivät lähde). Fusion pitää välivuoden
-2027.
+muuten ole. **Festaritutka** (`tapahtumat/festivaalit.toml`): 44 Suomen
+festivaalia, päivät virallisilta sivuilta 29.12. Ilman vuoden 2027 tietoja: Rockfest
+(ei 2026, jatko auki), Suomipop, Meidän Festivaali, UMO Helsinki Jazz Festival,
+Winter Solstice, Haapavesi Folk, Down by the Laituri. **11 festarinostoa**
+luonnoksina (`nostot/2026-12-29-*`), kulmana ensimmäinen artistikierros. Fusion
+pitää välivuoden 2027.
 
 **Viikkoseuranta** (`tyokalut/festariseuranta.py`, ma 5.41 UTC): vertaa
 sivuja (`seuranta`-osoitteet, `selain = true` Playwrightilla) edelliseen
@@ -220,6 +236,10 @@ kortti (tunnus vuoden kanssa, esim. `oya-2028`).
   Matti50v-keikasta. Puuttuu käyttäjän kommentti.
 - Tuomo 22.1.: lähde 11-henkiselle kokoonpanolle puuttuu (vain käyttäjän
   kommentissa; Tavastia: "pitkälti samalla kokoonpanolla").
+- Jimi Tenorin nosto: tekstikuva omalla ilmeellä (Clauden ehdotus 29.12.)?
+- Näkyykö beehiivin kirjeissä lähettäjän postiosoite (ettei kotiosoite päädy julki)?
+- Bättre Folkin kesäfestivaali (Hailuoto 9.–10.7.) on tutkalla, mutta ei
+  seurantalistalla: mukaan, ja mihin koriin?
 - Vimma: miten levyn nimi kirjoitetaan (sisältää kirosanan)?
 - Tampereen ja Turun A-rivit sekä 16.1. löytyneet Helsingin keikat: mitä mukaan?
 - Geneeristen keikkakuvien pooli, kun sopivaa artistikuvaa ei löydy: mistä
@@ -227,29 +247,32 @@ kortti (tunnus vuoden kanssa, esim. `oya-2028`).
 
 ## Jatkolista (ei järjestystä)
 
-**Testikierros 1** (keikat 11.1.–28.2.2027, `valinnat/2026-12-24.md`): 9 nostoa
-luonnoksina, 25 A-riviä tarkistettu (Rony Rex 23.1. ja 6.2. piilotettu, kunnes
-paikka vahvistuu). Hyllyllä: Saimaa ja Huora & Lähiöbotox. Seuraavaksi:
+Seuraavaksi, tässä järjestyksessä (käyttäjä 29.12.):
 
-1. Kommentit prototyypistä (käyttäjä voi näyttää sen tutulle), seuraava versio
-2. KK&F:n näkökulma Øyalle ja Lost Villagelle, Tietoa-sivun teksti (käyttäjä)
-3. Tekstien viimeistely: Usin sitaatti "vastaiskuna vakavuudelle" (lähde
-   puuttuu), Scientist-kommentin sanamuoto, Vimman levyn nimi
-4. Vapaat kuvat Commonsista: Tuomo, Slomosa, Von Hertzen Brothers (linkit
-   nostokorteissa; lataus kuvat/-kansioon ja `kuvatiedosto`-kenttä)
-5. Kierros 2, kolmas festivaali ja ensimmäinen uutiskirje käsin
-6. Lipputilanteet uudelleen juuri ennen julkaisua (ensimmäinen keikka 14.1.)
+1. Julkaisusuunnitelman tarkennukset ja lukitseminen
+2. Osoitteen `keikatkeikatjafestarit.fi` varaus (vapaa 29.12.)
+3. Kotimaiset festarinostot: käyttäjän kommentit, kuvat, kortteihin koko
+   päiväväli (nyt vain aloituspäivä). Ensin Bättre Folk i Fjällen (29.–31.1.)
+4. 3 festivaalia Euroopan oppaaseen (ehdokkaat suunnitelmassa), KK&F:n näkökulma
+   kaikkiin; Tampereen ja Turun keikat tutkalle
+5. Torstain 31.12. keikkahaun tarkistus (toimiiko uusintakierros)
+6. Prototyypin kommentit, Tietoa-teksti (käyttäjä), tietosuojaseloste (Claude);
+   Jimi Tenorin kortissa päivämäärä leikkautuu
+7. Keikkanostojen viimeistely (`valinnat/2026-12-24.md`, 9 luonnosta): Usin
+   sitaatti (lähde puuttuu), Scientist-kommentin sanamuoto, Vimman levyn nimi
+8. Lipputilanteet juuri ennen julkaisua (ensimmäinen keikka 14.1.)
 
-Nostoja tarvitaan 10–20.
-Aikasidonnaiset: We Out Here < 500 lippua; Øyan hinnat nousevat joulun
-jälkeen; Pukkelpopin myynti helmikuussa.
+Hyllyllä: Saimaa ja Huora & Lähiöbotox. Rony Rex 23.1. ja 6.2. piilotettu, kunnes
+paikka vahvistuu.
+Aikasidonnaiset: Ilosaarirockin hinnat nousevat 11.1. klo 11; We Out Here < 500
+lippua; Øyan hinnat nousevat joulun jälkeen; Pukkelpopin myynti helmikuussa;
+Kesärauhan uusi hinta riville tammikuussa.
 Uutuuslista: seurataan; päiväkohtainen vaihtelu on normaalia.
 
 - Yhdistetty nostokomento (keikka + kommentti → valmis kortti)
 - Lost Village: käyttäjän kommentti esittelytekstiin; kuvan lupapyyntö
   parkissa (viesti valmiina `festivaalit/lost-village.md`)
 - Festariopas: seuraavat festivaalit (käyttäjä valitsee)
-- Suomen kori 1: festivaalirivit ja päivien tarkistus virallisilta sivuilta
 - Festivaalipaketti (3–5 kärkiartistia + max 10 riveinä)
 - Suomen festivaalikortit (ilman kortteja Suomen festivaalit eivät näy
   `/ehdota`-komennon festivaaliosassa)

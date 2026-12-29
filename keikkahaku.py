@@ -40,6 +40,7 @@ HTML_TIEDOSTO = KANSIO / "lista.html"
 CSV_TIEDOSTO = KANSIO / "keikat.csv"
 
 TAUKO_SEKUNTIA = 1.0           # tauko sivuhakujen välissä (ei kuormiteta sivustoa)
+UUSINTATAUOT = [300, 600]      # tauot (s) ennen kaupungin uutta läpikäyntiä, jos sivuja jäi väliin
 MAKS_SIVUJA = 100              # turvaraja, ettei haku jää ikuiseen silmukkaan
 PERUS_URL = "https://www.keikkalista.fi"
 USER_AGENT = "Mozilla/5.0 (keikkahaku)"
@@ -203,8 +204,30 @@ def keikkakortit(html: str) -> list[dict]:
 
 
 def hae_kaupunki(kaupunki: str) -> list[dict]:
-    """Hakee kaupungin kaikki tulevat keikat sivu kerrallaan."""
-    tulos = []
+    """Hakee kaupungin kaikki tulevat keikat.
+
+    Lähteen sivut ovat välimuistissa tunteja, kukin eri-ikäisenä. Vuorokauden
+    vaihduttua osa on vielä eilisen sivujaolla, jolloin yksi sivu toistuu ja
+    toinen jää väliin (28.12.2026: Helsinki 1.-2.1. ja 9.-11.1.). Silloin
+    kaupunki käydään myöhemmin uudelleen läpi ja tulokset yhdistetään.
+    """
+    keikat, ehea = _kay_sivut(kaupunki)
+    for tauko in UUSINTATAUOT:
+        if ehea:
+            break
+        print(f"  {kaupunki}: sivuja jäi väliin, uusi läpikäynti {tauko} s päästä")
+        time.sleep(tauko)
+        uudet, ehea = _kay_sivut(kaupunki)
+        keikat = list({k["linkki"]: k for k in keikat + uudet}.values())
+    if not ehea:
+        print(f"  VAROITUS: {kaupunki}: keikkoja voi puuttua")
+    return keikat
+
+
+def _kay_sivut(kaupunki: str) -> tuple[list[dict], bool]:
+    """Käy kaupungin sivut kerran läpi. Palauttaa keikat ja tiedon, saatiinko
+    jokaiselta sivulta uusia keikkoja (False = jokin sivu vain toisti)."""
+    tulos, ehea = [], True
     nahdyt_linkit: set[str] = set()
     for sivu in range(1, MAKS_SIVUJA + 1):
         url = f"{PERUS_URL}/{kaupunki}" + (f"/sivu/{sivu}" if sivu > 1 else "")
@@ -217,9 +240,11 @@ def hae_kaupunki(kaupunki: str) -> list[dict]:
             if not kortit or any(k["url"] not in nahdyt_linkit for k in kortit):
                 break
             print(f"  HUOM: {kaupunki} sivu {sivu} toisti jo haetut keikat"
-                  + (f", uusi yritys {tauko} s päästä" if tauko else ", keikkoja voi puuttua"))
+                  + (f", uusi yritys {tauko} s päästä" if tauko else ""))
             if tauko:
                 time.sleep(tauko)
+            else:
+                ehea = False
         nahdyt_linkit.update(k["url"] for k in kortit)
         if not kortit:
             break
@@ -243,7 +268,7 @@ def hae_kaupunki(kaupunki: str) -> list[dict]:
             tulos.append(muunna(keikka, lisa) | {"hakukaupunki": kaupunki})
         time.sleep(TAUKO_SEKUNTIA)
     print(f"  {kaupunki}: {sivu - 1} sivua, {len(tulos)} keikkaa")
-    return tulos
+    return tulos, ehea
 
 
 # ---------------------------------------------------------------------------
@@ -289,8 +314,10 @@ def _vastaava_linkki(k: dict, ehdokkaat: list[tuple[str, dict]]) -> str | None:
     return paras if paras_suhde >= 0.85 else None
 
 
-def paivita_muisti(keikat: list[dict], tanaan: date) -> None:
+def paivita_muisti(keikat: list[dict], tanaan: date, rajatut: set[str] = frozenset()) -> None:
     """Lisää jokaiseen keikkaan kentän 'nahty' (ensimmäinen havaintopäivä).
+
+    Rajattujen keikkojen osoitteet (rajatut) poistetaan muistista.
 
     Ensimmäisellä ajokerralla kaikki keikat merkitään 'alkuperäisiksi', jotta
     niitä ei näytetä uusina julkistuksina.
@@ -313,6 +340,8 @@ def paivita_muisti(keikat: list[dict], tanaan: date) -> None:
     """
     ensimmainen_ajo = not MUISTI.exists()
     muisti = {} if ensimmainen_ajo else json.loads(MUISTI.read_text(encoding="utf-8"))
+
+    muisti = {l: t for l, t in muisti.items() if l not in rajatut}
 
     # Venuet, jotka on nähty aiemmin: muistiin tallennetut sekä tämän haun
     # keikat, jotka olivat jo muistissa.
@@ -683,8 +712,7 @@ def main():
         kaikki.extend(hae_kaupunki(kaupunki))
     kaikki = [k for k in {k["linkki"]: k for k in kaikki}.values() if k["paiva"] >= tanaan]
 
-    paivita_muisti(kaikki, tanaan)
-
+    # Rajatut pois heti: niitä ei lasketa, seurata eikä tallenneta muistiin.
     rajaukset = lue_rajaukset()
     pidetyt, syyt = [], {}
     for k in kaikki:
@@ -693,6 +721,8 @@ def main():
             syyt[syy] = syyt.get(syy, 0) + 1
         else:
             pidetyt.append(k)
+    pidetyt_linkit = {k["linkki"] for k in pidetyt}
+    paivita_muisti(pidetyt, tanaan, {k["linkki"] for k in kaikki} - pidetyt_linkit)
 
     rivit = yhdista_perakkaiset(pidetyt)
 
@@ -708,7 +738,7 @@ def main():
     kirjoita_html(uudet, lista, rajaukset, tanaan, loppu)
     kirjoita_csv(uudet, lista, rajaukset)
 
-    print(f"\nKaikkiaan {len(kaikki)} tulevaa keikkaa, rajattu pois {len(kaikki) - len(pidetyt)}:")
+    print(f"\nTulevia keikkoja rajausten jälkeen {len(pidetyt)}. Rajattu pois {len(kaikki) - len(pidetyt)}:")
     for syy, maara in sorted(syyt.items(), key=lambda x: -x[1]):
         print(f"  {syy}: {maara}")
     print(f"Uusia julkistuksia seuraavalle {PAIVIA_ETEENPAIN} päivälle: {len(uudet)}")

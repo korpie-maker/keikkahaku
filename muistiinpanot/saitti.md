@@ -293,7 +293,7 @@ Seurataan tätä istunnosta toiseen. Tila: ✅ tehty, 🔶 kesken, ⬜ tekemätt
 | 11 | Uutiskirjeen kokoaminen (`/uutiskirje`) | ei | ⬜ ensimmäinen kirje käsin |
 | 12 | Someversio kortista | ei | 🔶 Instagram-teksti nostokortissa 22.12., käyttäjä ei ole vielä arvioinut |
 | 13 | Kuvat ja visuaalinen ilme (logo, värit) | osittain | 🔶 ohje v1.1 (`visuaalinen-ohje.md`) ja prototyyppi 2 24.12., ei lukittu; vapaat kuvat puuttuvat osalta nostoja |
-| 14 | Sisältövaranto: 10–20 julkaisukelpoista korttia | kyllä | 🔶 9 uutta nostoa luonnoksina 24.12. (Saimaa ja Huora hyllyllä), 3 vanhaa kalibrointiaineistoa sekä Øyan ja Lost Villagen sivut (näkökulmat puuttuvat, Lost Villagesta myös kuva) |
+| 14 | Sisältövaranto: 10–20 julkaisukelpoista korttia | kyllä | 🔶 9 keikka- ja 11 festarinostoa luonnoksina 29.12. (Saimaa ja Huora hyllyllä), 3 vanhaa kalibrointiaineistoa sekä Øyan ja Lost Villagen sivut (näkökulmat puuttuvat, Lost Villagesta myös kuva) |
 
 **C. Ennen julkaisua**
 

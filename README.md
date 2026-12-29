@@ -22,7 +22,7 @@ Haku käy läpi kaikki tulevat keikat (n. 60 sivua, noin puolitoista minuuttia).
   - Merkinnät: `UUSI`, `LOPPUUNMYYTY`, genre
 - **`keikat.csv`**: sama taulukkona (aukeaa Excelissä)
 - **`data/nahdyt.json`**: skriptin muisti siitä, milloin kukin keikka nähtiin
-  ensimmäisen kerran. Menneet keikat poistuvat siitä automaattisesti.
+  ensimmäisen kerran. Menneet ja rajatut keikat poistuvat siitä automaattisesti.
 
 Saman esityksen peräkkäiset näytökset samassa kaupungissa yhdistetään yhdeksi
 riviksi, ja jokainen näytös sekä sen loppuunmyynti näkyy erikseen.
