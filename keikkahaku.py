@@ -40,6 +40,7 @@ HTML_TIEDOSTO = KANSIO / "lista.html"
 CSV_TIEDOSTO = KANSIO / "keikat.csv"
 
 TAUKO_SEKUNTIA = 1.0           # tauko sivuhakujen välissä (ei kuormiteta sivustoa)
+UUSINTATAUOT = [300, 600]      # tauot (s) ennen kaupungin uutta läpikäyntiä, jos sivuja jäi väliin
 MAKS_SIVUJA = 100              # turvaraja, ettei haku jää ikuiseen silmukkaan
 PERUS_URL = "https://www.keikkalista.fi"
 USER_AGENT = "Mozilla/5.0 (keikkahaku)"
@@ -203,8 +204,30 @@ def keikkakortit(html: str) -> list[dict]:
 
 
 def hae_kaupunki(kaupunki: str) -> list[dict]:
-    """Hakee kaupungin kaikki tulevat keikat sivu kerrallaan."""
-    tulos = []
+    """Hakee kaupungin kaikki tulevat keikat.
+
+    Lähteen sivut ovat välimuistissa tunteja, kukin eri-ikäisenä. Vuorokauden
+    vaihduttua osa on vielä eilisen sivujaolla, jolloin yksi sivu toistuu ja
+    toinen jää väliin (28.12.2026: Helsinki 1.-2.1. ja 9.-11.1.). Silloin
+    kaupunki käydään myöhemmin uudelleen läpi ja tulokset yhdistetään.
+    """
+    keikat, ehea = _kay_sivut(kaupunki)
+    for tauko in UUSINTATAUOT:
+        if ehea:
+            break
+        print(f"  {kaupunki}: sivuja jäi väliin, uusi läpikäynti {tauko} s päästä")
+        time.sleep(tauko)
+        uudet, ehea = _kay_sivut(kaupunki)
+        keikat = list({k["linkki"]: k for k in keikat + uudet}.values())
+    if not ehea:
+        print(f"  VAROITUS: {kaupunki}: keikkoja voi puuttua")
+    return keikat
+
+
+def _kay_sivut(kaupunki: str) -> tuple[list[dict], bool]:
+    """Käy kaupungin sivut kerran läpi. Palauttaa keikat ja tiedon, saatiinko
+    jokaiselta sivulta uusia keikkoja (False = jokin sivu vain toisti)."""
+    tulos, ehea = [], True
     nahdyt_linkit: set[str] = set()
     for sivu in range(1, MAKS_SIVUJA + 1):
         url = f"{PERUS_URL}/{kaupunki}" + (f"/sivu/{sivu}" if sivu > 1 else "")
@@ -217,9 +240,11 @@ def hae_kaupunki(kaupunki: str) -> list[dict]:
             if not kortit or any(k["url"] not in nahdyt_linkit for k in kortit):
                 break
             print(f"  HUOM: {kaupunki} sivu {sivu} toisti jo haetut keikat"
-                  + (f", uusi yritys {tauko} s päästä" if tauko else ", keikkoja voi puuttua"))
+                  + (f", uusi yritys {tauko} s päästä" if tauko else ""))
             if tauko:
                 time.sleep(tauko)
+            else:
+                ehea = False
         nahdyt_linkit.update(k["url"] for k in kortit)
         if not kortit:
             break
@@ -243,7 +268,7 @@ def hae_kaupunki(kaupunki: str) -> list[dict]:
             tulos.append(muunna(keikka, lisa) | {"hakukaupunki": kaupunki})
         time.sleep(TAUKO_SEKUNTIA)
     print(f"  {kaupunki}: {sivu - 1} sivua, {len(tulos)} keikkaa")
-    return tulos
+    return tulos, ehea
 
 
 # ---------------------------------------------------------------------------
