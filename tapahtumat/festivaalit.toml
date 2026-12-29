@@ -49,3 +49,622 @@ tila = "loppuunmyyty"
 tarkistettu = 2026-12-22
 julkaisutila = "luonnos"
 ikaraja = "K18"
+
+# --- Suomen festivaalit 2027: päivät ja lipputilanne festivaalien omilta sivuilta 29.12.2026 ---
+
+[[tapahtuma]]
+tunnus = "battre-folk-2027"
+nimi = "Bättre Folk i Fjällen"
+tyyppi = "kotimaan-festari"
+alkaa = 2027-01-29
+paattyy = 2027-01-31
+paikka = "Pyhätunturi"
+kaupunki = "Pelkosenniemi"
+maa = "Suomi"
+linkki = "https://www.battrefolk.fi/"
+tila = "julkistettu"
+tarkistettu = 2026-12-29
+julkaisutila = "luonnos"
+
+[[tapahtuma]]
+tunnus = "turku-jazz-festival-2027"
+nimi = "Turku Jazz Festival"
+tyyppi = "kotimaan-festari"
+alkaa = 2027-03-05
+paattyy = 2027-03-14
+paikka = "Useita paikkoja"
+kaupunki = "Turku"
+maa = "Suomi"
+linkki = "https://www.turkujazz.fi"
+tila = "myynnissä"
+tarkistettu = 2026-12-29
+julkaisutila = "luonnos"
+
+[[tapahtuma]]
+tunnus = "april-jazz-2027"
+nimi = "April Jazz"
+tyyppi = "kotimaan-festari"
+alkaa = 2027-04-16
+paattyy = 2027-04-24
+paikka = "Tapiolasali, Korjaamo ja muita"
+kaupunki = "Espoo ja Helsinki"
+maa = "Suomi"
+linkki = "https://apriljazz.fi"
+tila = "myynnissä"
+tarkistettu = 2026-12-29
+julkaisutila = "luonnos"
+
+[[tapahtuma]]
+tunnus = "maailma-kylassa-2027"
+nimi = "Maailma kylässä"
+tyyppi = "kotimaan-festari"
+alkaa = 2027-05-29
+paattyy = 2027-05-30
+paikka = "Suvilahti"
+kaupunki = "Helsinki"
+maa = "Suomi"
+linkki = "https://maailmakylassa.fi"
+tila = "vapaa pääsy"
+tarkistettu = 2026-12-29
+julkaisutila = "luonnos"
+
+[[tapahtuma]]
+tunnus = "rauma-blues-2027"
+nimi = "Rauma Blues"
+tyyppi = "kotimaan-festari"
+alkaa = 2027-06-10
+paattyy = 2027-06-12
+paikka = "Kivikylän Areena ja klubit"
+kaupunki = "Rauma"
+maa = "Suomi"
+linkki = "https://raumablues.fi"
+tila = "myynnissä"
+tarkistettu = 2026-12-29
+julkaisutila = "luonnos"
+hinta = "pääkonsertti 59 € vuodenvaihteesta (31.12. asti 49 €)"
+ikaraja = "K18 (pääkonsertti)"
+
+[[tapahtuma]]
+tunnus = "teurastamo-festivaali-2027"
+nimi = "Teurastamo Festivaali"
+tyyppi = "kotimaan-festari"
+alkaa = 2027-06-12
+paikka = "Teurastamo"
+kaupunki = "Helsinki"
+maa = "Suomi"
+linkki = "https://teurastamofestivaali.fi"
+tila = "myynnissä"
+tarkistettu = 2026-12-29
+julkaisutila = "luonnos"
+hinta = "79,90 €"
+ikaraja = "K18"
+
+[[tapahtuma]]
+tunnus = "kesarauha-2027"
+nimi = "Kesärauha"
+tyyppi = "kotimaan-festari"
+alkaa = 2027-06-18
+paattyy = 2027-06-20
+paikka = "Linnanpuisto"
+kaupunki = "Turku"
+maa = "Suomi"
+linkki = "https://www.kesarauha.fi/"
+tila = "myynnissä"
+tarkistettu = 2026-12-29
+julkaisutila = "luonnos"
+hinta = "3 päivää 159 € (hinnat nousevat 31.12.)"
+
+[[tapahtuma]]
+tunnus = "nummirock-2027"
+nimi = "Nummirock"
+tyyppi = "kotimaan-festari"
+alkaa = 2027-06-23
+paattyy = 2027-06-26
+paikka = "Nummijärvi"
+kaupunki = "Kauhajoki"
+maa = "Suomi"
+linkki = "https://nummirock.fi/"
+tila = "myynnissä"
+tarkistettu = 2026-12-29
+julkaisutila = "luonnos"
+
+[[tapahtuma]]
+tunnus = "solstice-2027"
+nimi = "Solstice Festival"
+tyyppi = "kotimaan-festari"
+alkaa = 2027-06-24
+paattyy = 2027-06-26
+paikka = "Ruka"
+kaupunki = "Kuusamo"
+maa = "Suomi"
+linkki = "https://solsticefestival.fi/"
+tila = "julkistettu"
+tarkistettu = 2026-12-29
+julkaisutila = "luonnos"
+
+[[tapahtuma]]
+tunnus = "provinssi-2027"
+nimi = "Provinssi"
+tyyppi = "kotimaan-festari"
+alkaa = 2027-07-01
+paattyy = 2027-07-03
+paikka = "Törnävänsaari"
+kaupunki = "Seinäjoki"
+maa = "Suomi"
+linkki = "https://www.provinssi.fi/"
+tila = "myynnissä"
+tarkistettu = 2026-12-29
+julkaisutila = "luonnos"
+
+[[tapahtuma]]
+tunnus = "ilovaari-2027"
+nimi = "Ilovaari"
+tyyppi = "kotimaan-festari"
+alkaa = 2027-07-02
+paattyy = 2027-07-03
+paikka = "Ilosaari"
+kaupunki = "Joensuu"
+maa = "Suomi"
+linkki = "https://ilovaari.fi"
+tila = "myynnissä"
+tarkistettu = 2026-12-29
+julkaisutila = "luonnos"
+hinta = "2 päivää 110 €"
+ikaraja = "K18"
+
+[[tapahtuma]]
+tunnus = "tuska-2027"
+nimi = "Tuska"
+tyyppi = "kotimaan-festari"
+alkaa = 2027-07-02
+paattyy = 2027-07-04
+paikka = "Suvilahti"
+kaupunki = "Helsinki"
+maa = "Suomi"
+linkki = "https://tuska.fi/"
+tila = "myynnissä"
+tarkistettu = 2026-12-29
+julkaisutila = "luonnos"
+
+[[tapahtuma]]
+tunnus = "kihaus-folk-2027"
+nimi = "Kihaus Folk"
+tyyppi = "kotimaan-festari"
+alkaa = 2027-07-08
+paattyy = 2027-07-11
+paikka = "Useita paikkoja"
+kaupunki = "Rääkkylä"
+maa = "Suomi"
+linkki = "https://www.kihaus.fi"
+tila = "myynnissä"
+tarkistettu = 2026-12-29
+julkaisutila = "luonnos"
+
+[[tapahtuma]]
+tunnus = "kosmos-festival-2027"
+nimi = "Kosmos Festival"
+tyyppi = "kotimaan-festari"
+alkaa = 2027-07-08
+paattyy = 2027-07-11
+paikka = "Närhilä, Ristiina"
+kaupunki = "Mikkeli"
+maa = "Suomi"
+linkki = "https://kosmosfestival.fi"
+tila = "julkistettu"
+tarkistettu = 2026-12-29
+julkaisutila = "luonnos"
+hinta = "4 päivää 210 €, liput arvotaan"
+
+[[tapahtuma]]
+tunnus = "ruisrock-2027"
+nimi = "Ruisrock"
+tyyppi = "kotimaan-festari"
+alkaa = 2027-07-09
+paattyy = 2027-07-11
+paikka = "Ruissalo"
+kaupunki = "Turku"
+maa = "Suomi"
+linkki = "https://ruisrock.fi/"
+tila = "myynnissä"
+tarkistettu = 2026-12-29
+julkaisutila = "luonnos"
+hinta = "3 päivää 219 € vuodenvaihteesta (31.12. asti 199 €)"
+
+[[tapahtuma]]
+tunnus = "baltic-jazz-2027"
+nimi = "Baltic Jazz"
+tyyppi = "kotimaan-festari"
+alkaa = 2027-07-09
+paattyy = 2027-07-11
+paikka = "Taalintehdas"
+kaupunki = "Kemiönsaari"
+maa = "Suomi"
+linkki = "https://balticjazz.fi"
+tila = "julkistettu"
+tarkistettu = 2026-12-29
+julkaisutila = "luonnos"
+
+[[tapahtuma]]
+tunnus = "battre-folk-hailuoto-2027"
+nimi = "Bättre Folk"
+tyyppi = "kotimaan-festari"
+alkaa = 2027-07-09
+paattyy = 2027-07-10
+paikka = "Marjaniemi"
+kaupunki = "Hailuoto"
+maa = "Suomi"
+linkki = "https://www.battrefolk.fi/ohjelma/"
+tila = "myynnissä"
+tarkistettu = 2026-12-29
+julkaisutila = "luonnos"
+ikaraja = "K18"
+
+[[tapahtuma]]
+tunnus = "puistoblues-2027"
+nimi = "Puistoblues"
+tyyppi = "kotimaan-festari"
+alkaa = 2027-07-10
+paikka = "Vanhankylänniemi"
+kaupunki = "Järvenpää"
+maa = "Suomi"
+linkki = "https://puistoblues.fi"
+tila = "myynnissä"
+tarkistettu = 2026-12-29
+julkaisutila = "luonnos"
+
+[[tapahtuma]]
+tunnus = "aitoon-kirkastusjuhlat-2027"
+nimi = "Aitoon Kirkastusjuhlat"
+tyyppi = "kotimaan-festari"
+alkaa = 2027-07-10
+paattyy = 2027-07-12
+paikka = "Aitoo"
+kaupunki = "Pälkäne"
+maa = "Suomi"
+linkki = "https://www.kirkkarit.com"
+tila = "myynnissä"
+tarkistettu = 2026-12-29
+julkaisutila = "luonnos"
+
+[[tapahtuma]]
+tunnus = "kaustinen-2027"
+nimi = "Kaustisen kansanmusiikkijuhlat"
+tyyppi = "kotimaan-festari"
+alkaa = 2027-07-12
+paattyy = 2027-07-18
+paikka = "Useita paikkoja"
+kaupunki = "Kaustinen"
+maa = "Suomi"
+linkki = "https://kaustinen.net/"
+tila = "myynnissä"
+tarkistettu = 2026-12-29
+julkaisutila = "luonnos"
+
+[[tapahtuma]]
+tunnus = "pori-jazz-2027"
+nimi = "Pori Jazz"
+tyyppi = "kotimaan-festari"
+alkaa = 2027-07-15
+paattyy = 2027-07-17
+paikka = "Kirjurinluoto"
+kaupunki = "Pori"
+maa = "Suomi"
+linkki = "https://porijazz.fi/"
+tila = "myynnissä"
+tarkistettu = 2026-12-29
+julkaisutila = "luonnos"
+hinta = "päivälippu alkaen 117 €"
+
+[[tapahtuma]]
+tunnus = "ilosaarirock-2027"
+nimi = "Ilosaarirock"
+tyyppi = "kotimaan-festari"
+alkaa = 2027-07-16
+paattyy = 2027-07-18
+paikka = "Laulurinne"
+kaupunki = "Joensuu"
+maa = "Suomi"
+linkki = "https://ilosaarirock.fi/"
+tila = "myynnissä"
+tarkistettu = 2026-12-29
+julkaisutila = "luonnos"
+
+[[tapahtuma]]
+tunnus = "we-jazz-odysseus-2027"
+nimi = "Odysseus Festival (We Jazz)"
+tyyppi = "kotimaan-festari"
+alkaa = 2027-07-16
+paattyy = 2027-07-17
+paikka = "Korjaamo"
+kaupunki = "Helsinki"
+maa = "Suomi"
+linkki = "https://wejazz.fi/"
+tila = "julkistettu"
+tarkistettu = 2026-12-29
+julkaisutila = "luonnos"
+
+[[tapahtuma]]
+tunnus = "tammerfest-2027"
+nimi = "Tammerfest"
+tyyppi = "kotimaan-festari"
+alkaa = 2027-07-22
+paattyy = 2027-07-24
+paikka = "Ratinanniemi"
+kaupunki = "Tampere"
+maa = "Suomi"
+linkki = "https://tammerfest.fi/"
+tila = "myynnissä"
+tarkistettu = 2026-12-29
+julkaisutila = "luonnos"
+
+[[tapahtuma]]
+tunnus = "john-smith-rock-festival-2027"
+nimi = "John Smith Rock Festival"
+tyyppi = "kotimaan-festari"
+alkaa = 2027-07-22
+paattyy = 2027-07-24
+paikka = "Peurunka"
+kaupunki = "Laukaa"
+maa = "Suomi"
+linkki = "https://johnsmith.fi"
+tila = "myynnissä"
+tarkistettu = 2026-12-29
+julkaisutila = "luonnos"
+
+[[tapahtuma]]
+tunnus = "mellakka-festival-2027"
+nimi = "Mellakka Festival"
+tyyppi = "kotimaan-festari"
+alkaa = 2027-07-23
+paattyy = 2027-07-24
+paikka = "Linnanpuisto"
+kaupunki = "Hämeenlinna"
+maa = "Suomi"
+linkki = "https://mellakkafestival.fi"
+tila = "myynnissä"
+tarkistettu = 2026-12-29
+julkaisutila = "luonnos"
+hinta = "2 päivää 94,90 €"
+
+[[tapahtuma]]
+tunnus = "turku-sea-jazz-2027"
+nimi = "Turku Sea Jazz"
+tyyppi = "kotimaan-festari"
+alkaa = 2027-07-28
+paattyy = 2027-07-31
+paikka = "Useita paikkoja"
+kaupunki = "Turku"
+maa = "Suomi"
+linkki = "https://turkuseajazz.fi"
+tila = "julkistettu"
+tarkistettu = 2026-12-29
+julkaisutila = "luonnos"
+
+[[tapahtuma]]
+tunnus = "kuopiorock-2027"
+nimi = "Kuopiorock"
+tyyppi = "kotimaan-festari"
+alkaa = 2027-07-29
+paattyy = 2027-07-31
+paikka = "Kuopio"
+kaupunki = "Kuopio"
+maa = "Suomi"
+linkki = "https://kuopiorock.fi/"
+tila = "myynnissä"
+tarkistettu = 2026-12-29
+julkaisutila = "luonnos"
+
+[[tapahtuma]]
+tunnus = "qstock-2027"
+nimi = "Qstock"
+tyyppi = "kotimaan-festari"
+alkaa = 2027-07-30
+paattyy = 2027-07-31
+paikka = "Kuusisaari ja Raatti"
+kaupunki = "Oulu"
+maa = "Suomi"
+linkki = "https://qstock.fi/"
+tila = "myynnissä"
+tarkistettu = 2026-12-29
+julkaisutila = "luonnos"
+
+[[tapahtuma]]
+tunnus = "kaaos-festival-2027"
+nimi = "Kaaos Festival"
+tyyppi = "kotimaan-festari"
+alkaa = 2027-07-30
+paattyy = 2027-07-31
+paikka = "Vaskiluoto"
+kaupunki = "Vaasa"
+maa = "Suomi"
+linkki = "https://kaaosfestival.fi"
+tila = "julkistettu"
+tarkistettu = 2026-12-29
+julkaisutila = "luonnos"
+ikaraja = "K18"
+
+[[tapahtuma]]
+tunnus = "kaivopuisto-blues-2027"
+nimi = "Kaivopuisto Blues"
+tyyppi = "kotimaan-festari"
+alkaa = 2027-07-30
+paattyy = 2027-07-31
+paikka = "Kaivopuisto"
+kaupunki = "Helsinki"
+maa = "Suomi"
+linkki = "https://www.kaivopuistoblues.fi"
+tila = "myynnissä"
+tarkistettu = 2026-12-29
+julkaisutila = "luonnos"
+
+[[tapahtuma]]
+tunnus = "puntala-rock-2027"
+nimi = "Puntala-rock"
+tyyppi = "kotimaan-festari"
+alkaa = 2027-07-30
+paattyy = 2027-07-31
+paikka = "Lempäälä"
+kaupunki = "Lempäälä"
+maa = "Suomi"
+linkki = "https://www.puntala-rock.net"
+tila = "julkistettu"
+tarkistettu = 2026-12-29
+julkaisutila = "luonnos"
+
+[[tapahtuma]]
+tunnus = "hellsinki-metal-2027"
+nimi = "Hellsinki Metal Festival"
+tyyppi = "kotimaan-festari"
+alkaa = 2027-08-06
+paattyy = 2027-08-07
+paikka = "Helsingin jäähallin alue"
+kaupunki = "Helsinki"
+maa = "Suomi"
+linkki = "https://hellsinkimetalfestival.fi/"
+tila = "myynnissä"
+tarkistettu = 2026-12-29
+julkaisutila = "luonnos"
+
+[[tapahtuma]]
+tunnus = "villatehtaan-viikonloppu-2027"
+nimi = "Villatehtaan Viikonloppu"
+tyyppi = "kotimaan-festari"
+alkaa = 2027-08-13
+paattyy = 2027-08-14
+paikka = "Villatehdas"
+kaupunki = "Hyvinkää"
+maa = "Suomi"
+linkki = "https://villatehtaanviikonloppu.fi"
+tila = "myynnissä"
+tarkistettu = 2026-12-29
+julkaisutila = "luonnos"
+ikaraja = "K18"
+
+[[tapahtuma]]
+tunnus = "helsingin-juhlaviikot-2027"
+nimi = "Helsingin Juhlaviikot"
+tyyppi = "kotimaan-festari"
+alkaa = 2027-08-19
+paattyy = 2027-09-03
+paikka = "Useita paikkoja"
+kaupunki = "Helsinki"
+maa = "Suomi"
+linkki = "https://helsinkifestival.fi"
+tila = "myynnissä"
+tarkistettu = 2026-12-29
+julkaisutila = "luonnos"
+
+[[tapahtuma]]
+tunnus = "festivaali-2027"
+nimi = "Festivaali"
+tyyppi = "kotimaan-festari"
+alkaa = 2027-08-20
+paattyy = 2027-08-21
+paikka = "Pyynikki"
+kaupunki = "Tampere"
+maa = "Suomi"
+linkki = "https://festivaalifestivaali.fi/"
+tila = "myynnissä"
+tarkistettu = 2026-12-29
+julkaisutila = "luonnos"
+
+[[tapahtuma]]
+tunnus = "blockfest-2027"
+nimi = "Blockfest"
+tyyppi = "kotimaan-festari"
+alkaa = 2027-08-20
+paattyy = 2027-08-21
+paikka = "Ratinan stadion ja Ratinanniemi"
+kaupunki = "Tampere"
+maa = "Suomi"
+linkki = "https://www.blockfest.fi/"
+tila = "julkistettu"
+tarkistettu = 2026-12-29
+julkaisutila = "luonnos"
+
+[[tapahtuma]]
+tunnus = "weekend-festival-2027"
+nimi = "Weekend Festival"
+tyyppi = "kotimaan-festari"
+alkaa = 2027-08-20
+paattyy = 2027-08-21
+paikka = "Paikka ilmoittamatta"
+kaupunki = "Pääkaupunkiseutu"
+maa = "Suomi"
+linkki = "https://www.wknd.fi"
+tila = "myynnissä"
+tarkistettu = 2026-12-29
+julkaisutila = "luonnos"
+hinta = "alkaen 89 €"
+
+[[tapahtuma]]
+tunnus = "koiteli-elaa-2027"
+nimi = "Koiteli elää"
+tyyppi = "kotimaan-festari"
+alkaa = 2027-08-27
+paattyy = 2027-08-28
+paikka = "Koiteli, Kiiminki"
+kaupunki = "Oulu"
+maa = "Suomi"
+linkki = "https://koitelielaa.fi/"
+tila = "myynnissä"
+tarkistettu = 2026-12-29
+julkaisutila = "luonnos"
+hinta = "2 päivää 119 €"
+
+[[tapahtuma]]
+tunnus = "glow-festival-2027"
+nimi = "Glow Festival"
+tyyppi = "kotimaan-festari"
+alkaa = 2027-08-27
+paattyy = 2027-08-28
+paikka = "Nokia Arena"
+kaupunki = "Tampere"
+maa = "Suomi"
+linkki = "https://glowfestival.fi"
+tila = "myynnissä"
+tarkistettu = 2026-12-29
+julkaisutila = "luonnos"
+
+[[tapahtuma]]
+tunnus = "lost-in-music-2027"
+nimi = "Lost in Music"
+tyyppi = "kotimaan-festari"
+alkaa = 2027-10-07
+paattyy = 2027-10-08
+paikka = "Useita paikkoja"
+kaupunki = "Tampere"
+maa = "Suomi"
+linkki = "https://lostinmusic.fi/fi/"
+tila = "julkistettu"
+tarkistettu = 2026-12-29
+julkaisutila = "luonnos"
+
+[[tapahtuma]]
+tunnus = "tampere-jazz-happening-2027"
+nimi = "Tampere Jazz Happening"
+tyyppi = "kotimaan-festari"
+alkaa = 2027-11-04
+paattyy = 2027-11-07
+paikka = "Tampere"
+kaupunki = "Tampere"
+maa = "Suomi"
+linkki = "https://www.tamperejazz.fi/"
+tila = "julkistettu"
+tarkistettu = 2026-12-29
+julkaisutila = "luonnos"
+
+[[tapahtuma]]
+tunnus = "unholy-winter-fest-2027"
+nimi = "Unholy Winter Fest"
+tyyppi = "kotimaan-festari"
+alkaa = 2027-11-27
+paikka = "Joensuu Areena"
+kaupunki = "Joensuu"
+maa = "Suomi"
+linkki = "https://unholywinterfest.fi"
+tila = "myynnissä"
+tarkistettu = 2026-12-29
+julkaisutila = "luonnos"
+hinta = "39 € 6.1. asti"
+ikaraja = "K18"
