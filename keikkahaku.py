@@ -26,6 +26,7 @@ KAUPUNGIT = ["helsinki", "tampere", "turku",          # alkuperäiset (10.12.202
              "espoo", "vantaa", "jyvaskyla", "kuopio",  # lisätty 21.12.2026
              "lahti", "joensuu", "pori"]
 SUURI_ERA_OSUUS = 0.12         # yhden ajon uudet yli tämän osuuden muistista = lähde laajeni
+SUURI_ERA_LISA_PV = 0.02       # raja nousee näin paljon jokaista lisäpäivää kohti, kun edellisistä uusista on aikaa
 KAUPUNKI_TASAUS_PV = 7         # uuden kaupungin keikat eivät ole julkistuksia näin monena päivänä
                                # ensimmäisestä hausta (lähteen määrät vaihtelevat ajosta toiseen)
 PAIVIA_ETEENPAIN = 14          # kuinka monen päivän keikat näytetään listassa
@@ -36,6 +37,7 @@ KANSIO = Path(__file__).parent
 RAJAUSTIEDOSTO = KANSIO / "rajaukset.toml"
 MUISTI = KANSIO / "data" / "nahdyt.json"
 KAUPUNKIMUISTI = KANSIO / "data" / "kaupungit.json"
+UUSIEN_PAIVA = KANSIO / "data" / "uusien_paiva.txt"   # milloin haku viimeksi löysi uusia keikkoja
 HTML_TIEDOSTO = KANSIO / "lista.html"
 CSV_TIEDOSTO = KANSIO / "keikat.csv"
 
@@ -383,7 +385,15 @@ def paivita_muisti(keikat: list[dict], tanaan: date, rajatut: set[str] = frozens
     # muuttunut (19.12.2026: 430 "uutta" kerralla). Niitä ei merkitä julkistuksiksi.
     ehdokkaat = [k for k in uudet if k["hakukaupunki"] not in uudet_kaupungit
                  and venueavain(k["venue"]) not in uudet_lahteet]
-    lahde_laajeni = bool(muisti) and len(ehdokkaat) > SUURI_ERA_OSUUS * len(muisti)
+    # Raja nousee tauon mukana: 31.12.2026 jouluviikon 304 uutta tulivat kerralla,
+    # koska lähde ei ollut päivittynyt viikkoon.
+    tauko = ((tanaan - date.fromisoformat(UUSIEN_PAIVA.read_text().strip())).days
+             if UUSIEN_PAIVA.exists() else 1)
+    raja = SUURI_ERA_OSUUS + SUURI_ERA_LISA_PV * max(0, tauko - 1)
+    lahde_laajeni = bool(muisti) and len(ehdokkaat) > raja * len(muisti)
+    if ehdokkaat:
+        UUSIEN_PAIVA.parent.mkdir(exist_ok=True)
+        UUSIEN_PAIVA.write_text(tanaan.isoformat() + "\n")
     if lahde_laajeni:
         print(f"  Poikkeuksellisen paljon uusia keikkoja ({len(ehdokkaat)}): "
               "lähde laajeni, ei merkitty julkistuksiksi.")
