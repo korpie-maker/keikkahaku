@@ -1,115 +1,231 @@
-# Ensimmäinen julkaisu: suunnitelma (ehdotus 29.12.2026)
+# Ensimmäinen julkaisu: päiväkohtainen suunnitelma
 
-**Tavoite**
-- **Ma 11.1.2027**: ensimmäinen julkaisu Instagramissa
-- **To 14.1.2027**: toinen julkaisu ja ensimmäinen uutiskirje
+Päivitetty 31.12.2026. **Ehdotus, ei vielä lukittu.**
 
-Tila: ⬜ tekemättä, 🔶 kesken, ✅ tehty. Kohdat, joissa lukee *ehdotus*, odottavat
-käyttäjän hyväksyntää.
+- **Ma 11.1.2027**: Instagram avataan (esittely + nostot)
+- **To 14.1.2027**: ensimmäinen uutiskirje ja toinen nostojulkaisu
 
-## Mitä julkaistaan (ehdotus)
+Tila: ⬜ tekemättä, 🔶 kesken, ✅ tehty. **(P)** = pakollinen, muuten julkaisupäivä
+ei pidä. Muut kohdat voi siirtää.
 
-**Ei lukittu** (käyttäjä 29.12.): nostot vaihtuvat, ja kaikki nostokortit ovat
-luonnoksia. Somejulkaisussa on **2–3 nostoa**, esim. 1–2 keikkaa ja 1 festari.
-Valinta lyödään lukkoon ti 5.1.
+## Tilanne osa-alueittain 31.12.
 
-| Päivä | Kanava | Sisältö |
+| Osa-alue | Valmiina | Puuttuu |
 |---|---|---|
-| Ma 11.1. | Instagram | Keitä olemme + 2–3 nostoa: esim. Jimi Tenor Band (la 16.1.), toinen keikka ja 1 festari + kehotus tilata uutiskirje |
-| To 14.1. | Uutiskirje 1 | Johdanto, 4 keikkanostoa, 1–2 festaria, Keikkatutka 10–15 riviä, uutta tutkalla |
-| To 14.1. | Instagram | 2–3 nostoa: esim. Tuomo (pe 22.1.), toinen keikka ja 1 festari + "ensimmäinen kirje on ulkona" |
+| Keikkahaku | Haku toimii, uutuuslista korjattu työhaarassa | Korjaus päähaaraan |
+| Keikat | 9 keikkanostoa luonnoksina, 25 Helsingin tutkariviä | Viimeistely, Tampere ja Turku |
+| Suomen festarit | 44 festivaalia tutkalla, 11 nostoa luonnoksina | Käyttäjän kommentit |
+| Euroopan opas | Øya ja Lost Village luonnoksina | Näkökulmat, kolmas festivaali, Lost Villagen kuva |
+| Saitti | Prototyyppi, domain tilattu Zonerilta | Kommentit, oma julkinen repo, DNS |
+| Uutiskirje | beehiiv-tili | Asetukset, pohja, sisältö, testikirje |
+| Instagram | Tunnus varattu | Profiili, julkaisupohjat, julkaisut |
+| Lakiasiat | keikkalista.fi:n ehdot luettu | Tietosuojaseloste, sisäinen lista yksityiseksi |
 
-**Uutiskirjeen nostot**: Jimi Tenor Band 16.1., Tuomo 22.1., Vesala & UMO 26.1.,
-Young Gun Silver Fox 2.2. Varalla Slomosa 9.2., jos Vesalan rajoitettu
-lippuerä on myyty.
+## Päivä päivältä
 
-**Keikkatutka (15.1.–6.2.)**: 11 valmiiksi tarkistettua Helsingin riviä. Lisäksi
-tarkistetaan Tampere ja Turku: Tinyhawk & Bizzarro 28.1., Oona Airola & Jiri
-Kuronen 29.1., Sin Cos Tan 29.1. (Turku), Waltari 4.2. Rony Rex 23.1. ja 6.2.
-pysyvät piilossa.
+### To 31.12.: suunnitelma
 
-## Pakollinen ja valinnainen
-
-**Pakollinen** (ilman näitä päivät eivät pidä):
-1. Uutiskirjepalvelu toimii ja tilaussivu on auki **ennen 11.1.**
-2. Tietosuojaseloste, tilauksen vahvistus ja peruminen
-3. Kahden julkaisun kuvat ja tekstit, neljän noston lopulliset tekstit
-4. Kirjeen johdanto (käyttäjä kirjoittaa)
-5. Saitin pohjasisältö (alla), jotta tilaaja löytää heti luettavaa
-
-**Tarkistuspiste to 7.1.**: jos saitti ei ole hyväksytty, avataan pelkkä
-tilaussivu ja saitti tulee heti perässä. Julkaisupäivät eivät siirry.
-
-## Saitin pohjasisältö: vähimmäismäärä pe 8.1. (ehdotus)
-
-| Osio | Nyt 29.12. | Tavoite 8.1. | Puuttuu |
+| Alue | Tehtävä | Kuka | Tila |
 |---|---|---|---|
-| Keikat: nostot | 9 luonnosta | 6–9 viimeisteltyä | tekstien viimeistely |
-| Keikat: Keikkatutka | 25 riviä, vain Helsinki | 25–35, mukana Tampere ja Turku | n. 10 riviä |
-| Suomen festarit: Festaritutka | 44 riviä (päivät tarkistettu) | 44+ | 7 ilman vuoden 2027 päiviä |
-| Suomen festarit: nostot | 11 luonnosta | 11 | kommentit käyttäjältä, kuvat |
-| Euroopan festariopas | 2 luonnosta (Øya, Lost Village) | 5 | 3 uutta, KK&F:n näkökulma kaikkiin |
+| Kaikki | Suunnitelman ja päätösten 1–8 hyväksyntä **(P)** | Käyttäjä | ⬜ |
+| Keikkahaku | Uutuuslistan korjaus päähaaraan, viimeistään su 3.1. **(P)** | Claude, käyttäjän luvalla | 🔶 |
+| Saitti | Domainin tilaus | Käyttäjä | ✅ |
 
-**Suomen festarinostot, käyttäjän valinta 29.12. (11)**: Bättre Folk i Fjällen
-(tammikuun nosto), Teurastamo, Kesärauha, Provinssi, Ilovaari, Tuska, Ruisrock,
-Pori Jazz, Ilosaarirock, Flow, Festivaali. Yhteinen kulma: miltä kotimaan isojen
-festareiden ensimmäinen artistikierros näyttää. Luonnokset `nostot/2026-12-29-*`,
-kaikista puuttuu käyttäjän kommentti ja kuva.
+### Pe 1.1.: ilme ja perustekstit
 
-**Ehdokkaat festarioppaaseen**: Bilbao BBK Live (13 makuosumaa, eniten
-listalla), We Out Here (UK-jazz), Down The Rabbit Hole, North Sea Jazz.
-
-**Ilman vuoden 2027 tietoja 29.12.**: Rockfest (ei järjestetty 2026, jatkosta ei
-tietoa), Suomipop (sivu tyhjä), Meidän Festivaali, UMO Helsinki Jazz
-Festival, Winter Solstice, Haapavesi Folk ja Down by the Laituri (estävät
-automaattihaun). We Jazzilta tiedossa on Odysseus 16.–17.7.
-
-**Uusi löytö**: Bättre Folkin kesäfestivaali Hailuodossa 9.–10.7. ei ole
-seurantalistalla (listalla on talven Bättre Folk i Fjällen). Rivi on lisätty,
-korin valitsee käyttäjä.
-
-## Aikataulu
-
-| Päivä | Käyttäjä | Claude | Tila |
+| Alue | Tehtävä | Kuka | Tila |
 |---|---|---|---|
-| Ti 29.–ke 30.12. | Päätökset 1–6 (alla) | Keikkahaun korjaus käyttöön | ⬜ |
-| Ke 30.12. | Osoitteen osto (Claude ohjeistaa) | Tietosuojaselosteen luonnos, keikkalista.fi:n käyttöehtojen tarkistus | ⬜ |
-| To 31.12.–su 3.1. | Kommentit prototyypistä; kommentit 11 festarinostoon; 3 oppaan festivaalin valinta | Valittujen festarien taustat ja esittelyt; kahden julkaisun kuvapohjat, kirjeen ensimmäinen luonnos oikealla sisällöllä, Tampereen ja Turun rivien tarkistus | ⬜ |
-| Ma 4.1. | Uusien julkistusten valinta tuoreesta listasta | Osoite ja lähettäjä kytketty palveluun, tilauslomake testattu | ⬜ |
-| Ti 5.1. | **Tekstit lukkoon**: nostojen valinta, 2 julkaisua, festarien kommentit, Tietoa-teksti | Viimeistely, faktat uudelleen | ⬜ |
-| Ke 6.1. (loppiainen) | Varapäivä | Varapäivä | ⬜ |
-| **To 7.1.** | **Tarkistuspiste**: testikirje omaan sähköpostiin, päätös saitista | Testikirje, saitti esikatseltavaksi | ⬜ |
-| Pe 8.1. | Hyväksy julkaisut, Instagram-profiili kuntoon (kuva, esittely, linkki) | Kuvat ja tekstit valmiina, saitti auki jos hyväksytty | ⬜ |
-| **Ma 11.1.** | **Julkaisu 1** | Aamulla: keikan tiedot ja tilauslinkki tarkistettu ennen julkaisua | ⬜ |
-| Ti 12.1. | Johdanto kirjeeseen, uutuuksien valinta maanantain listasta | Kirje koottu | ⬜ |
-| Ke 13.1. | Testikirjeen hyväksyntä | Linkit, päivät, lipputilanteet, testilähetys | ⬜ |
-| **To 14.1.** | **Kirje lähtee, sen jälkeen julkaisu 2** | Aamulla: lipputilanteet vielä kerran | ⬜ |
+| Saitti | Näkyykö domain rekisterissä; jos ei, kysymys Zonerin tukeen **(P)** | Claude tarkistaa | ⬜ |
+| Instagram | 2–3 profiilikuvaehdotusta (KK&F-ranneleima) | Claude | ⬜ |
+| Instagram | Julkaisupohjat: kansi, nostosivu, lopetussivu, tarina | Claude | ⬜ |
+| Lakiasiat | Tietosuojaselosteen luonnos **(P)** | Claude | ⬜ |
+| Yhteys | Erillinen sähköpostitili (Instagram, seloste, kirjeen vastaukset) **(P)** | Käyttäjä | ⬜ |
+
+### La 2.1.: festarit
+
+| Alue | Tehtävä | Kuka | Tila |
+|---|---|---|---|
+| Suomen festarit | Kommentit: Bättre Folk i Fjällen + 3 valittua | Käyttäjä | ⬜ |
+| Euroopan opas | Kolmannen festivaalin valinta | Käyttäjä | ⬜ |
+| Euroopan opas | Valitun festivaalin tausta, esittely ja kuva | Claude | ⬜ |
+| Keikat | Tampereen ja Turun rivien tarkistus alkuperäislähteistä | Claude | ⬜ |
+
+### Su 3.1.: kommentit
+
+| Alue | Tehtävä | Kuka | Tila |
+|---|---|---|---|
+| Saitti | Prototyypin kommentit puhelimella ja tietokoneella **(P)** | Käyttäjä | ⬜ |
+| Instagram | Profiilikuvan, bion ja pohjan valinta **(P)** | Käyttäjä | ⬜ |
+| Uutiskirje | Ensimmäinen luonnos oikealla sisällöllä | Claude | ⬜ |
+
+### Ma 4.1.: uutuudet ja uutiskirjepalvelu
+
+| Alue | Tehtävä | Kuka | Tila |
+|---|---|---|---|
+| Keikat | Uutuuksien valinta aamun listasta | Käyttäjä | ⬜ |
+| Keikat | Valittujen keikkojen taustat ja lipputilanne | Claude | ⬜ |
+| Uutiskirje | beehiivin asetukset: nimi, kieli, vastausosoite, tilauksen vahvistus, tervetuloviesti **(P)** | Käyttäjä, Clauden ohjeilla | ⬜ |
+| Saitti | Julkinen repo saitille **(P)** | Käyttäjä luo, Claude ohjaa | ⬜ |
+| Saitti | Prototyypin korjaukset | Claude | ⬜ |
+
+### Ti 5.1.: tekstit lukkoon
+
+| Alue | Tehtävä | Kuka | Tila |
+|---|---|---|---|
+| Keikat | Molempien julkaisujen ja kirjeen nostot valitaan **(P)** | Käyttäjä | ⬜ |
+| Euroopan opas | KK&F:n näkökulma kolmeen festivaaliin | Käyttäjä | ⬜ |
+| Saitti | Tietoa-teksti, mukana virke tekoälystä **(P)** | Käyttäjä | ⬜ |
+| Instagram | Esittelyjulkaisun teksti **(P)** | Claude luonnostelee, käyttäjä hyväksyy | ⬜ |
+| Saitti | "Tulossa"-sivu ja DNS-rivit Zonerille **(P)** | Claude antaa rivit, käyttäjä lisää | ⬜ |
+
+### Ke 6.1. (loppiainen): varapäivä
+
+| Alue | Tehtävä | Kuka | Tila |
+|---|---|---|---|
+| Kaikki | Myöhässä olevat kohdat | Molemmat | ⬜ |
+| Saitti | Domainin ja suojatun yhteyden (https) tarkistus | Claude | ⬜ |
+
+### To 7.1.: TARKISTUSPISTE
+
+| Alue | Tehtävä | Kuka | Tila |
+|---|---|---|---|
+| Keikat | Uutuudet torstain listasta | Käyttäjä | ⬜ |
+| Saitti | Koko saitti katsottavaksi, **päätös: auki vai ei (P)** | Claude, käyttäjä päättää | ⬜ |
+| Uutiskirje | Testikirje omaan sähköpostiin: ulkoasu, linkit, peruminen, osoite alareunassa **(P)** | Molemmat | ⬜ |
+| Uutiskirje | Tilauslomakkeen testi alusta loppuun **(P)** | Molemmat | ⬜ |
+| Instagram | Profiili valmiiksi: kuva, nimi, bio, linkki, ammattilaistili, kaksivaiheinen kirjautuminen **(P)** | Käyttäjä, Clauden ohjeilla | ⬜ |
+
+**Jos saitti ei ole valmis:** Instagram ohjaa beehiivin tilaussivulle, ja saitti
+avataan myöhemmin. Tietosuojaseloste on silloin oltava luettavissa
+"tulossa"-sivulla. Julkaisupäivät eivät siirry.
+
+### Pe 8.1.: hyväksynnät
+
+| Alue | Tehtävä | Kuka | Tila |
+|---|---|---|---|
+| Instagram | Esittely ja nostojulkaisu 1 hyväksytään: kuvat, teksti, kuvaajat, merkittävät tilit **(P)** | Käyttäjä | ⬜ |
+| Saitti | Saitti auki, tilauslomake ja tietosuojaseloste mukana | Claude, käyttäjän luvalla | ⬜ |
+| Lakiasiat | Sisäinen lista ja taustat yksityisiksi; Pages-julkaisu pois hausta, lista jatkossa keskusteluun **(P)** | Claude valmistelee, käyttäjä vaihtaa asetuksen | ⬜ |
+
+### La 9.–su 10.1.: lepo ja lanseerauksen valmistelu
+
+| Alue | Tehtävä | Kuka | Tila |
+|---|---|---|---|
+| Lanseeraus | Lista: kenelle kerrot ja missä | Käyttäjä | ⬜ |
+| Saitti | Linkkien ja puhelinnäkymän viimeinen tarkistus (su) | Claude | ⬜ |
+
+### Ma 11.1.: JULKAISU 1
+
+| Alue | Tehtävä | Kuka | Tila |
+|---|---|---|---|
+| Keikat | Aamulla: toimiiko haku yksityisenä; nostojen päivät, paikat ja lipputilanne **(P)** | Claude | ⬜ |
+| Instagram | Esittely (kiinnitetään), sen jälkeen nostot, jako tarinaan **(P)** | Käyttäjä | ⬜ |
+| Lanseeraus | Viesti tutuille; kirjeelle vain omasta halustaan tilaavia | Käyttäjä | ⬜ |
+| Suomen festarit | Ilosaarirockin hinnat nousevat klo 11: tieto ajan tasalle | Claude | ⬜ |
+
+### Ti 12.1.: kirje kasaan
+
+| Alue | Tehtävä | Kuka | Tila |
+|---|---|---|---|
+| Uutiskirje | Uutuuksien valinta, johdanto, lähetysaika **(P)** | Käyttäjä | ⬜ |
+| Uutiskirje | Kirje koottuna beehiiviä varten **(P)** | Claude | ⬜ |
+| Instagram | Kommentteihin ja viesteihin vastaaminen | Käyttäjä | ⬜ |
+
+### Ke 13.1.: testaus
+
+| Alue | Tehtävä | Kuka | Tila |
+|---|---|---|---|
+| Uutiskirje | Päivät, linkit ja lipputilanteet **(P)** | Claude | ⬜ |
+| Uutiskirje | Testikirjeen hyväksyntä **(P)** | Käyttäjä | ⬜ |
+| Instagram | Nostojulkaisu 2 hyväksytään **(P)** | Käyttäjä | ⬜ |
+
+### To 14.1.: KIRJE 1 JA JULKAISU 2
+
+| Alue | Tehtävä | Kuka | Tila |
+|---|---|---|---|
+| Keikat | Aamulla: lipputilanteet vielä kerran **(P)** | Claude | ⬜ |
+| Uutiskirje | Kirje lähtee **(P)** | Käyttäjä | ⬜ |
+| Instagram | Julkaisu 2: nostot + "ensimmäinen kirje on ulkona" **(P)** | Käyttäjä | ⬜ |
+
+### Pe 15.1.: jälkitarkastelu
+
+| Alue | Tehtävä | Kuka | Tila |
+|---|---|---|---|
+| Kaikki | Tilaajat, avaukset, klikkaukset, seuraajat; mikä vei liikaa aikaa | Molemmat | ⬜ |
+| Kaikki | Viikkorytmi ja loput festarinostot kalenteriin | Molemmat | ⬜ |
+
+## Mitä julkaistaan (luonnos, lukitaan ti 5.1.)
+
+| Julkaisu | Sisältö |
+|---|---|
+| Ma 11.1. Instagram, esittely | Keitä olemme, mitä saa ja milloin, kehotus tilata kirje |
+| Ma 11.1. Instagram, nostot | 2–3 nostoa: Jimi Tenor Band (la 16.1.), toinen keikka, Bättre Folk i Fjällen (29.–31.1.) |
+| To 14.1. Uutiskirje | Johdanto, 4 keikkanostoa, 1–2 festaria, 10–15 tutkariviä, uutta tutkalla |
+| To 14.1. Instagram, nostot | 2–3 nostoa: Tuomo (pe 22.1.), toinen keikka, 1 festari |
+
+- **Kirjeen nostot**: Jimi Tenor Band 16.1., Tuomo 22.1., Vesala & UMO 26.1., Young
+  Gun Silver Fox 2.2. Varalla Slomosa 9.2.
+- **Tutkarivit 15.1.–6.2.**: 11 tarkistettua Helsingin riviä. Tarkistettavana Tinyhawk &
+  Bizzarro 28.1., Oona Airola & Jiri Kuronen 29.1., Sin Cos Tan 29.1. (Turku),
+  Waltari 4.2. Rony Rex 23.1. ja 6.2. pysyvät piilossa.
+- **Festarinostot, joista valitaan kolme** Bättre Folkin lisäksi: Teurastamo, Kesärauha,
+  Provinssi, Ilovaari, Tuska, Ruisrock, Pori Jazz, Ilosaarirock, Flow,
+  Festivaali. Loput julkaistaan tammikuun aikana.
+- **Ehdokkaat oppaan kolmanneksi**: Bilbao BBK Live, We Out Here, Down The Rabbit Hole,
+  North Sea Jazz.
+
+**Saitin vähimmäissisältö pe 8.1.**: 6–9 keikkanostoa, 25–35 tutkariviä, 44
+festivaalia, 4 festarinostoa, 3 opassivua, Tietoa, tietosuojaseloste, tilauslomake.
+
+## Instagram-profiili
+
+| Osa | Ehdotus |
+|---|---|
+| Tunnus | `keikatkeikatjafestarit` |
+| Nimikenttä | Keikat, keikat & festarit \| livemusiikki |
+| Kuva | KK&F-ranneleima, mustesininen paperinsävyisellä |
+| Linkki | Oma saitti, varalla beehiivin tilaussivu |
+| Tili | Ammattilaistili, ei puhelinnumeroa eikä omaa sähköpostia näkyviin |
+| Kohokohdat | Julkaisun jälkeen: Keikat, Festarit, Uutiskirje |
+
+Mitat ja merkkirajat tarkistetaan sovelluksessa ennen viimeistelyä. Biot:
+
+- **A (Clauden suositus)**: Hyviä syitä lähteä keikalle. / Poimintoja kiinnostavista
+  keikoista ja festareista Suomessa ja Euroopassa. / Uutiskirje torstaisin ↓
+- **B**: Kiinnostavaa livemusiikkia läheltä ja kaukaa. / Keikkoja, festareita ja uusia
+  löytöjä genrerajoista välittämättä. / Tilaa uutiskirje ↓
+- **C**: Käyn paljon keikoilla ja kerron, mille kannattaa lähteä. / Keikat Suomessa,
+  festarit Euroopassa asti. / Uutiskirje torstaisin ↓
 
 ## Käyttäjän päätökset
 
-| # | Päätös | Clauden ehdotus | Tila |
-|---|---|---|---|
-| 1 | Julkaistavat nostot | Suunta ok 29.12., lukitaan 5.1. | 🔶 |
-| 2 | Uutiskirjepalvelu | beehiiv: ilmainen 2 500 tilaajaan. MailerLiten ilmaisraja laski kesäkuussa 2026: 250 tilaajaa, 2 500 viestiä/kk | ✅ beehiiv 29.12., käyttäjällä on tili |
-| 3 | Osoitteen osto (n. 15 €/v) | Kyllä, nyt: kirjeen lähettäjäosoite tarvitsee sen. Vapaa 29.12. (.fi-rekisteri) | 🔶 hankitaan pian |
-| 4 | Tekoälystä kertominen | Yksi virke Tietoa-tekstiin: valinnat ja mielipiteet ihmisen, taustatyössä apuna tekoäly | ⬜ |
-| 5 | Jimi Tenorin kuva | Pelkkä teksti omalla ilmeellä: vapaata kuvaa ei ole, lupa ei saa olla aikataulun ehtona | ⬜ |
-| 6 | Tuomon "11-henkinen kokoonpano" | Lähde käyttäjältä, tai sanamuoto "pitkälti alkuperäisellä kokoonpanolla" (Tavastia) | ⬜ |
+| # | Päätös | Clauden ehdotus | Viimeistään | Tila |
+|---|---|---|---|---|
+| 1 | Sisällön määrä | 4 festarinostoa ja 3 opassivua ennen julkaisua | 31.12. | ⬜ |
+| 2 | beehiivin taso | Ilmainen (2 500 tilaajaa). Oma domain vain maksullisessa, joten kirje lähtee beehiivin osoitteesta | 31.12. | ⬜ |
+| 3 | Sisäinen lista | Yksityiseksi 8.1., lista keskusteluun | 31.12. | ⬜ |
+| 4 | Tekoälystä kertominen | Yksi virke Tietoa-tekstiin: valinnat ja mielipiteet ihmisen, taustatyössä apuna tekoäly | 5.1. | ⬜ |
+| 5 | Jimi Tenorin kuva | Pelkkä teksti omalla ilmeellä | 3.1. | ⬜ |
+| 6 | Tuomon kokoonpano | "Pitkälti samalla kokoonpanolla" (Tavastia), ellei lähdettä löydy | 5.1. | ⬜ |
+| 7 | Bio | A | 3.1. | ⬜ |
+| 8 | Artistien ja paikkojen merkitseminen julkaisuihin | Kyllä | 5.1. | ⬜ |
+| – | Uutiskirjepalvelu beehiiv | | | ✅ 29.12. |
+| – | Domain (Zoner) | | | ✅ tilattu 31.12. |
 
 ## Riskit
 
-- **Palvelun hyväksyntä tai sähköpostiasetukset viivästyvät**: beehiiv-tili on jo, osoite
-  kytketään siihen 4.1. mennessä.
-- **Postiosoite kirjeessä**: osa palveluista vaatii lähettäjän postiosoitteen,
-  joka näkyy tilaajille. Tarkistetaan ennen valintaa, ettei kotiosoite päädy
-  julki vahingossa.
-- **Keikka perutaan tai myydään loppuun**: varalla Slomosa, tarkistus
-  julkaisuaamuina.
-- **Tilaajia on vähän 14.1.**: ensimmäinen julkaisu ohjaa tilaamaan. Lisäksi
-  käyttäjä voi kutsua tuttuja 11.–13.1. (vain omasta halustaan tilaavia).
+- **Domain ei näy rekisterissä**: 31.12. ei vielä näkynyt. Ei estä muuta työtä,
+  varalla beehiivin tilaussivu.
+- **Domainia ei liitetä nykyiseen Pages-sivuun**: siellä on sisäinen lista.
+- **keikkalista.fi:n ehdot** (luettu 31.12.) kieltävät sisällön kopioinnin muualle ilman
+  lupaa. Automaattihakua ei mainita erikseen: luvan kysymistä suositellaan.
+- **Postiosoite kirjeessä**: tyhjäksi jätettynä beehiiv näyttää oman osoitteensa.
+  Varmistetaan testikirjeestä 7.1.
+- **Keikka perutaan tai myydään loppuun**: varalla Slomosa, tarkistus julkaisuaamuina.
+- **Kirjoitettavaa kertyy liikaa**: ensin pakolliset (P), sitten Bättre Folk.
 
 ## Ei tehdä ennen 14.1.
 
-Us (sitaatti), Vimma (levyn
-nimi), Scientist (elleivät avoimet kohdat ratkea 5.1. mennessä), mainokset ja yhteistyöt, automaattinen kirjeen
-koonti. Palataan 15.1. alkaen.
+Us (sitaatti), Vimma (levyn nimi) ja Scientist, elleivät avoimet kohdat ratkea 5.1.
+mennessä. Mainokset, yhteistyöt, maksettu mainonta, muut somekanavat, videot ja
+kirjeen automaattinen koonti.
